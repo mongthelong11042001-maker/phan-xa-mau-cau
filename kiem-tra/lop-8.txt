@@ -1,0 +1,190 @@
+[Unit 2 - Life in the countryside]
+VI: Phong cảnh ở đó rất đẹp.
+EN: The scenery there is very picturesque.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mặc cả ở chợ không?
+EN: Can you bargain at the market?
+VI: Có, bạn có thể.
+EN: Yes, you can.
+
+[Unit 1 - Leisure time]
+VI: Mình rất say mê môn origami.
+EN: I'm keen on origami.
+
+[Unit 1 - Leisure time]
+VI: Bạn có thường đeo vòng tay tự làm không?
+EN: Do you often wear a handmade bracelet?
+VI: Có, mình thường đeo vòng tay tự làm.
+EN: Yes, I often wear a handmade bracelet.
+
+[Unit 11 - Science and technology]
+VI: Kính áp tròng này có tiện lợi không?
+EN: Is this contact lens convenient?
+VI: Có, nó rất tiện lợi.
+EN: Yes, it's very convenient.
+
+[Unit 12 - Life on other planets]
+VI: Sao Hải Vương có thể ở được không?
+EN: Is Neptune habitable?
+VI: Có thể không, vì lực hút ở đó khác Trái Đất.
+EN: Maybe not, because the gravity there is different from Earth's.
+
+[Unit 8 - Shopping]
+VI: Mình muốn khiếu nại về món hàng này.
+EN: I want to make a complaint about this item.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở hội chợ?
+EN: What can you buy at the fair?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Họ sống ở vùng cao nguyên.
+EN: They live in the highlands.
+
+[Unit 12 - Life on other planets]
+VI: Bạn có muốn du hành đến sao Hỏa không?
+EN: Do you want to travel to Mars?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên giảm dấu chân cacbon của mình.
+EN: We should reduce our carbon footprint.
+
+[Unit 3 - Teenagers]
+VI: Áp lực học tập khiến mình căng thẳng.
+EN: Pressure from school makes me stressed.
+
+[Unit 11 - Science and technology]
+VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
+EN: Digital technology makes life more convenient.
+
+[Unit 6 - Lifestyles]
+VI: Mình thích duy trì thói quen tốt mỗi ngày.
+EN: I like maintaining good habits every day.
+
+[Unit 7 - Environmental protection]
+VI: Nhiều loài động vật đang đứng trước nguy cơ tuyệt chủng.
+EN: Many animals are facing extinction.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên giảm dấu chân cacbon của mình.
+EN: We should reduce our carbon footprint.
+
+[Unit 6 - Lifestyles]
+VI: Mình thích duy trì thói quen tốt mỗi ngày.
+EN: I like maintaining good habits every day.
+
+[Unit 12 - Life on other planets]
+VI: Sao Hỏa có thể ở được không?
+EN: Is Mars habitable?
+VI: Có thể không, vì lực hút ở đó khác Trái Đất.
+EN: Maybe not, because the gravity there is different from Earth's.
+
+[Unit 11 - Science and technology]
+VI: Các nhà khoa học đang phát triển công nghệ mới.
+EN: Scientists are developing new technology.
+
+[Unit 12 - Life on other planets]
+VI: Có thể có người ngoài hành tinh sống trong thiên hà khác.
+EN: There might be aliens living in another galaxy.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở chợ nông sản?
+EN: What can you buy at the farmers' market?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Họ sống ở vùng cao nguyên.
+EN: They live in the highlands.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở chợ nông sản?
+EN: What can you buy at the farmers' market?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
+
+[Unit 11 - Science and technology]
+VI: Các nhà khoa học đang phát triển công nghệ mới.
+EN: Scientists are developing new technology.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở chợ nông sản?
+EN: What can you buy at the farmers' market?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
+
+[Unit 11 - Science and technology]
+VI: Ứng dụng này có tiện lợi không?
+EN: Is this application convenient?
+VI: Có, nó rất tiện lợi.
+EN: Yes, it's very convenient.
+
+[Unit 5 - Our customs and traditions]
+VI: Con cá chép được dùng trong lễ cúng.
+EN: The carp is used in the ceremony.
+
+[Unit 1 - Leisure time]
+VI: Bạn có thường đến khu nghỉ dưỡng không?
+EN: Do you often go to a resort?
+VI: Có, mình thường đến khu nghỉ dưỡng.
+EN: Yes, I often go to a resort.
+
+[Unit 10 - Communication in the future]
+VI: Trong tương lai, chúng ta sẽ dùng máy tính bảng nhiều hơn không?
+EN: Will we use tablets more in the future?
+VI: Có, chúng ta sẽ.
+EN: Yes, we will.
+
+[Unit 11 - Science and technology]
+VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
+EN: Digital technology makes life more convenient.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ dấu chân cacbon không?
+EN: Should we protect the carbon footprint?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
+
+[Unit 9 - Natural disasters]
+VI: Vụ sạt lở đã gây ra thiệt hại gì?
+EN: What damage did the landslide cause?
+VI: Nó đã phá hủy nhiều ngôi nhà.
+EN: It destroyed many houses.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Người dân tộc thiểu số thường chăn nuôi gia súc.
+EN: Ethnic minority people often raise livestock.
+
+[Unit 9 - Natural disasters]
+VI: Nhiều nạn nhân cần được giúp đỡ.
+EN: Many victims need help.
+
+[Unit 8 - Shopping]
+VI: Mình muốn khiếu nại về món hàng này.
+EN: I want to make a complaint about this item.
+
+[Unit 1 - Leisure time]
+VI: Mình rất say mê môn origami.
+EN: I'm keen on origami.
+
+[Unit 7 - Environmental protection]
+VI: Nhiều loài động vật đang đứng trước nguy cơ tuyệt chủng.
+EN: Many animals are facing extinction.
+
+[Unit 10 - Communication in the future]
+VI: Kết nối mạng giúp chúng ta nhắn tin ngay lập tức.
+EN: Internet connection helps us text instantly.
+
+[Unit 9 - Natural disasters]
+VI: Nhiều nạn nhân cần được giúp đỡ.
+EN: Many victims need help.
+
+[Unit 5 - Our customs and traditions]
+VI: Mọi người rất khâm phục các võ sư.
+EN: Everyone admires the martial arts masters.
+

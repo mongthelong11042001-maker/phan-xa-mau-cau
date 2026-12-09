@@ -31,6 +31,16 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 7".
 
-## Lớp 8, 9, 1, 2, 10, 11, 12 — đang làm
+## Lớp 8 — XONG ✅
+
+- Nguồn: vietjack.com (xác nhận tên 12 unit qua trang mục lục; từ vựng xác minh cả 12 unit).
+- Mẫu câu dựa trên câu hỏi–đáp mô tả đơn giản bám chủ đề/từ vựng từng unit, không gắn với một điểm ngữ pháp riêng chưa xác minh qua trang A closer look (giống lưu ý ở lớp 7).
+- 12 unit, 36 mẫu câu, ~72 câu khác nhau có thể sinh ra.
+- Đã sửa 1 lỗi phát hiện qua mẫu câu sinh thử: thiếu mạo từ "a" trước "paddy field" (unit 2).
+- File mẫu: `kiem-tra/lop-8.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 8".
+
+## Lớp 9, 1, 2, 10, 11, 12 — đang làm
 
 Sẽ cập nhật mục này sau khi xong mỗi lớp.
