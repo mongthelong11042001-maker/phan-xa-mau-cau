@@ -72,6 +72,17 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 2".
 
-## Lớp 10, 11, 12 — đang làm
+## Lớp 10 — XONG ✅
+
+- Nguồn: vietjack.com (xác nhận tên 10 unit; từ vựng xác minh cả 10 unit qua trang `tu-vung-lop-10-moi`).
+- Không tìm được nguồn chia Tập 1/Tập 2 chính thức; tôi tạm chia unit 1–5 là Tập 1, 6–10 là Tập 2 (chia đều theo vị trí giữa sách) — bạn nên đối chiếu lại với sách giấy.
+- Mẫu câu dựa trên câu hỏi–đáp mô tả đơn giản bám từ vựng từng unit (cùng lưu ý về ngữ pháp như lớp 7, 8, 9 — không gắn với điểm ngữ pháp A closer look chưa xác minh đầy đủ).
+- 10 unit, 30 mẫu câu, ~51 câu khác nhau có thể sinh ra.
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi ngữ pháp phát hiện qua mẫu câu sinh thử (40 câu).
+- File mẫu: `kiem-tra/lop-10.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 10".
+
+## Lớp 11, 12 — đang làm
 
 Sẽ cập nhật mục này sau khi xong mỗi lớp.
