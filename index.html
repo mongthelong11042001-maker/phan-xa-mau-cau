@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#143a2c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Phản xạ TA">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<title>Phản xạ mẫu câu tiếng Anh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+/* VOICE everyday classroom game, projected on the board
+   IDEA a chalkboard flashcard the teacher flips: Vietnamese on the front, English underneath
+   PICTURE the big card itself, A/B dialogue in large type, answer in chalk yellow
+   COLOUR fixed board green ground, chalk white ink, chalk yellow answers, coral for B
+   TYPE Baloo 2 display + Be Vietnam Pro text (both cover Vietnamese)
+   LAYOUT card full width on top with its controls; unit picker and settings below; phone stacks the same */
+:root{color-scheme:dark;--bg:#143a2c;--board:#1c4a39;--line:#2f6550;--ink:#f5f2e7;--dim:#b9cbbf;--chalk:#ffd84d;--coral:#ff8a65;--ok:#7ee0a1;--bad:#ff9b8a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--chalk);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:18px max(4vw,16px) 8px}
+.top h1{font:800 clamp(24px,3.2vw,36px)/1.05 "Baloo 2",sans-serif;margin:0;letter-spacing:-.01em}
+.top p{margin:2px 0 0;color:var(--dim);font-size:14px}
+.score{display:flex;gap:10px;flex-wrap:wrap}
+.team{display:flex;align-items:center;gap:6px;background:var(--board);border:1px solid var(--line);border-radius:12px;padding:4px 6px 4px 12px}
+.team b{font:700 15px "Baloo 2",sans-serif}
+.team output{font:800 26px/1 "Baloo 2",sans-serif;min-width:1.6em;text-align:center;color:var(--chalk);font-variant-numeric:tabular-nums}
+.team button{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:#0f2f23;font-weight:700}
+</style>
+<header class="top">
+  <div>
+    <h1>Phản xạ mẫu câu tiếng Anh</h1>
+    <p id="bookLine">Chọn lớp, chọn unit, rồi nhìn câu tiếng Việt và nói hoặc viết câu tiếng Anh.</p>
+  </div>
+  <div class="score" id="score">
+    <div class="team"><b>Đội A</b><button data-t="0" data-d="-1" aria-label="Trừ điểm đội A">−</button><output id="sA">0</output><button data-t="0" data-d="1" aria-label="Cộng điểm đội A">+</button></div>
+    <div class="team"><b>Đội B</b><button data-t="1" data-d="-1" aria-label="Trừ điểm đội B">−</button><output id="sB">0</output><button data-t="1" data-d="1" aria-label="Cộng điểm đội B">+</button></div>
+  </div>
+</header>
+<style>
+.gbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:4px max(4vw,16px) 6px}
+.gbar label{font:700 20px "Baloo 2",sans-serif}
+.gsel{min-height:52px;min-width:min(100%,320px);padding:6px 14px;border-radius:14px;border:2px solid var(--chalk);background:#0f2f23;color:var(--ink);font:700 20px "Baloo 2",sans-serif;cursor:pointer}
+.gsel option{background:#0f2f23;color:var(--ink)}
+.g{min-width:52px;min-height:48px;line-height:1;padding:4px 8px;border-radius:12px;border:2px solid var(--line);background:#0f2f23;font:800 19px "Baloo 2",sans-serif}
+.g[aria-pressed=true]{background:var(--chalk);border-color:var(--chalk);color:#1a2a20}
+.g.off{opacity:.55;border-style:dashed}
+.g small{display:block;font:600 11px/1 "Be Vietnam Pro",sans-serif;margin-top:-2px}
+.g.off[aria-pressed=true]{opacity:1}
+.soon{padding:28px 6px}.soon .vi{margin-bottom:10px}.soon p{color:var(--dim);font-size:17px;margin:0;max-width:60ch}
+body.present .gbar{display:none}
+</style>
+<nav class="gbar"><label for="gSel">Chọn lớp</label><select id="gSel" class="gsel"></select></nav>
+
+<style>
+.stage{padding:8px max(4vw,16px) 18px}
+.card{position:relative;background:var(--board);border:2px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,36px) clamp(16px,3.4vw,44px) clamp(16px,2.4vw,28px);box-shadow:inset 0 0 0 6px #173f30,0 10px 0 #0d281e;min-height:clamp(330px,52vh,560px);display:flex;flex-direction:column}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--dim);font-size:15px}
+.tag{background:var(--chalk);color:#1a2a20;font:700 15px/1 "Baloo 2",sans-serif;padding:7px 12px 5px;border-radius:99px}
+.count{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.timer{height:8px;border-radius:99px;background:#0f2f23;margin:14px 0 6px;overflow:hidden}
+.timer i{display:block;height:100%;width:100%;background:var(--chalk);border-radius:99px;transform-origin:left;transition:transform .2s linear}
+.lines{display:grid;gap:clamp(10px,1.6vw,18px);margin:clamp(12px,2vw,22px) 0;flex:1;align-content:center}
+.ln{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.who{width:clamp(34px,3.4vw,46px);height:clamp(34px,3.4vw,46px);border-radius:50%;display:grid;place-items:center;font:800 clamp(17px,1.8vw,22px) "Baloo 2",sans-serif;background:var(--ink);color:#143a2c;margin-top:.25em}
+.ln.b .who{background:var(--coral)}
+.vi{font:700 clamp(26px,4.2vw,52px)/1.18 "Baloo 2",sans-serif;text-wrap:balance}
+.en{font:600 clamp(20px,3vw,36px)/1.25 "Baloo 2",sans-serif;color:var(--chalk);margin-top:4px;visibility:hidden;text-wrap:balance}
+.card.show .en{visibility:visible;animation:up .35s ease-out}
+@keyframes up{from{opacity:0;transform:translateY(8px)}}
+.hint{color:var(--dim);font-size:clamp(14px,1.3vw,17px);border-top:1px dashed var(--line);padding-top:10px;display:none}
+.card.hinted .hint{display:block}
+.hint b{color:var(--ink);font-weight:600}
+.typ{display:none;margin-top:6px;gap:8px}
+.card.typing .typ{display:grid}
+.typ input{width:100%;font-size:clamp(17px,1.8vw,22px);padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#0f2f23}
+.typ input.good{border-color:var(--ok)}
+.typ input.wrong{border-color:var(--bad)}
+.verdict{font:700 18px "Baloo 2",sans-serif;min-height:1.4em}
+.verdict.good{color:var(--ok)}.verdict.wrong{color:var(--bad)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{min-height:48px;padding:8px 20px;border-radius:14px;border:2px solid var(--line);background:#0f2f23;font:700 18px "Baloo 2",sans-serif}
+.btn:hover{border-color:var(--dim)}
+.btn.main{background:var(--chalk);border-color:var(--chalk);color:#1a2a20}
+.btn.alt{background:var(--ink);border-color:var(--ink);color:#143a2c}
+.keys{color:var(--dim);font-size:13px;margin-left:auto;align-self:center}
+.keys kbd{border:1px solid var(--line);border-radius:6px;padding:1px 6px;font:inherit}
+body.present .setup,body.present .top p,body.present .keys{display:none}
+body.present .card{min-height:calc(100svh - 190px)}
+@media(max-width:600px){.keys{display:none}.btn{flex:1 1 40%}.count{margin-left:0}}
+</style>
+<main class="stage">
+  <section class="card" id="card" aria-live="polite">
+    <div class="meta"><span class="tag" id="uTag">Unit 1</span><span id="uName">My friends</span><span class="count" id="cnt">Câu 1</span></div>
+    <div class="timer" id="tWrap"><i id="tBar"></i></div>
+    <div class="lines" id="lines"></div>
+    <div class="typ" id="typ"></div>
+    <div class="hint" id="hint"></div>
+    <div class="bar">
+      <button class="btn main" id="bReveal">Hiện đáp án</button>
+      <button class="btn alt" id="bNext">Câu tiếp →</button>
+      <button class="btn" id="bSpeak">🔊 Nghe</button>
+      <button class="btn" id="bPresent">Trình chiếu</button>
+      <span class="keys"><kbd>Space</kbd> đáp án · <kbd>→</kbd> câu tiếp · <kbd>S</kbd> nghe · <kbd>F</kbd> toàn màn hình</span>
+    </div>
+  </section>
+</main>
+
+<style>
+.setup{padding:6px max(4vw,16px) 40px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
+.panel{background:#10342a;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.panel h2{font:700 21px/1.1 "Baloo 2",sans-serif;margin:0 0 10px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{min-height:40px;padding:4px 14px;border-radius:99px;border:1px solid var(--line);background:#0f2f23;font-weight:600;font-size:15px}
+.g2{display:flex;align-items:center;gap:10px;font:700 18px "Baloo 2",sans-serif;margin-bottom:14px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.u{display:flex;gap:10px;align-items:center;text-align:left;min-height:48px;padding:6px 12px;border-radius:12px;border:2px solid var(--line);background:#0f2f23;font-size:15px;line-height:1.2}
+.u b{font:800 17px "Baloo 2",sans-serif;min-width:1.6em;color:var(--dim)}
+.u small{display:block;color:var(--dim);font-size:13px}
+.u[aria-pressed=true]{border-color:var(--chalk);background:#22543f}
+.u[aria-pressed=true] b{color:var(--chalk)}
+.total{margin-top:12px;color:var(--dim);font-size:15px}
+.total b{color:var(--chalk);font-size:18px}
+.opt{display:grid;gap:14px}
+.opt label{display:flex;align-items:center;gap:10px;font-size:16px}
+.opt select{min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:#0f2f23;font-size:16px}
+.opt input[type=checkbox]{width:22px;height:22px;accent-color:var(--chalk)}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{flex:1;min-height:44px;border:0;background:#0f2f23;font-weight:600;font-size:15px;padding:4px 10px}
+.seg button[aria-pressed=true]{background:var(--chalk);color:#1a2a20}
+.note{color:var(--dim);font-size:13px;margin:0}
+@media(max-width:760px){.setup{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="setup">
+  <div class="panel">
+    <label class="g2">Lớp <select id="gSel2" class="gsel"></select></label>
+    <h2 id="unitHead">Chọn unit</h2>
+    <div class="quick">
+      <button class="chip" data-q="all">Cả năm</button>
+      <button class="chip" data-q="v1" id="qv1">Tập 1</button>
+      <button class="chip" data-q="v2" id="qv2">Tập 2</button>
+      <button class="chip" data-q="none">Bỏ chọn</button>
+    </div>
+    <div class="units" id="units"></div>
+    <div class="total" id="total"></div>
+  </div>
+  <div class="panel opt">
+    <h2>Cách chơi</h2>
+    <div class="seg" role="group" aria-label="Chế độ">
+      <button id="mShow" aria-pressed="true">Cả lớp nói</button>
+      <button id="mType" aria-pressed="false">Học sinh gõ câu</button>
+    </div>
+    <label>Đồng hồ mỗi câu
+      <select id="tSel"><option value="0">Tắt</option><option value="5">5 giây</option><option value="8">8 giây</option><option value="10" selected>10 giây</option><option value="15">15 giây</option><option value="20">20 giây</option><option value="30">30 giây</option></select>
+    </label>
+    <label><input type="checkbox" id="oAuto"> Hết giờ tự hiện đáp án, 4 giây sau sang câu mới</label>
+    <label><input type="checkbox" id="oHint"> Hiện gợi ý mẫu câu</label>
+    <label><input type="checkbox" id="oOne"> Chỉ hiện dòng đầu (một câu)</label>
+    <p class="note">Câu được bốc ngẫu nhiên, xoay vòng đều giữa các unit đã chọn và không lặp lại cho đến khi hết. Chế độ gõ chấp nhận cả dạng viết tắt và viết đầy đủ (I'm = I am).</p>
+  </div>
+</section>
+
+<script>
+const asc=(a,b)=>a.i<b.i;
+const gm=(a,b)=>!b[2].g||!a[2].g||a[2].g===b[2].g;
+const BOOKS={};
+/* ================= TIẾNG ANH 3 GLOBAL SUCCESS ================= */
+{
+const he=["cậu ấy","he"],she=["cô ấy","she"];
+BOOKS[3]={name:"Tiếng Anh 3 Global Success",vols:[[1,10],[11,20]],
+units:["Hello","Our names","Our friends","Our bodies","My hobbies","Our school","Classroom instructions","My school things","Colours","Break time activities","My family","Jobs","My house","My bedroom","At the dining table","My pets","Our toys","Playing and doing","Outdoor activities","At the zoo"],
+P:{
+name:[["Ben","Ben",{p:he,g:"m"}],["Mai","Mai",{p:she,g:"f"}],["Minh","Minh",{p:he,g:"m"}],["Lucy","Lucy",{p:she,g:"f"}],["Linh","Linh",{p:she,g:"f"}],["Mary","Mary",{p:she,g:"f"}],["Nam","Nam",{p:he,g:"m"}],["Bill","Bill",{p:he,g:"m"}]],
+teacher:[["thầy Long","Mr Long"],["cô Hoa","Ms Hoa"]],
+age:[["7","seven"],["8","eight"],["9","nine"],["10","ten"]],
+body:[["mũi","nose",{a:"a"}],["khuôn mặt","face",{a:"a"}],["bàn tay","hand",{a:"a"}],["tai","ear",{a:"an"}],["mắt","eye",{a:"an"}],["miệng","mouth",{a:"a"}]],
+touch:[["mũi","nose"],["tóc","hair"],["tai","ears"],["mắt","eyes"],["miệng","mouth"],["khuôn mặt","face"]],
+open:[["há miệng ra","mouth"],["mở mắt ra","eyes"]],
+hobby:[["hát","singing"],["vẽ","drawing"],["nhảy múa","dancing"],["bơi","swimming"],["chạy","running"],["vẽ tranh màu","painting"],["đi bộ","walking"],["nấu ăn","cooking"]],
+place:[["trường học","school"],["lớp học","classroom"],["thư viện","library"],["sân chơi","playground"],["phòng máy tính","computer room"],["phòng mĩ thuật","art room"],["phòng âm nhạc","music room"],["phòng thể chất","gym"]],
+instr:[["mở sách ra","open your book"],["gấp sách lại","close your book"],["đứng lên","stand up"],["ngồi xuống","sit down"]],
+may:[["ra ngoài","go out"],["vào lớp","come in"],["mở sách","open the book"],["ngồi xuống","sit down"],["đứng lên","stand up"],["nói tiếng Việt","speak Vietnamese"],["nói tiếng Anh","speak English"]],
+thing:[["cái bút mực","pen",{a:"a",pl:"pens"}],["cái thước kẻ","ruler",{a:"a",pl:"rulers"}],["quyển sách","book",{a:"a",pl:"books"}],["chiếc cặp sách","school bag",{a:"a",pl:"school bags"}],["cái bút chì","pencil",{a:"a",pl:"pencils"}],["cái hộp bút","pencil case",{a:"a",pl:"pencil cases"}],["quyển vở","notebook",{a:"a",pl:"notebooks"}],["cục tẩy","eraser",{a:"an",pl:"erasers"}]],
+colour:[["xanh dương","blue"],["nâu","brown"],["đỏ","red"],["vàng","yellow"],["cam","orange"],["xanh lá cây","green"],["trắng","white"],["đen","black"]],
+num:[["hai","two"],["ba","three"],["bốn","four"]],
+brk:[["chơi cờ vua","play chess"],["chơi bóng chuyền","play volleyball"],["chơi bóng rổ","play basketball"],["chơi cầu lông","play badminton"],["chơi bóng đá","play football"],["chơi bóng bàn","play table tennis"],["giải ô chữ","do word puzzles"],["trò chuyện với các bạn","chat with my friends"]],
+fam:[["mẹ","mother",{p:["bà ấy","she"],ps:"her",g:"f"}],["bố","father",{p:["ông ấy","he"],ps:"his",g:"m"}],["anh trai","brother",{p:["anh ấy","he"],ps:"his",g:"m"}],["chị gái","sister",{p:["chị ấy","she"],ps:"her",g:"f"}]],
+sib:[["anh trai","brother",{p:["anh ấy","he"]}],["chị gái","sister",{p:["chị ấy","she"]}]],
+pr:[["cậu ấy","he",{ps:"his",g:"m"}],["cô ấy","she",{ps:"her",g:"f"}]],
+age2:[["11","eleven"],["12","twelve"],["13","thirteen"],["14","fourteen"],["15","fifteen"],["16","sixteen"],["17","seventeen"],["18","eighteen"],["19","nineteen"],["20","twenty"]],
+job:[["bác sĩ","a doctor"],["tài xế","a driver"],["giáo viên","a teacher"],["công nhân","a worker"],["đầu bếp","a cook"],["y tá","a nurse"],["nông dân","a farmer"],["ca sĩ","a singer"]],
+room:[["phòng khách","living room"],["phòng ngủ","bedroom"],["nhà bếp","kitchen"],["phòng tắm","bathroom"]],
+here:[["ở đây","here"],["ở đằng kia","there"]],
+furn:[["những cái bàn","tables"],["những cái ghế","chairs"],["những quyển sách","books"],["những cái đèn","lamps"]],
+item1:[["bàn học","desk",{a:"a"}],["giường","bed",{a:"a"}],["cửa ra vào","door",{a:"a"}],["cửa sổ","window",{a:"a"}],["ghế","chair",{a:"a"}]],
+item2:[["cửa ra vào","doors"],["cửa sổ","windows"],["cái ghế","chairs"],["cái bàn học","desks"]],
+adj:[["to","big"],["nhỏ","small"],["mới","new"],["cũ","old"]],
+food:[["cơm","rice"],["nước ép","juice"],["đậu","beans"],["cá","fish"],["thịt","meat"],["bánh mì","bread"],["trứng","eggs"],["thịt gà","chicken"],["nước","water"],["sữa","milk"]],
+eat:[["bánh mì","bread"],["trứng","eggs"],["cơm","rice"],["cá","fish"],["thịt","meat"],["thịt gà","chicken"],["đậu","beans"]],
+drink:[["nước ép","juice"],["nước","water"],["sữa","milk"]],
+pet:[["con chó","dogs"],["con mèo","cats"],["con chim","birds"],["con vẹt","parrots"],["con thỏ","rabbits"],["con cá vàng","goldfish"]],
+some:[["một vài con","some"],["nhiều con","many"]],
+num2:[["hai","two"],["ba","three"],["bốn","four"]],
+toy:[["chiếc ô tô","car",{k:"ô tô",a:"a",pl:"cars"}],["con diều","kite",{k:"diều",a:"a",pl:"kites"}],["đoàn tàu hỏa","train",{k:"tàu hỏa",a:"a",pl:"trains"}],["chiếc máy bay","plane",{k:"máy bay",a:"a",pl:"planes"}],["con búp bê","doll",{k:"búp bê",a:"a",pl:"dolls"}],["chiếc xe tải","truck",{k:"xe tải",a:"a",pl:"trucks"}],["chiếc xe buýt","bus",{k:"xe buýt",a:"a",pl:"buses"}],["con tàu thủy","ship",{k:"tàu thủy",a:"a",pl:"ships"}],["con gấu bông","teddy bear",{k:"gấu bông",a:"a",pl:"teddy bears"}]],
+doing:[["viết","writing"],["nhảy múa","dancing"],["hát","singing"],["đọc sách","reading"],["chơi bóng rổ","playing basketball"],["vẽ một bức tranh","drawing a picture"],["xem TV","watching TV"],["nghe nhạc","listening to music"]],
+out:[["chạy","running"],["vẽ tranh","painting"],["đi bộ","walking"],["chơi cầu lông","playing badminton"],["chơi bóng đá","playing football"],["trượt pa-tanh","skating"],["đạp xe","cycling"],["thả diều","flying a kite"],["nhảy dây","skipping"]],
+zoo:[["con hổ","tiger",{a:"a"}],["con ngựa","horse",{a:"a"}],["con khỉ","monkey",{a:"a"}],["con công","peacock",{a:"a"}],["con voi","elephant",{a:"an"}],["con vẹt","parrot",{a:"a"}]],
+zact:[["nhảy múa","dancing"],["đếm","counting"],["đu cành cây","swinging"],["leo trèo","climbing"],["ăn","eating"]]
+},
+PAT:[
+[1,{n:"name"},[["Xin chào. Mình là {n}.","Hello. I'm {n}."]]],
+[1,{n:"name",m:"name"},[["Xin chào. Mình là {n}.","Hello. I'm {n}."],["Chào {n}. Mình là {m}.","Hi, {n}. I'm {m}."]]],
+[1,{n:"name"},[["Chào {n}. Bạn có khỏe không?","Hi, {n}. How are you?"],["Mình khỏe, cảm ơn bạn.","Fine, thank you."]]],
+[1,{n:"name",m:"name"},[["Tạm biệt, {n}.","Goodbye, {n}."],["Tạm biệt, {m}.","Bye, {m}."]]],
+[2,{n:"name"},[["Tên bạn là gì?","What's your name?"],["Tên mình là {n}.","My name's {n}."]]],
+[2,{n:"name",m:"name"},[["Chào bạn. Mình là {n}. Tên bạn là gì?","Hi. I'm {n}. What's your name?"],["Tên mình là {m}.","My name's {m}."]]],
+[2,{a:"age"},[["Bạn bao nhiêu tuổi?","How old are you?"],["Mình {a} tuổi.","I'm {a} years old."]]],
+[2,{n:"name",a:"age"},[["Tên bạn là gì?","What's your name?"],["Tên mình là {n}.","My name's {n}."],["Bạn bao nhiêu tuổi?","How old are you?"],["Mình {a} tuổi.","I'm {a} years old."]]],
+[3,{n:"name"},[["Đây là {n}.","This is {n}."],["Chào {n}.","Hi, {n}."]]],
+[3,{t:"teacher"},[["Đó là {t}.","That's {t}."],["Em chào {t}.","Hello, {t}."]]],
+[3,{n:"name"},[["Đây có phải là {n} không?","Is this {n}?"],["Đúng vậy.","Yes, it is."]]],
+[3,{n:"name",m:"name"},[["Đó có phải là {n} không?","Is that {n}?"],["Không phải. Đó là {m}.","No, it isn't. It's {m}."]]],
+[3,{n:"name"},[["Đây là bạn của mình, {n}.","This is my friend, {n}."]]],
+[3,{t:"teacher"},[["Đây là giáo viên của mình, {t}.","This is my teacher, {t}."]]],
+[4,{b:"body"},[["Đây là cái gì?","What's this?"],["Đó là {b}.","It's {b.a} {b}."]]],
+[4,{x:"touch"},[["Hãy chạm vào {x} của bạn!","Touch your {x}!"]]],
+[4,{o:"open"},[["Hãy {o}!","Open your {o}!"]]],
+[4,{},[["Chúng ta chơi một trò chơi nhé!","Let's play a game!"],["Được.","OK."]]],
+[5,{h:"hobby"},[["Sở thích của bạn là gì?","What's your hobby?"],["Đó là {h}.","It's {h}."]]],
+[5,{h:"hobby"},[["Sở thích của bạn là gì?","What's your hobby?"],["Mình thích {h}.","I like {h}."]]],
+[5,{n:"name",h:"hobby"},[["Sở thích của bạn là gì, {n}?","What's your hobby, {n}?"],["{h}.","{h}."]]],
+[5,{h:"hobby"},[["Sở thích của mình là {h}.","My hobby is {h}."]]],
+[6,{p:"place"},[["Đây có phải là {p} của chúng ta không?","Is this our {p}?"],["Đúng vậy.","Yes, it is."]]],
+[6,{p:"place"},[["Đây có phải là {p} của chúng ta không?","Is this our {p}?"],["Không phải.","No, it isn't."]]],
+[6,{p:"place"},[["Chúng ta cùng đi đến {p} nhé!","Let's go to the {p}."],["Được, đi thôi.","OK, let's go."]],v=>v.p.i>0],
+[6,{},[["Nhìn bức tranh này. Đây có phải là trường của chúng ta không?","Look at this picture. Is this our school?"],["Đúng vậy. Đó là trường của chúng ta.","Yes, it is. It's our school."]]],
+[7,{t:"teacher",i:"instr"},[["Chúng em chào {t}.","Good morning, {t}."],["Chào cả lớp. Mời các em {i}.","Hello, class. {i}, please!"]]],
+[7,{i:"instr"},[["Mời các em {i}.","{i}, please!"]]],
+[7,{m:"may"},[["Em có thể {m} không ạ?","May I {m}?"],["Được, em có thể.","Yes, you can."]]],
+[7,{m:"may"},[["Em có thể {m} không ạ?","May I {m}?"],["Không, em không thể.","No, you can't."]]],
+[7,{t:"teacher",m:"may"},[["Thưa {t}, em có thể {m} không ạ?","{t}, may I {m}?"],["Được, em có thể.","Yes, you can."]]],
+[8,{t:"thing"},[["Mình có một {t}.","I have {t.a} {t}."]]],
+[8,{n:"name",t:"thing"},[["Nhìn này, {n}. Mình có một {t}.","Look, {n}. I have {t.a} {t}."],["Nó đẹp đấy. Mình thích nó.","It's nice. I like it."]]],
+[8,{t:"thing"},[["Mình cũng có một {t}.","I have {t.a} {t}, too."]]],
+[8,{t:"thing"},[["Bạn có {t} không?","Do you have {t.a} {t}?"],["Có.","Yes, I do."]]],
+[8,{t:"thing"},[["Bạn có {t} không?","Do you have {t.a} {t}?"],["Không.","No, I don't."]]],
+[9,{c:"colour"},[["Nó màu gì?","What colour is it?"],["Nó màu {c}.","It's {c}."]]],
+[9,{t:"thing",c:"colour"},[["Bạn có {t} không?","Do you have {t.a} {t}?"],["Có.","Yes, I do."],["Nó màu gì?","What colour is it?"],["Nó màu {c}.","It's {c}."]]],
+[9,{c:"colour"},[["Chúng màu gì?","What colour are they?"],["Chúng màu {c}.","They're {c}."]]],
+[9,{t:"thing",c:"colour"},[["Bạn có {t} không? (số nhiều)","Do you have {t.pl}?"],["Có.","Yes, I do."],["Chúng màu gì?","What colour are they?"],["Chúng màu {c}.","They're {c}."]]],
+[9,{k:"num",t:"thing",c:"colour"},[["Mình có {k} {t} màu {c}.","I have {k} {c} {t.pl}."]]],
+[10,{b:"brk"},[["Mình {b} vào giờ ra chơi.","I {b} at break time."]]],
+[10,{b:"brk"},[["Bạn làm gì vào giờ ra chơi?","What do you do at break time?"],["Mình {b}.","I {b}."]]],
+[10,{b:"brk",n:"name",c:"brk"},[["Mình {b} vào giờ ra chơi. Còn bạn thì sao, {n}?","I {b} at break time. What about you, {n}?"],["Mình {c}.","I {c}."]]],
+[10,{b:"brk"},[["Đến giờ ra chơi rồi. Chúng ta {b} nhé!","It's break time. Let's {b}."],["Được!","OK!"]],v=>v.b.i<6],
+[11,{f:"fam"},[["Đây là ai?","Who's this?"],["Đó là {f} của mình.","It's my {f}."]]],
+[11,{f:"fam"},[["Kia là ai?","Who's that?"],["Đó là {f} của mình.","It's my {f}."]]],
+[11,{s:"sib",a:"age2"},[["Đây là {s} của mình.","This is my {s}."],["{s.p} bao nhiêu tuổi?","How old is {s.p}?"],["{s.p} {a} tuổi.","{s.p}'s {a} years old."]]],
+[11,{s:"sib",a:"age2"},[["{s} của bạn bao nhiêu tuổi?","How old is your {s}?"],["{s.p} {a} tuổi.","{s.p}'s {a}."]]],
+[12,{f:"fam",j:"job"},[["Đây là {f} của mình.","This is my {f}."],["{f.p} làm nghề gì?","What's {f.ps} job?"],["{f.p} là {j}.","{f.p}'s {j}."]]],
+[12,{p:"pr",j:"job"},[["{p} làm nghề gì?","What's {p.ps} job?"],["{p} là {j}.","{p}'s {j}."]]],
+[12,{p:"pr",j:"job"},[["{p} có phải là {j} không?","Is {p} {j}?"],["Đúng vậy.","Yes, {p} is."]]],
+[12,{p:"pr",j:"job",k:"job"},[["{p} có phải là {j} không?","Is {p} {j}?"],["Không phải. {p} là {k}.","No, {p} isn't. {p}'s {k}."]]],
+[13,{r:"room",h:"here"},[["{r} ở đâu?","Where's the {r}?"],["Nó {h}.","It's {h}."]]],
+[13,{r:"room",h:"here"},[["{r} của bạn ở đâu?","Where's your {r}?"],["Nó {h}.","It's {h}."]],v=>v.r.i===1],
+[13,{f:"furn",r:"room"},[["{f} ở đâu?","Where are the {f}?"],["Chúng ở trong {r}.","They're in the {r}."]]],
+[13,{f:"furn"},[["{f} ở đâu?","Where are the {f}?"],["Chúng ở trên bàn.","They're on the table."]],v=>v.f.i>1],
+[13,{},[["Mời bạn vào nhà! Ồ, mình thích ngôi nhà của bạn!","Come in, please! Wow, I like your house!"]]],
+[14,{d:"item1"},[["Đây là phòng ngủ của mình. Có một cái {d} trong phòng.","This is my bedroom. There's {d.a} {d} in the room."]]],
+[14,{k:"num2",d:"item2"},[["Có {k} {d} trong phòng.","There are {k} {d} in the room."]]],
+[14,{d:"item1",a:"adj"},[["Cái {d} thì {a}.","The {d} is {a}."]]],
+[14,{d:"item2",a:"adj"},[["Những {d} thì {a}.","The {d} are {a}."]]],
+[15,{f:"food"},[["Bạn có muốn ăn/uống một ít {f} không?","Would you like some {f}?"],["Có, cảm ơn.","Yes, please."]]],
+[15,{f:"food"},[["Bạn có muốn ăn/uống một ít {f} không?","Would you like some {f}?"],["Không, cảm ơn.","No, thanks."]]],
+[15,{f:"eat"},[["Bạn muốn ăn gì?","What would you like to eat?"],["Mình muốn một ít {f}.","I'd like some {f}, please."]]],
+[15,{f:"drink"},[["Bạn muốn uống gì?","What would you like to drink?"],["Mình muốn một ít {f}.","I'd like some {f}, please."]]],
+[16,{p:"pet"},[["Bạn có {p} nào không?","Do you have any {p}?"],["Có.","Yes, I do."]]],
+[16,{p:"pet"},[["Bạn có {p} nào không?","Do you have any {p}?"],["Không.","No, I don't."]]],
+[16,{k:"num2",p:"pet",q:"pet"},[["Mình có {k} {p}. Bạn có {q} nào không?","I have {k} {p}. Do you have any {q}?"],["Có.","Yes, I do."]],v=>v.p.i<5&&v.q.i<5],
+[16,{p:"pet",s:"some"},[["Bạn có bao nhiêu {p}?","How many {p} do you have?"],["Mình có {s}.","I have {s}."]]],
+[17,{f:"fam",t:"toy"},[["{f} của mình có một {t}.","My {f} has {t.a} {t}."],["Ồ, mình thích {t.k}!","Wow, I like {t.pl}!"]]],
+[17,{p:"pr",t:"toy"},[["{p} có một {t}.","{p} has {t.a} {t}."]]],
+[17,{k:"num2",t:"toy"},[["Họ có {k} {t}.","They have {k} {t.pl}."],["Đúng vậy.","Yes, they do."]]],
+[17,{n:"name",m:"name",k:"num2",t:"toy"},[["{n} và {m} có {k} {t}.","{n} and {m} have {k} {t.pl}."]],v=>asc(v.n,v.m)&&v.n.i<4&&v.m.i<4],
+[18,{d:"doing"},[["Bạn đang làm gì vậy?","What are you doing?"],["Mình đang {d}.","I'm {d}."]]],
+[18,{n:"name",d:"doing"},[["Chào {n}. Bạn đang làm gì vậy?","Hi, {n}. What are you doing?"],["Mình đang {d}.","I'm {d}."]]],
+[18,{n:"name"},[["Bạn đang ở đâu vậy, {n}?","Where are you, {n}?"],["Mình đang ở trong phòng của mình.","I'm in my room."]]],
+[18,{d:"doing"},[["Mẹ ơi, con đang {d}.","Mum, I'm {d}."],["Chơi vui nhé!","Have fun!"]]],
+[19,{n:"name",o:"out"},[["Nhìn kìa! {n} đang {o}.","Look! {n} is {o}."],["Đúng vậy.","Yes, {n.p} is."]]],
+[19,{p:"pr",o:"out"},[["{p} đang làm gì?","What's {p} doing?"],["{p} đang {o}.","{p}'s {o}."]]],
+[19,{n:"name"},[["{n} ở đâu?","Where's {n}?"],["{n.p} ở trong công viên.","{n.p}'s in the park."]]],
+[20,{z:"zoo"},[["Bạn nhìn thấy gì?","What can you see?"],["Mình nhìn thấy một {z}.","I can see {z.a} {z}."]]],
+[20,{n:"name",z:"zoo"},[["Bạn đang ở đâu vậy, {n}?","Where are you, {n}?"],["Mình đang ở sở thú.","I'm at the zoo."],["Bạn nhìn thấy gì?","What can you see?"],["Mình nhìn thấy một {z}.","I can see {z.a} {z}."]]],
+[20,{z:"zoo",a:"zact"},[["{z} đang làm gì?","What's the {z} doing?"],["Nó đang {a}.","It's {a}."]]]
+]};
+}
+/* ================= TIẾNG ANH 4 GLOBAL SUCCESS ================= */
+{
+const he=["cậu ấy","he"],she=["cô ấy","she"];
+BOOKS[4]={name:"Tiếng Anh 4 Global Success",vols:[[1,10],[11,20]],
+units:["My friends","Time and daily routines","My week","My birthday party","Things we can do","Our school facilities","Our timetables","My favourite subjects","Our sports day","Our summer holidays","My home","Jobs","Appearance","Daily activities","My family's weekends","Weather","In the city","At the shopping centre","The animal world","At summer camp"],
+P:{
+name:[["Minh","Minh",{p:he,g:"m"}],["Mary","Mary",{p:she,g:"f"}],["Lucy","Lucy",{p:she,g:"f"}],["Ben","Ben",{p:he,g:"m"}],["Mai","Mai",{p:she,g:"f"}],["Nam","Nam",{p:he,g:"m"}],["Linh","Linh",{p:she,g:"f"}],["Bill","Bill",{p:he,g:"m"}]],
+pr:[["cậu ấy","he",{g:"m"}],["cô ấy","she",{g:"f"}]],
+country:[["Việt Nam","Viet Nam"],["nước Anh","Britain"],["nước Mỹ","America"],["nước Úc","Australia"],["Nhật Bản","Japan"],["Xin-ga-po","Singapore"],["Ma-lai-xi-a","Malaysia"],["Thái Lan","Thailand"]],
+time:[["5 giờ","five o'clock"],["5 giờ 45","five forty-five"],["6 giờ","six o'clock"],["6 giờ 15","six fifteen"],["6 giờ 30","six thirty"],["6 giờ 45","six forty-five"],["7 giờ","seven o'clock"],["8 giờ 30","eight thirty"],["9 giờ","nine o'clock"],["10 giờ","ten o'clock"],["1 giờ 15","one fifteen"],["3 giờ 15","three fifteen"]],
+routine:[["thức dậy","get up"],["ăn sáng","have breakfast"],["đi học","go to school"],["đi ngủ","go to bed"]],
+day:[["thứ Hai","Monday",{pl:"Mondays"}],["thứ Ba","Tuesday",{pl:"Tuesdays"}],["thứ Tư","Wednesday",{pl:"Wednesdays"}],["thứ Năm","Thursday",{pl:"Thursdays"}],["thứ Sáu","Friday",{pl:"Fridays"}],["thứ Bảy","Saturday",{pl:"Saturdays"}],["Chủ nhật","Sunday",{pl:"Sundays"}]],
+weekact:[["học ở trường","study at school"],["đi học","go to school"],["làm việc nhà","do housework"],["nghe nhạc","listen to music"]],
+month:[["tháng Một","January"],["tháng Hai","February"],["tháng Ba","March"],["tháng Tư","April"],["tháng Năm","May"],["tháng Sáu","June"],["tháng Bảy","July"],["tháng Tám","August"],["tháng Chín","September"],["tháng Mười","October"],["tháng Mười Một","November"],["tháng Mười Hai","December"]],
+food:[["mứt","jam"],["khoai tây chiên","chips"],["nho","grapes"]],
+drink:[["nước ép","juice"],["nước chanh","lemonade"],["nước","water"]],
+abil:[["đi xe đạp","ride a bike"],["cưỡi ngựa","ride a horse"],["chơi đàn piano","play the piano"],["chơi đàn ghi-ta","play the guitar"],["thả diều","fly a kite"],["nhảy dây","skip"],["bơi","swim"],["trượt pa-tanh","roller skate"],["nấu ăn","cook"],["vẽ","draw"],["chơi cầu lông","play badminton"],["chơi bóng đá","play football"]],
+place6:[["ở thành phố","in the city"],["ở vùng núi","in the mountains"],["ở trong làng","in the village"],["ở thị trấn","in the town"]],
+fac:[["tòa nhà","buildings"],["sân chơi","playgrounds"],["phòng máy tính","computer rooms"],["khu vườn","gardens"]],
+num:[["hai","two"],["ba","three"],["bốn","four"],["năm","five"]],
+subj:[["tiếng Việt","Vietnamese"],["tiếng Anh","English"],["Toán","maths"],["Khoa học","science"],["Mĩ thuật","art"],["Âm nhạc","music"],["Lịch sử và Địa lí","history and geography"]],
+subjAll:[["tiếng Việt","Vietnamese"],["tiếng Anh","English"],["Toán","maths"],["Khoa học","science"],["Mĩ thuật","art"],["Âm nhạc","music"],["Giáo dục thể chất","PE"],["Tin học","IT"]],
+day5:[["thứ Hai","Mondays"],["thứ Ba","Tuesdays"],["thứ Tư","Wednesdays"],["thứ Năm","Thursdays"],["thứ Sáu","Fridays"]],
+jobwhy:[["tiếng Anh","English",{j:["giáo viên tiếng Anh","an English teacher"]}],["Âm nhạc","music",{j:["ca sĩ","a singer"]}],["Mĩ thuật","art",{j:["họa sĩ","a painter"]}],["Toán","maths",{j:["giáo viên Toán","a maths teacher"]}]],
+place10:[["ở sở thú","at the zoo"],["ở bãi biển","on the beach"],["ở khu cắm trại","at the campsite"],["ở vùng quê","in the countryside"],["ở vùng núi","in the mountains"]],
+city:[["Luân Đôn","London"],["Xít-ni","Sydney"],["Tô-ky-ô","Tokyo"],["Băng Cốc","Bangkok"]],
+addr:[["phố Trần Hưng Đạo","in Tran Hung Dao Street"],["đường Quang Trung","in Quang Trung Road"],["số 81 phố Trần Hưng Đạo","at 81 Tran Hung Dao Street"],["số 9 đường Quang Trung","at 9 Quang Trung Road"],["phố Hai Bà Trưng","in Hai Ba Trung Street"]],
+place11:[["con phố","street"],["ngôi làng","village"],["con đường","road"],["thành phố","city"]],
+adj11:[["nhộn nhịp","busy"],["yên tĩnh","quiet"],["ồn ào","noisy"],["lớn","big"]],
+fam:[["bố của bạn","your father",{a:["bố mình","he"],g:"m"}],["mẹ của bạn","your mother",{a:["mẹ mình","she"],g:"f"}],["anh trai của bạn","your brother",{a:["anh trai mình","he"],g:"m"}],["chị gái của bạn","your sister",{a:["chị gái mình","she"],g:"f"}]],
+job:[["nông dân","a farmer"],["cảnh sát","a policeman",{g:"m"}],["nhân viên văn phòng","an office worker"],["diễn viên","an actor",{g:"m"}],["nữ diễn viên","an actress",{g:"f"}],["giáo viên","a teacher"],["y tá","a nurse"]],
+wp:[["một viện dưỡng lão","at a nursing home"],["một nhà máy","at a factory"],["một trường học","at a school"],["một trang trại","on a farm"]],
+num2:[["ba","three"],["bốn","four"],["năm","five"],["sáu","six"]],
+look:[["cao","tall"],["thấp","short"],["mảnh khảnh","slim"],["to lớn","big"]],
+has:[["mái tóc ngắn","short hair"],["mái tóc dài","long hair"],["khuôn mặt tròn","a round face"],["đôi mắt to","big eyes"]],
+sib:[["anh trai","a brother"],["chị gái","a sister"]],
+tod:[["vào buổi sáng","in the morning"],["vào buổi trưa","at noon"],["vào buổi chiều","in the afternoon"],["vào buổi tối","in the evening"]],
+chore:[["lau sàn nhà","clean the floor"],["giặt quần áo","wash the clothes"],["giúp nấu ăn","help with the cooking"],["rửa bát","wash the dishes"],["làm việc nhà","do housework"]],
+we:[["thứ Bảy","Saturdays"],["Chủ nhật","Sundays"]],
+place15:[["phòng tập thể hình","gym"],["trung tâm mua sắm","shopping centre"],["trung tâm thể thao","sports centre"],["bể bơi","swimming pool"],["rạp chiếu phim","cinema"]],
+act15:[["chơi quần vợt","plays tennis"],["nấu các bữa ăn","cooks meals"],["xem phim","watches films"],["tập yoga","does yoga"]],
+weather:[["có mưa","rainy"],["có gió","windy"],["nắng","sunny"],["nhiều mây","cloudy"]],
+when16:[["cuối tuần trước","last weekend"],["hôm qua","yesterday"],["ở Sa Pa","in Sa Pa"]],
+place16:[["quầy đồ ăn","food stall"],["hiệu sách","bookshop"],["siêu thị","supermarket"],["tiệm bánh","bakery"],["công viên nước","water park"]],
+sign:[["đi","go"],["dừng lại","stop"],["đi thẳng","go straight"],["rẽ phải","turn right"],["rẽ trái","turn left"]],
+place17:[["hiệu sách","bookshop"],["siêu thị","supermarket"],["rạp chiếu phim","cinema"],["tiệm bánh","bakery"]],
+dir:[["đi thẳng","go straight"],["rẽ phải","turn right"],["rẽ trái","turn left"],["quay lại","turn round"],["đi thẳng và rẽ trái","go straight and turn left"],["đi thẳng và rẽ phải","go straight and turn right"]],
+shop:[["hiệu sách","bookshop"],["tiệm bánh","bakery"],["cửa hàng quà tặng","gift shop"],["cửa hàng đồ thể thao","sports shop"]],
+prep:[["gần","near"],["đối diện","opposite"],["phía sau","behind"]],
+item:[["áo phông","T-shirt"],["chân váy","skirt"],["cái bút","pen"],["cặp sách","school bag"]],
+price:[["20.000","twenty thousand"],["30.000","thirty thousand"],["40.000","forty thousand"],["50.000","fifty thousand"],["60.000","sixty thousand"],["70.000","seventy thousand"],["80.000","eighty thousand"],["90.000","ninety thousand"]],
+animals:[["hươu cao cổ","giraffes"],["hà mã","hippos"],["sư tử","lions"],["cá sấu","crocodiles"],["chim công","peacocks"],["chim","birds"]],
+why19:[["chim công","peacocks",{r:["nhảy múa đẹp","dance beautifully"]}],["hươu cao cổ","giraffes",{r:["chạy nhanh","run quickly"]}],["sư tử","lions",{r:["gầm to","roar loudly"]}],["chim","birds",{r:["hót vui vẻ","sing merrily"]}]],
+camp1:[["dựng lều","putting up a tent"],["đốt lửa trại","building a campfire"],["kể chuyện","telling a story"],["chụp ảnh","taking a photo"]],
+camp2:[["dựng lều","putting up a tent"],["đốt lửa trại","building a campfire"],["kể chuyện","telling a story"],["chụp ảnh","taking a photo"],["chơi kéo co","playing tug of war"],["chơi bài","playing card games"],["nhảy múa quanh lửa trại","dancing around the campfire"],["hát các bài hát","singing songs"]]
+},
+PAT:[
+[1,{c:"country"},[["Bạn đến từ đâu?","Where are you from?"],["Mình đến từ {c}.","I'm from {c}."]]],
+[1,{n:"name",c:"country"},[["Xin chào. Mình là {n}. Mình đến từ {c}.","Hello. I'm {n}. I'm from {c}."]]],
+[1,{p:"pr",c:"country"},[["{p} đến từ đâu?","Where's {p} from?"],["{p} đến từ {c}.","{p}'s from {c}."]]],
+[1,{n:"name",c:"country"},[["{n} đến từ đâu?","Where's {n} from?"],["{n.p} đến từ {c}.","{n.p}'s from {c}."]]],
+[1,{},[["Đó là ai vậy?","Who's that?"],["Đó là bạn mới của mình.","It's my new friend."]]],
+[2,{t:"time"},[["Mấy giờ rồi?","What time is it?"],["Bây giờ là {t}.","It's {t}."]]],
+[2,{t:"time"},[["Bây giờ là {t}. Chúng ta giải lao nhé.","It's {t}. Let's have a break."]]],
+[2,{r:"routine",t:"time"},[["Bạn {r} lúc mấy giờ?","What time do you {r}?"],["Mình {r} lúc {t}.","I {r} at {t}."]],v=>[[0,1,2,3],[3,4,5,6],[4,5,6,10],[8,9]][v.r.i].includes(v.t.i)],
+[3,{d:"day"},[["Hôm nay là thứ mấy?","What day is it today?"],["Hôm nay là {d}.","It's {d}."]]],
+[3,{d:"day",a:"weekact"},[["Bạn làm gì vào các ngày {d}?","What do you do on {d.pl}?"],["Mình {a}.","I {a}."]]],
+[4,{m:"month"},[["Sinh nhật của bạn là khi nào?","When's your birthday?"],["Vào {m}.","It's in {m}."]]],
+[4,{f:"food"},[["Bạn muốn ăn gì?","What do you want to eat?"],["Mình muốn một ít {f}.","I want some {f}."]]],
+[4,{f:"drink"},[["Bạn muốn uống gì?","What do you want to drink?"],["Mình muốn một ít {f}.","I want some {f}."]]],
+[4,{n:"name"},[["Chúc mừng sinh nhật, {n}!","Happy birthday, {n}."],["Cảm ơn bạn.","Thank you."]]],
+[4,{},[["Bạn đang làm gì vậy?","What are you doing?"],["Mình đang làm một chiếc mũ cho bữa tiệc sinh nhật.","I'm making a hat for my birthday party."]]],
+[5,{a:"abil"},[["Bạn có thể {a} không?","Can you {a}?"],["Có, mình có thể.","Yes, I can."]]],
+[5,{a:"abil"},[["Bạn có thể {a} không?","Can you {a}?"],["Không, mình không thể.","No, I can't."]]],
+[5,{a:"abil"},[["Mình có thể {a}.","I can {a}."]]],
+[5,{n:"name",a:"abil"},[["{n} có thể {a} không?","Can {n} {a}?"],["Có, {n.p} có thể.","Yes, {n.p} can."]]],
+[5,{p:"pr",a:"abil",b:"abil"},[["{p} có thể {a} không?","Can {p} {a}?"],["Không, {p} không thể, nhưng {p} có thể {b}.","No, {p} can't, but {p} can {b}."]]],
+[6,{p:"place6"},[["Trường của bạn ở đâu?","Where's your school?"],["Trường mình {p}.","It's {p}."]]],
+[6,{f:"fac",k:"num"},[["Trường bạn có bao nhiêu {f}?","How many {f} are there at your school?"],["Có {k} {f}.","There are {k}."]]],
+[6,{f:"fac"},[["Trường bạn có bao nhiêu {f}?","How many {f} are there at your school?"],["Có một {f}.","There is one."]]],
+[7,{a:"subj",b:"subj"},[["Hôm nay bạn có những môn học nào?","What subjects do you have today?"],["Mình có môn {a} và môn {b}.","I have {a} and {b}."]],v=>v.a.i<6&&v.b.i<6],
+[7,{a:"subj",d:"day5"},[["Khi nào bạn có môn {a}?","When do you have {a}?"],["Mình có môn đó vào các ngày {d}.","I have it on {d}."]]],
+[7,{a:"subj",d:"day5",e:"day5"},[["Khi nào bạn có môn {a}?","When do you have {a}?"],["Mình có môn đó vào các ngày {d} và {e}.","I have it on {d} and {e}."]],v=>asc(v.d,v.e)],
+[8,{a:"subjAll"},[["Môn học yêu thích của bạn là gì?","What's your favourite subject?"],["Đó là môn {a}.","It's {a}."]]],
+[8,{a:"jobwhy"},[["Tại sao bạn thích môn {a}?","Why do you like {a}?"],["Bởi vì mình muốn trở thành {a.j}.","Because I want to be {a.j}."]]],
+[8,{a:"subjAll"},[["Mình thích môn {a}.","I like {a}."]]],
+[9,{m:"month"},[["Ngày hội thể thao của bạn là khi nào?","When's your sports day?"],["Vào {m}.","It's in {m}."]]],
+[9,{m:"month"},[["Ngày hội thể thao của bạn vào {m} phải không?","Is your sports day in {m}?"],["Đúng vậy.","Yes, it is."]]],
+[9,{m:"month",k:"month"},[["Ngày hội thể thao của bạn vào {m} phải không?","Is your sports day in {m}?"],["Không phải. Nó vào {k}.","No, it isn't. It's in {k}."]]],
+[9,{m:"month"},[["Ngày hội thể thao của chúng mình vào {m}.","Our sports day is in {m}."]]],
+[10,{p:"place10"},[["Cuối tuần trước bạn có {p} không?","Were you {p} last weekend?"],["Có, mình có ở đó.","Yes, I was."]]],
+[10,{p:"place10",q:"place10"},[["Cuối tuần trước bạn có {p} không?","Were you {p} last weekend?"],["Không. Mình đã {q}.","No, I wasn't. I was {q}."]]],
+[10,{p:"place10"},[["Cuối tuần trước mình đã {p}.","I was {p} last weekend."]]],
+[10,{c:"city"},[["Mùa hè năm ngoái bạn đã ở đâu?","Where were you last summer?"],["Mình đã ở {c}.","I was in {c}."]]],
+[10,{c:"city",n:"name"},[["Mùa hè năm ngoái bạn có ở {c} không, {n}?","Were you in {c} last summer, {n}?"],["Không, mình không ở đó.","No, I wasn't."]]],
+[11,{a:"addr"},[["Bạn sống ở đâu?","Where do you live?"],["Mình sống ở {a}.","I live {a}."]]],
+[11,{p:"place11",j:"adj11"},[["{p} đó như thế nào?","What's the {p} like?"],["Đó là một {p} {j}.","It's a {j} {p}."]]],
+[11,{},[["Bạn có thể đến bữa tiệc của mình không?","Can you come to my party?"],["Có, mình có thể.","Yes, I can."]]],
+[11,{d:"day"},[["Bữa tiệc sinh nhật của mình vào {d}.","My birthday party is on {d}."]]],
+[12,{f:"fam",j:"job"},[["{f} làm nghề gì?","What does {f} do?"],["{f.a} là {j}.","{f.a}'s {j}."]],v=>gm(v.f,v.j)],
+[12,{p:"pr",j:"job"},[["{p} làm nghề gì?","What does {p} do?"],["{p} là {j}.","{p}'s {j}."]],v=>gm(v.p,v.j)],
+[12,{f:"fam",w:"wp"},[["{f} làm việc ở đâu?","Where does {f} work?"],["{f.a} làm việc ở {w}.","{f.a} works {w}."]]],
+[12,{p:"pr",w:"wp"},[["{p} làm việc ở đâu?","Where does {p} work?"],["{p} làm việc ở {w}.","{p} works {w}."]]],
+[12,{k:"num2"},[["Gia đình bạn có bao nhiêu người?","How many people are there in your family?"],["Có {k} người.","There are {k}."]]],
+[13,{p:"pr",a:"look"},[["{p} trông như thế nào?","What does {p} look like?"],["{p} {a}.","{p}'s {a}."]]],
+[13,{f:"fam",a:"look"},[["{f} trông như thế nào?","What does {f} look like?"],["{f.a} {a}.","{f.a}'s {a}."]]],
+[13,{p:"pr",a:"look",b:"look"},[["{p} trông như thế nào?","What does {p} look like?"],["{p} {a} và {b}.","{p}'s {a} and {b}."]],v=>v.a.i<2&&v.b.i>=2],
+[13,{p:"pr",h:"has"},[["{p} trông như thế nào?","What does {p} look like?"],["{p} có {h}.","{p} has {h}."]]],
+[13,{f:"fam",h:"has"},[["{f} trông như thế nào?","What does {f} look like?"],["{f.a} có {h}.","{f.a} has {h}."]]],
+[13,{a:"look"},[["Họ trông như thế nào?","What do they look like?"],["Họ rất {a}.","They're very {a}."]]],
+[13,{s:"sib"},[["Bạn có {s} không?","Do you have {s}?"],["Có.","Yes, I do."]]],
+[14,{t:"tod"},[["Khi nào bạn xem TV?","When do you watch TV?"],["Mình xem TV {t}.","I watch TV {t}."]]],
+[14,{t:"tod",c:"chore"},[["Bạn làm gì {t}?","What do you do {t}?"],["Mình {c}.","I {c}."]]],
+[14,{},[["Sở thích của bạn là gì?","What's your hobby?"],["Mình thích xem TV.","I like watching TV."]]],
+[14,{d:"we"},[["Bạn làm gì vào các ngày {d}?","What do you do on {d}?"],["Mình làm việc nhà.","I do housework."]]],
+[15,{f:"fam",d:"we",p:"place15"},[["{f} đi đâu vào các ngày {d}?","Where does {f} go on {d}?"],["{f.a} đi đến {p}.","{f.a} goes to the {p}."]]],
+[15,{p:"pr",d:"we",q:"place15"},[["{p} đi đâu vào các ngày {d}?","Where does {p} go on {d}?"],["{p} đi đến {q}.","{p} goes to the {q}."]]],
+[15,{f:"fam",d:"we",a:"act15"},[["{f} làm gì vào các ngày {d}?","What does {f} do on {d}?"],["{f.a} {a}.","{f.a} {a}."]]],
+[15,{p:"pr",a:"act15"},[["{p} làm gì ở đó?","What does {p} do there?"],["{p} {a}.","{p} {a}."]]],
+[16,{t:"when16",w:"weather"},[["Thời tiết {t} như thế nào?","What was the weather like {t}?"],["Trời {w}.","It was {w}."]]],
+[16,{w:"weather"},[["Thời tiết hôm nay như thế nào?","What's the weather like today?"],["Trời {w}.","It's {w}."]]],
+[16,{p:"place16"},[["Bạn có muốn đi đến {p} không?","Do you want to go to the {p}?"],["Tuyệt! Chúng ta đi thôi.","Great! Let's go."]]],
+[16,{p:"place16"},[["Bạn có muốn đi đến {p} không?","Do you want to go to the {p}?"],["Xin lỗi, mình không thể.","Sorry, I can't."]]],
+[16,{},[["Cuối tuần trước bạn đã ở đâu?","Where were you last weekend?"],["Mình đã ở Sa Pa.","I was in Sa Pa."]]],
+[17,{g:"sign"},[["Nó ghi gì vậy?","What does it say?"],["Nó ghi \"{g}\".","It says \"{g}\"."]]],
+[17,{p:"place17",d:"dir"},[["Làm thế nào để mình đến được {p}?","How can I get to the {p}?"],["{d}.","{d}."]]],
+[17,{p:"place17"},[["Có một {p} ở phố Hòa Bình.","There's a {p} in Hoa Binh Street."],["Chúng ta đến đó bằng cách nào?","How can we get there?"]]],
+[17,{},[["Chúng mình muốn mua vài quyển sách.","We want to buy some books."]]],
+[18,{a:"shop",p:"prep",b:"shop"},[["{a} ở đâu?","Where's the {a}?"],["Nó ở {p} {b}.","It's {p} the {b}."]]],
+[18,{a:"shop",b:"shop",c:"shop"},[["{a} ở đâu?","Where's the {a}?"],["Nó ở giữa {b} và {c}.","It's between the {b} and the {c}."]],v=>asc(v.b,v.c)],
+[18,{a:"shop",p:"prep",b:"shop"},[["Xin lỗi! {a} ở đâu ạ?","Excuse me! Where's the {a}, please?"],["Nó ở {p} {b}.","It's {p} the {b}."]]],
+[18,{i:"item",c:"price"},[["{i} giá bao nhiêu?","How much is the {i}?"],["Nó giá {c} đồng.","It's {c} dong."]]],
+[19,{a:"animals"},[["Những con vật này là gì?","What are these animals?"],["Chúng là {a}.","They're {a}."]]],
+[19,{a:"why19"},[["Tại sao bạn thích {a}?","Why do you like {a}?"],["Bởi vì chúng {a.r}.","Because they {a.r}."]]],
+[19,{a:"why19"},[["Chúng là {a}. Mình thích chúng.","They're {a}. I like them."]]],
+[19,{a:"animals"},[["Mình thích {a}.","I like {a}."]]],
+[20,{p:"pr",a:"camp1"},[["{p} đang làm gì?","What's {p} doing?"],["{p} đang {a}.","{p}'s {a}."]]],
+[20,{n:"name",a:"camp1"},[["{n} đang làm gì?","What's {n} doing?"],["{n.p} đang {a}.","{n.p}'s {a}."]]],
+[20,{a:"camp2"},[["Họ đang làm gì?","What are they doing?"],["Họ đang {a}.","They're {a}."]]],
+[20,{n:"name"},[["{n} có ở đó không?","Is {n} there?"],["Có, {n.p} có ở đó.","Yes, {n.p} is."]]],
+[20,{n:"name",m:"name"},[["{n} và {m} có ở khu cắm trại không?","Are {n} and {m} at the campsite?"],["Có, họ có ở đó.","Yes, they are."]],v=>asc(v.n,v.m)]
+]};
+}
+for(const g in BOOKS){const P=BOOKS[g].P;for(const k in P)P[k].forEach((it,i)=>{it.i=i;it[2]=it[2]||{}})}
+
+{
+const fill=(t,v,L)=>{
+  let r=t.replace(/\{(\w+)(?:\.(\w+))?\}/g,(_,k,f)=>{const it=v[k];if(!f)return it[L];const x=it[2][f];return Array.isArray(x)?x[L]:x});
+  return r.replace(/(^|[.!?]\s+)(["“]?)(\p{Ll})/gu,(_,a,q,c)=>a+q+c.toUpperCase())};
+const hintOf=t=>t.replace(/\{[^}]+\}/g,"___");
+const expand=b=>b.combos||(b.combos=b.PAT.map(([u,s,l,ok])=>{
+  const ks=Object.keys(s);let out=[{}];
+  for(const k of ks){const nx=[];for(const o of out)for(const it of b.P[s[k]]){
+    if(ks.some(j=>j!==k&&s[j]===s[k]&&o[j]===it))continue;nx.push({...o,[k]:it})}out=nx}
+  return ok?out.filter(ok):out}));
+const range=(a,z)=>[...Array(z-a+1)].map((_,i)=>a+i);
+
+const $=id=>document.getElementById(id);
+let st={grade:3,sel:{},mode:"show",secs:10,auto:false,hint:false,one:false,score:[0,0]};
+try{const s=JSON.parse(localStorage.getItem("pxmc")||"null");if(s)st={...st,...s}}catch(e){}
+const hg=parseInt((location.hash.match(/lop-(\d+)/)||[])[1]);if(hg>=1&&hg<=12)st.grade=hg;
+const save=()=>{try{localStorage.setItem("pxmc",JSON.stringify(st))}catch(e){}};
+window.claude?.hot?.snapshot?.(()=>st);
+const book=()=>BOOKS[st.grade];
+const sel=()=>{const b=book();if(!b)return[];if(!st.sel[st.grade])st.sel[st.grade]=range(1,b.units.length);return st.sel[st.grade]};
+
+let seen=new Set(),cur=null,n=0,timer=null,left=0,autoT=null,checked=false;
+
+function gradesUI(){
+  const opts=range(1,12).map(g=>`<option value="${g}">Lớp ${g}${BOOKS[g]?" – "+BOOKS[g].name.replace(/^Tiếng Anh \d+ /,""):" (sắp có)"}</option>`).join("");
+  for(const id of ["gSel","gSel2"]){const s=$(id);if(s.options.length!==12)s.innerHTML=opts;s.value=String(st.grade)}
+  const b=book();
+  $("bookLine").textContent=b?`${b.name} · ${b.units.length} unit · mẫu câu bám Lesson 1–2 từng unit, từ thay thế lấy trong SGK.`:`Lớp ${st.grade}: chưa có dữ liệu, đang cập nhật.`;
+}
+function unitsUI(){
+  const b=book();const us=sel();
+  $("unitHead").textContent=b?`Chọn unit – lớp ${st.grade}`:`Lớp ${st.grade}`;
+  document.querySelector(".quick").style.display=b?"flex":"none";
+  if(!b){$("units").innerHTML="";$("total").textContent="Lớp này chưa có dữ liệu. Hãy chọn lớp có màu sáng ở thanh trên cùng.";return}
+  $("qv1").textContent=`Tập 1 (Unit ${b.vols[0][0]}–${b.vols[0][1]})`;$("qv2").textContent=`Tập 2 (Unit ${b.vols[1][0]}–${b.vols[1][1]})`;
+  $("units").innerHTML=b.units.map((t,i)=>`<button class="u" data-u="${i+1}" aria-pressed="${us.includes(i+1)}"><b>${i+1}</b><span>${t}<small>${b.PAT.filter(p=>p[0]===i+1).length} mẫu câu</small></span></button>`).join("");
+  const C=expand(b);
+  const tot=b.PAT.reduce((s,p,i)=>s+(us.includes(p[0])?C[i].length:0),0);
+  const np=b.PAT.filter(p=>us.includes(p[0])).length;
+  $("total").innerHTML=us.length?`Đang chọn <b>${us.length}</b> unit · <b>${np}</b> mẫu câu · <b>${tot.toLocaleString("vi-VN")}</b> câu khác nhau`:"Chưa chọn unit nào.";
+}
+function draw(){
+  const b=book();const us=sel();if(!b||!us.length)return null;const C=expand(b);
+  for(let t=0;t<80;t++){
+    const u=us[Math.random()*us.length|0];
+    const ps=b.PAT.map((p,i)=>i).filter(i=>b.PAT[i][0]===u);if(!ps.length)continue;
+    const pi=ps[Math.random()*ps.length|0];const c=C[pi];const ci=Math.random()*c.length|0;
+    const key=st.grade+":"+pi+":"+ci;if(seen.has(key)&&t<79)continue;seen.add(key);return{u,pi,v:c[ci]};
+  }
+  return null;
+}
+function next(){
+  clearTimeout(autoT);checked=false;const card=$("card");card.classList.remove("show");
+  const b=book();cur=draw();
+  if(!cur){
+    $("uTag").textContent="Lớp "+st.grade;$("uName").textContent=b?b.name:"Đang cập nhật";$("cnt").textContent="";
+    $("lines").innerHTML=b?`<div class="soon"><div class="vi">Hãy chọn ít nhất một unit ở bên dưới.</div></div>`:`<div class="soon"><div class="vi">Lớp ${st.grade} đang được cập nhật.</div><p>Dữ liệu mẫu câu của lớp này chưa được nạp. Các lớp đã có dữ liệu hiện sáng ở thanh "Lớp" phía trên.</p></div>`;
+    $("typ").innerHTML="";$("hint").innerHTML="";stopT();$("tWrap").style.visibility="hidden";return}
+  n++;
+  let L=b.PAT[cur.pi][2];if(st.one)L=L.slice(0,1);
+  cur.vi=L.map(l=>fill(l[0],cur.v,0));cur.en=L.map(l=>fill(l[1],cur.v,1));cur.h=L.map(l=>hintOf(l[1]));
+  $("uTag").textContent=`Lớp ${st.grade} · Unit ${cur.u}`;$("uName").textContent=b.units[cur.u-1];$("cnt").textContent="Câu "+n;
+  const one=cur.vi.length===1;
+  $("lines").innerHTML=cur.vi.map((t,i)=>`<div class="ln ${i%2?"b":""}"${one?' style="grid-template-columns:minmax(0,1fr)"':""}>${one?"":`<span class="who">${i%2?"B":"A"}</span>`}<div><div class="vi"></div><div class="en"></div></div></div>`).join("");
+  $("lines").querySelectorAll(".vi").forEach((e,i)=>e.textContent=cur.vi[i]);
+  $("lines").querySelectorAll(".en").forEach((e,i)=>e.textContent=cur.en[i]);
+  $("hint").innerHTML="<b>Mẫu câu:</b> ";$("hint").append(cur.h.join("  –  "));
+  card.classList.toggle("hinted",st.hint);card.classList.toggle("typing",st.mode==="type");
+  $("typ").innerHTML=st.mode==="type"?cur.en.map((_,i)=>`<input id="in${i}" autocomplete="off" spellcheck="false" placeholder="${one?"Gõ câu tiếng Anh":"Câu "+(i%2?"B":"A")+" bằng tiếng Anh"}">`).join("")+`<div class="verdict" id="verd"></div>`:"";
+  if(st.mode==="type")$("in0").focus();
+  $("bReveal").textContent=st.mode==="type"?"Kiểm tra":"Hiện đáp án";
+  startT();
+}
+function stopT(){clearInterval(timer);timer=null}
+function startT(){
+  stopT();const bar=$("tBar");$("tWrap").style.visibility=st.secs?"visible":"hidden";
+  if(!st.secs)return;left=st.secs*10;bar.style.transform="scaleX(1)";
+  timer=setInterval(()=>{left--;bar.style.transform=`scaleX(${Math.max(0,left/(st.secs*10))})`;
+    if(left<=0){stopT();if(st.auto){reveal();autoT=setTimeout(next,4000)}}},100);
+}
+const norm=s=>{s=s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[“”"]/g,"");
+  const m={"i'm":"i am","it's":"it is","he's":"he is","she's":"she is","they're":"they are","what's":"what is","where's":"where is","when's":"when is","who's":"who is","that's":"that is","name's":"name is","there's":"there is","let's":"let us","i'd":"i would","can't":"cannot","isn't":"is not","wasn't":"was not","don't":"do not","doesn't":"does not"};
+  s=s.replace(/[a-z]+'[a-z]+/g,w=>m[w]||w).replace(/can not/g,"cannot");
+  return s.replace(/[^a-z0-9' ]+/g," ").replace(/\s+/g," ").trim()};
+function reveal(){
+  if(!cur)return;stopT();
+  if(st.mode==="type"&&!checked){
+    checked=true;let all=true;
+    cur.en.forEach((a,i)=>{const el=$("in"+i);const ok=norm(el.value)===norm(a);all=all&&ok;el.classList.add(ok?"good":"wrong")});
+    const v=$("verd");v.textContent=all?"Chính xác! Giỏi lắm.":"Chưa đúng, xem đáp án màu vàng nhé.";v.className="verdict "+(all?"good":"wrong");
+  }
+  $("card").classList.add("show");
+}
+function speak(){
+  if(!cur||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();cur.en.forEach(t=>{const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.85;speechSynthesis.speak(u)})}catch(e){}
+}
+function present(){
+  document.body.classList.toggle("present");
+  const on=document.body.classList.contains("present");$("bPresent").textContent=on?"Thoát trình chiếu":"Trình chiếu";
+  try{if(on&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}
+}
+function syncOpts(){
+  $("mShow").setAttribute("aria-pressed",st.mode==="show");$("mType").setAttribute("aria-pressed",st.mode==="type");
+  $("tSel").value=String(st.secs);$("oAuto").checked=st.auto;$("oHint").checked=st.hint;$("oOne").checked=st.one;
+  $("sA").textContent=st.score[0];$("sB").textContent=st.score[1];
+}
+function setGrade(g){st.grade=g;save();n=0;seen=new Set();gradesUI();unitsUI();next()}
+
+for(const id of ["gSel","gSel2"])$(id).addEventListener("change",e=>setGrade(+e.target.value));
+$("units").addEventListener("click",e=>{const b=e.target.closest(".u");if(!b)return;const u=+b.dataset.u;const us=sel();
+  st.sel[st.grade]=us.includes(u)?us.filter(x=>x!==u):[...us,u].sort((a,b)=>a-b);save();unitsUI();n=0;next()});
+document.querySelector(".quick").addEventListener("click",e=>{const q=e.target.dataset.q;const b=book();if(!q||!b)return;
+  st.sel[st.grade]=q==="all"?range(1,b.units.length):q==="v1"?range(...b.vols[0]):q==="v2"?range(...b.vols[1]):[];save();unitsUI();n=0;next()});
+$("score").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  st.score[b.dataset.t]=Math.max(0,st.score[b.dataset.t]+ +b.dataset.d);save();syncOpts()});
+$("mShow").onclick=()=>{st.mode="show";save();syncOpts();next()};
+$("mType").onclick=()=>{st.mode="type";save();syncOpts();next()};
+$("tSel").onchange=e=>{st.secs=+e.target.value;save();if(cur)startT()};
+$("oAuto").onchange=e=>{st.auto=e.target.checked;save()};
+$("oHint").onchange=e=>{st.hint=e.target.checked;save();$("card").classList.toggle("hinted",st.hint)};
+$("oOne").onchange=e=>{st.one=e.target.checked;save();next()};
+$("bReveal").onclick=reveal;$("bNext").onclick=next;$("bSpeak").onclick=speak;$("bPresent").onclick=present;
+document.addEventListener("keydown",e=>{
+  const typing=e.target.tagName==="INPUT"&&e.target.type!=="checkbox";
+  if(typing){if(e.key==="Enter"){e.preventDefault();checked?next():reveal()}return}
+  if(e.target.tagName==="SELECT")return;
+  if(e.key===" "){e.preventDefault();reveal()}
+  else if(e.key==="ArrowRight"||e.key==="Enter"){e.preventDefault();next()}
+  else if(e.key==="s"||e.key==="S")speak();
+  else if(e.key==="f"||e.key==="F")present();
+});
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&document.body.classList.contains("present"))present()});
+
+gradesUI();unitsUI();syncOpts();next();
+}
+
+</script>
+<script>
+if("serviceWorker" in navigator && location.protocol==="https:"){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}
+</script>
+</body>
+</html>

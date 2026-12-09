@@ -1,0 +1,24 @@
+APP "PHẢN XẠ MẪU CÂU TIẾNG ANH" (PWA)
+
+Thư mục này là một app web cài được. Đưa cả thư mục lên GitHub Pages
+(hoặc Netlify / Cloudflare Pages), mở link bằng Chrome rồi bấm "Cài đặt".
+
+CÁC FILE
+- index.html            : toàn bộ game và dữ liệu câu (biến BOOKS)
+- manifest.webmanifest  : tên app, biểu tượng, màu
+- sw.js                 : cho phép chạy khi không có mạng
+- icons/                : biểu tượng app
+
+CÀI LÊN MÁY
+- Máy tính (Chrome/Edge): mở link, bấm biểu tượng "Cài đặt" ở cuối thanh địa chỉ.
+- Android (Chrome): mở link, bấm ⋮, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng".
+- iPhone/iPad (Safari): mở link, bấm nút Chia sẻ, chọn "Thêm vào MH chính".
+
+CẬP NHẬT
+1. Thay index.html bằng bản mới.
+2. Mở sw.js, tăng số phiên bản: "pxmc-v1" thành "pxmc-v2" (lần sau v3...).
+3. Commit và push. App trên máy sẽ tự nhận bản mới ở lần mở kế tiếp khi có mạng.
+
+TẠO FILE APK ANDROID (tùy chọn)
+Vào https://www.pwabuilder.com, dán link GitHub Pages của app, chọn Android
+và tải gói về. Gói này cài được trên điện thoại Android hoặc đưa lên Google Play.
