@@ -90,7 +90,7 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không tìm được nguồn chia Tập 1/Tập 2 chính thức; tôi tạm chia unit 1–5 là Tập 1, 6–10 là Tập 2 (chia đều theo vị trí giữa sách) — bạn nên đối chiếu lại với sách giấy.
 - Mẫu câu dựa trên câu hỏi–đáp mô tả đơn giản bám từ vựng từng unit (cùng lưu ý về ngữ pháp như lớp 7–10 — không gắn với điểm ngữ pháp A closer look/Grammar chưa xác minh đầy đủ), dùng "mình–bạn".
 - 10 unit, 31 mẫu câu, ~70 câu khác nhau có thể sinh ra.
-- Kiểm tra bằng Node: không lỗi cấu trúc. Đã sửa 1 lỗi phát hiện qua mẫu câu sinh thử: mạo từ tiếng Anh "a/an" bị lẫn vào câu tiếng Việt ở 6 mẫu câu dùng trường `{x.a}` (unit 2, 3, 6, 7, 10) — sửa lại câu tiếng Việt dùng `{x}` thường, chỉ giữ `{x.a}` ở câu tiếng Anh.
+- Kiểm tra bằng Node: ban đầu không lỗi cấu trúc. Đã sửa 1 lỗi phát hiện qua mẫu câu sinh thử: mạo từ tiếng Anh "a/an" bị lẫn vào câu tiếng Việt ở 6 mẫu câu dùng trường `{x.a}` (unit 2, 3, 6, 7, 10). Sau đó rà soát lại kỹ hơn (xem mục "Sửa lỗi sau rà soát lại" cuối file) còn phát hiện thêm 1 lỗi tương tự với trường `{x.pl}` ở unit 8, và lỗi nghĩa ở unit 5 (từ "renewable" bị gán sai cho câu về động vật) — đã sửa toàn bộ.
 - File mẫu: `kiem-tra/lop-11.txt`.
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 11".
@@ -101,11 +101,27 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không tìm được nguồn chia Tập 1/Tập 2 chính thức; tôi tạm chia unit 1–5 là Tập 1, 6–10 là Tập 2 (chia đều theo vị trí giữa sách, giống lớp 10 và 11) — bạn nên đối chiếu lại với sách giấy.
 - Mẫu câu dựa trên câu hỏi–đáp và câu mô tả đơn giản bám từ vựng từng unit (cùng lưu ý về ngữ pháp như các lớp 7–11), dùng "mình–bạn".
 - 10 unit, 38 mẫu câu, ~67 câu khác nhau có thể sinh ra.
-- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi ngữ pháp phát hiện qua mẫu câu sinh thử (40 câu) — đã tránh lại lỗi mạo từ a/an lẫn vào câu tiếng Việt gặp ở lớp 11 bằng cách không dùng trường `{x.a}` trong câu tiếng Việt khi thiết kế mẫu câu lớp này.
+- Kiểm tra bằng Node: ban đầu không lỗi cấu trúc. Sau khi rà soát lại kỹ hơn (xem mục "Sửa lỗi sau rà soát lại" cuối file) phát hiện và đã sửa: câu tiếng Việt unit 5 bị lẫn tiếng Anh do dùng trường `{n.pl}`; câu "Săn bắt trái phép là bất hợp pháp" ở unit 8 bị lặp nghĩa; câu "Learning helps you acquire your knowledge" ở unit 10 dùng từ "acquire" không tự nhiên với "your knowledge".
 - File mẫu: `kiem-tra/lop-12.txt`.
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 12".
 
+## Sửa lỗi sau rà soát lại (sau khi xong lớp 12)
+
+Sau khi hoàn tất lớp 12, tôi đã nâng cấp `check.js` để tự động phát hiện mọi trường hợp một trường mở rộng chỉ-tiếng-Anh (như `{x.a}`, `{x.pl}`, `{x.ing}`, `{x.past}`) bị dùng nhầm trong câu tiếng Việt của mẫu câu (PAT), thay vì chỉ dò bằng mắt qua mẫu câu sinh thử ngẫu nhiên. Chạy lại cho tất cả các lớp mới thêm (1, 2, 5–12):
+
+- Phát hiện và sửa: lớp 11 unit 8 (`{s.pl}` lẫn vào câu Việt "Life skills rất quan trọng...") và lớp 12 unit 5 (`{n.pl}` lẫn vào câu Việt "Công ty đó có wages tốt không?") — cả hai đã sửa thành dùng `{x}` thường trong câu Việt, giữ `{x.pl}` chỉ ở câu Anh.
+- Sửa thêm các lỗi về nghĩa phát hiện khi đọc lại toàn bộ (không chỉ 40 câu mẫu mà toàn bộ số câu có thể sinh ra của lớp 10, 11, 12):
+  - Lớp 11 unit 5: nhóm tính từ `envAdj5` gán nhầm "renewable" (có thể tái tạo) vào mẫu câu về động vật ("Many animals are renewable" — vô nghĩa) và gán nhầm nghĩa "extinct" = "có nguy cơ tuyệt chủng" (đúng ra "extinct" = "tuyệt chủng", còn "có nguy cơ tuyệt chủng" là "endangered"). Đã sửa: nhóm chỉ còn "vulnerable" (dễ bị tổn thương) và "extinct" (tuyệt chủng) với nghĩa đúng.
+  - Lớp 11 unit 10: mẫu câu "Have you ever been to an ecosystem?" không hợp lý vì hệ sinh thái không phải một nơi để "đến thăm" như rạn san hô/rừng nhiệt đới/vườn quốc gia. Đã tách "ecosystem" ra khỏi nhóm đó, thêm câu cố định riêng "Hệ sinh thái này rất đa dạng." / "This ecosystem is very diverse."
+  - Lớp 12 unit 8: câu "Săn bắt trái phép là bất hợp pháp." / "Poaching is illegal." bị lặp nghĩa (nói "săn trái phép là bất hợp pháp" = thừa). Đã sửa thành "Săn bắt trái phép đang đe dọa động vật hoang dã." / "Poaching is threatening wildlife."
+  - Lớp 12 unit 10: câu mẫu "Learning helps you acquire your knowledge." dùng từ "acquire" không tự nhiên khi đi với "your knowledge" (nên là "acquire new knowledge" hoặc dùng động từ khác). Đã đổi nhóm `learnVerb10` từ {broaden, acquire} thành {broaden, maintain} — cả hai đều tự nhiên với "your knowledge".
+- Đã chạy lại `check.js` cho toàn bộ 10 lớp mới thêm: không còn lỗi cấu trúc và không còn lỗi rò tiếng Anh vào câu Việt.
+- Đã sinh lại TOÀN BỘ số câu có thể có (không chỉ mẫu ngẫu nhiên) cho lớp 10 (51 câu), 11 (70 câu), 12 (67 câu) và đọc lại thủ công — không còn phát hiện lỗi khác.
+- Lưu ý: lớp 3 và lớp 4 là dữ liệu có sẵn từ trước (không thuộc phạm vi công việc "thêm lớp còn thiếu" lần này), nhưng công cụ kiểm tra mới cũng phát hiện lớp 3 có 1 lỗi rò tiếng Anh tương tự ở unit 17 (nhóm "toy", trường `{t.k}`) và lớp 4 unit 3 chỉ có 2 mẫu câu (dưới mức tối thiểu 3). Tôi KHÔNG sửa hai lỗi này vì nằm ngoài phạm vi yêu cầu (chỉ thêm lớp mới, không sửa dữ liệu lớp 3/4 có sẵn) — báo để bạn tự quyết định có muốn sửa không.
+- sw.js đã bump thêm lên `"pxmc-v12"`.
+- Commit riêng cho đợt sửa lỗi này: "Sửa lỗi lớp 11, 12" (không dùng lại message "Thêm lớp n").
+
 ## Hoàn tất tất cả các lớp
 
-Đã thêm đầy đủ dữ liệu cho lớp 1, 2, 5, 6, 7, 8, 9, 10, 11, 12 theo đúng thứ tự yêu cầu. Không có unit nào ở bất kỳ lớp nào thiếu nguồn từ vựng (tất cả đều tra được qua vietjack.com hoặc loigiaihay.com). Các điểm cần đối chiếu lại với sách giấy (do nguồn online không ghi rõ): phần chia Tập 1/Tập 2 của lớp 1, 10, 11, 12 (đã tạm chia đều theo vị trí giữa sách), và phần ngữ pháp chi tiết (A closer look/Grammar) của lớp 6–12 (mẫu câu dùng câu hỏi–đáp mô tả đơn giản bám từ vựng, không gắn với một điểm ngữ pháp riêng chưa xác minh đầy đủ qua trang nguồn).
+Đã thêm đầy đủ dữ liệu cho lớp 1, 2, 5, 6, 7, 8, 9, 10, 11, 12 theo đúng thứ tự yêu cầu, và đã sửa các lỗi phát hiện được sau khi rà soát lại toàn diện (xem mục trên). Không có unit nào ở bất kỳ lớp nào thiếu nguồn từ vựng (tất cả đều tra được qua vietjack.com hoặc loigiaihay.com). Các điểm cần đối chiếu lại với sách giấy (do nguồn online không ghi rõ): phần chia Tập 1/Tập 2 của lớp 1, 10, 11, 12 (đã tạm chia đều theo vị trí giữa sách), và phần ngữ pháp chi tiết (A closer look/Grammar) của lớp 6–12 (mẫu câu dùng câu hỏi–đáp mô tả đơn giản bám từ vựng, không gắn với một điểm ngữ pháp riêng chưa xác minh đầy đủ qua trang nguồn). Lớp 3 và lớp 4 (dữ liệu có sẵn từ trước, không thuộc phạm vi lần này) có 2 vấn đề nhỏ phát hiện được nhưng chưa sửa — xem chi tiết ở mục "Sửa lỗi sau rà soát lại" trên.

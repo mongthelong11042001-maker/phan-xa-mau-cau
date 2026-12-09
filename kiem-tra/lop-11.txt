@@ -1,165 +1,47 @@
-[Unit 5 - Global warming]
-VI: Nhiều loài động vật đang có nguy cơ tuyệt chủng.
-EN: Many animals are extinct.
-
-[Unit 10 - The ecosystem]
-VI: Chuỗi thức ăn rất quan trọng với tự nhiên.
-EN: Food chain is very important to nature.
-
-[Unit 10 - The ecosystem]
-VI: Đa dạng sinh học rất quan trọng với tự nhiên.
-EN: Biodiversity is very important to nature.
-
-[Unit 6 - Preserving our heritage]
-VI: Chúng ta nên khôi phục các di sản văn hóa.
-EN: We should restore cultural heritage.
-
-[Unit 6 - Preserving our heritage]
-VI: Phong cảnh ở đây rất đẹp và cổ kính.
-EN: The landscape here is very beautiful and ancient.
-
-[Unit 5 - Global warming]
-VI: Nhiều loài động vật đang có nguy cơ tuyệt chủng.
-EN: Many animals are extinct.
-
-[Unit 4 - ASEAN and Viet Nam]
-VI: Chúng ta nên thúc đẩy sự đoàn kết.
-EN: We should promote solidarity.
-
-[Unit 3 - Cities of the future]
-VI: Cảm biến giao thông giúp thành phố hoạt động hiệu quả hơn.
-EN: Traffic sensors help the city operate more efficiently.
-
-[Unit 4 - ASEAN and Viet Nam]
-VI: Bạn có nhận được học bổng không?
-EN: Did you get a scholarship?
-VI: Có, mình đã nhận được.
-EN: Yes, I did.
-
-[Unit 10 - The ecosystem]
-VI: Nhiều loài đang có nguy cơ tuyệt chủng.
-EN: Many species are endangered.
-
-[Unit 4 - ASEAN and Viet Nam]
-VI: Bạn có nhận được học bổng không?
-EN: Did you get a scholarship?
-VI: Có, mình đã nhận được.
-EN: Yes, I did.
-
-[Unit 3 - Cities of the future]
-VI: Thành phố này có vườn trên sân thượng không?
-EN: Does this city have a roof garden?
-VI: Có, có nhiều.
-EN: Yes, there are many.
-
-[Unit 7 - Education options for school-leavers]
-VI: Bạn muốn có bằng cử nhân không?
-EN: Do you want to get a bachelor's degree?
-VI: Có, mình muốn.
-EN: Yes, I do.
-
-[Unit 2 - The generation gap]
-VI: Gia đình bạn có xung đột không?
-EN: Does your family have a conflict?
-VI: Có, đôi khi có.
-EN: Yes, sometimes.
-
-[Unit 2 - The generation gap]
-VI: Gia đình bạn có khoảng cách thế hệ không?
-EN: Does your family have a generation gap?
-VI: Có, đôi khi có.
-EN: Yes, sometimes.
+[Unit 9 - Social issues]
+VI: Nạn nhân cần được giúp đỡ.
+EN: The victim needs help.
 
 [Unit 8 - Becoming independent]
-VI: Life skills rất quan trọng với học sinh.
-EN: Life skills are very important for students.
-
-[Unit 5 - Global warming]
-VI: Chất gây ô nhiễm gây hại cho môi trường.
-EN: Pollutant harms the environment.
+VI: Bạn có tự tin không?
+EN: Are you confident?
+VI: Có, mình khá tự tin.
+EN: Yes, I'm quite confident.
 
 [Unit 8 - Becoming independent]
 VI: Bạn xử lý vấn đề đó thế nào?
 EN: How do you deal with that problem?
 VI: Mình cố gắng tự giải quyết.
 EN: I try to deal with it myself.
-
-[Unit 9 - Social issues]
-VI: Nạn nhân cần được giúp đỡ.
-EN: The victim needs help.
-
-[Unit 4 - ASEAN and Viet Nam]
-VI: Chúng ta nên thúc đẩy sự đoàn kết.
-EN: We should promote solidarity.
-
-[Unit 7 - Education options for school-leavers]
-VI: Bạn có muốn theo học giáo dục đại học không?
-EN: Do you want to pursue higher education?
-VI: Có, mình muốn.
-EN: Yes, I do.
-
-[Unit 3 - Cities of the future]
-VI: Cảm biến giao thông giúp thành phố hoạt động hiệu quả hơn.
-EN: Traffic sensors help the city operate more efficiently.
 
 [Unit 10 - The ecosystem]
 VI: Khu vực sống rất quan trọng với tự nhiên.
 EN: Habitat is very important to nature.
 
-[Unit 1 - A long and healthy life]
-VI: Bệnh truyền nhiễm có thể lây lan nhanh không?
-EN: Can infection spread quickly?
-VI: Có, nó có thể.
-EN: Yes, it can.
-
 [Unit 4 - ASEAN and Viet Nam]
-VI: Bạn có muốn làm tình nguyện viên không?
-EN: Do you want to be a volunteer?
-VI: Có, mình muốn.
-EN: Yes, I do.
+VI: Chúng ta nên tăng cường sự đoàn kết.
+EN: We should strengthen solidarity.
 
-[Unit 5 - Global warming]
-VI: Sự nóng lên toàn cầu là một vấn đề nghiêm trọng.
-EN: Global warming is a serious problem.
-
-[Unit 7 - Education options for school-leavers]
-VI: Trường này có kỳ thi đầu vào không?
-EN: Does this school have an entrance exam?
-VI: Có, có.
-EN: Yes, it does.
-
-[Unit 8 - Becoming independent]
-VI: Bạn xử lý vấn đề đó thế nào?
-EN: How do you deal with that problem?
-VI: Mình cố gắng tự giải quyết.
-EN: I try to deal with it myself.
-
-[Unit 10 - The ecosystem]
-VI: Bạn đã từng đến hệ sinh thái chưa?
-EN: Have you ever been to an ecosystem?
-VI: Rồi, mình đã đến rồi.
-EN: Yes, I have.
-
-[Unit 3 - Cities of the future]
-VI: Bạn nghĩ thành phố này đáng sống không?
-EN: Do you think this city is liveable?
-VI: Mình nghĩ nó khá đáng sống.
-EN: I think it's quite liveable.
-
-[Unit 4 - ASEAN and Viet Nam]
-VI: Chúng ta nên thúc đẩy sự đoàn kết.
-EN: We should promote solidarity.
-
-[Unit 3 - Cities of the future]
-VI: Bạn nghĩ thành phố này đáng sống không?
-EN: Do you think this city is liveable?
-VI: Mình nghĩ nó khá đáng sống.
-EN: I think it's quite liveable.
+[Unit 2 - The generation gap]
+VI: Gia đình bạn có giờ giới nghiêm không?
+EN: Does your family have a curfew?
+VI: Có, đôi khi có.
+EN: Yes, sometimes.
 
 [Unit 7 - Education options for school-leavers]
 VI: Bạn muốn có bằng cử nhân không?
 EN: Do you want to get a bachelor's degree?
 VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 6 - Preserving our heritage]
+VI: Chúng ta nên khôi phục các di sản văn hóa.
+EN: We should restore cultural heritage.
+
+[Unit 1 - A long and healthy life]
+VI: Bạn có tập thể dục mỗi ngày không?
+EN: Do you work out every day?
+VI: Có, mình có.
 EN: Yes, I do.
 
 [Unit 6 - Preserving our heritage]
@@ -168,23 +50,291 @@ EN: Have you ever visited a citadel?
 VI: Rồi, mình đã đến rồi.
 EN: Yes, I have.
 
-[Unit 2 - The generation gap]
-VI: Gia đình bạn có giờ giới nghiêm không?
-EN: Does your family have a curfew?
-VI: Có, đôi khi có.
-EN: Yes, sometimes.
+[Unit 9 - Social issues]
+VI: Sự nghèo đói ảnh hưởng đến nhiều người.
+EN: Poverty affects many people.
 
-[Unit 10 - The ecosystem]
-VI: Bạn đã từng đến rừng nhiệt đới chưa?
-EN: Have you ever been to a tropical forest?
+[Unit 6 - Preserving our heritage]
+VI: Bạn đã từng đến thành trì nào chưa?
+EN: Have you ever visited a citadel?
 VI: Rồi, mình đã đến rồi.
 EN: Yes, I have.
 
+[Unit 2 - The generation gap]
+VI: Gia đình bạn có khoảng cách thế hệ không?
+EN: Does your family have a generation gap?
+VI: Có, đôi khi có.
+EN: Yes, sometimes.
+
 [Unit 3 - Cities of the future]
-VI: Thành phố này có thành phố thông minh không?
-EN: Does this city have a smart city?
+VI: Bạn nghĩ thành phố này bền vững không?
+EN: Do you think this city is sustainable?
+VI: Mình nghĩ nó khá bền vững.
+EN: I think it's quite sustainable.
+
+[Unit 3 - Cities of the future]
+VI: Bạn nghĩ thành phố này quá tải, chật ních không?
+EN: Do you think this city is overcrowded?
+VI: Mình nghĩ nó khá quá tải, chật ních.
+EN: I think it's quite overcrowded.
+
+[Unit 7 - Education options for school-leavers]
+VI: Bạn có muốn theo học giáo dục đại học không?
+EN: Do you want to pursue higher education?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 3 - Cities of the future]
+VI: Thành phố này có nhà chọc trời không?
+EN: Does this city have a skyscraper?
 VI: Có, có nhiều.
 EN: Yes, there are many.
+
+[Unit 1 - A long and healthy life]
+VI: Ngộ độc thực phẩm có thể lây lan nhanh không?
+EN: Can food poisoning spread quickly?
+VI: Có, nó có thể.
+EN: Yes, it can.
+
+[Unit 3 - Cities of the future]
+VI: Cảm biến giao thông giúp thành phố hoạt động hiệu quả hơn.
+EN: Traffic sensors help the city operate more efficiently.
+
+[Unit 10 - The ecosystem]
+VI: Hệ sinh thái này rất đa dạng.
+EN: This ecosystem is very diverse.
+
+[Unit 3 - Cities of the future]
+VI: Cảm biến giao thông giúp thành phố hoạt động hiệu quả hơn.
+EN: Traffic sensors help the city operate more efficiently.
+
+[Unit 8 - Becoming independent]
+VI: Kỹ năng sống rất quan trọng với học sinh.
+EN: Life skills are very important for students.
+
+[Unit 6 - Preserving our heritage]
+VI: Chúng ta nên khôi phục các di sản văn hóa.
+EN: We should restore cultural heritage.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: ASEAN coi trọng sự đoàn kết.
+EN: ASEAN values solidarity.
+
+[Unit 6 - Preserving our heritage]
+VI: Phong cảnh ở đây rất đẹp và cổ kính.
+EN: The landscape here is very beautiful and ancient.
+
+[Unit 10 - The ecosystem]
+VI: Hệ sinh thái này rất đa dạng.
+EN: This ecosystem is very diverse.
+
+[Unit 1 - A long and healthy life]
+VI: Bạn có tập thể dục mỗi ngày không?
+EN: Do you work out every day?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 8 - Becoming independent]
+VI: Bạn xử lý vấn đề đó thế nào?
+EN: How do you deal with that problem?
+VI: Mình cố gắng tự giải quyết.
+EN: I try to deal with it myself.
+
+[Unit 10 - The ecosystem]
+VI: Bạn đã từng đến vườn quốc gia chưa?
+EN: Have you ever been to a national park?
+VI: Rồi, mình đã đến rồi.
+EN: Yes, I have.
+
+[Unit 1 - A long and healthy life]
+VI: Bạn có tập thể dục mỗi ngày không?
+EN: Do you work out every day?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 9 - Social issues]
+VI: Sự nghèo đói ảnh hưởng đến nhiều người.
+EN: Poverty affects many people.
+
+[Unit 1 - A long and healthy life]
+VI: Bệnh lao có thể lây lan nhanh không?
+EN: Can tuberculosis spread quickly?
+VI: Có, nó có thể.
+EN: Yes, it can.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: Chúng ta nên thúc đẩy sự đoàn kết.
+EN: We should promote solidarity.
+
+[Unit 9 - Social issues]
+VI: Áp lực từ bạn bè là một vấn đề cần quan tâm.
+EN: Peer pressure is an issue that needs attention.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: ASEAN coi trọng cộng đồng.
+EN: ASEAN values community.
+
+[Unit 9 - Social issues]
+VI: Áp lực từ bạn bè là một vấn đề cần quan tâm.
+EN: Peer pressure is an issue that needs attention.
+
+[Unit 1 - A long and healthy life]
+VI: Bệnh lao có thể lây lan nhanh không?
+EN: Can tuberculosis spread quickly?
+VI: Có, nó có thể.
+EN: Yes, it can.
+
+[Unit 3 - Cities of the future]
+VI: Thành phố này có nhà chọc trời không?
+EN: Does this city have a skyscraper?
+VI: Có, có nhiều.
+EN: Yes, there are many.
+
+[Unit 3 - Cities of the future]
+VI: Bạn nghĩ thành phố này đáng sống không?
+EN: Do you think this city is liveable?
+VI: Mình nghĩ nó khá đáng sống.
+EN: I think it's quite liveable.
+
+[Unit 2 - The generation gap]
+VI: Bố mẹ bạn có trưởng thành không?
+EN: Are your parents mature?
+VI: Có, họ khá trưởng thành.
+EN: Yes, they are quite mature.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: ASEAN coi trọng cộng đồng.
+EN: ASEAN values community.
+
+[Unit 3 - Cities of the future]
+VI: Bạn nghĩ thành phố này bền vững không?
+EN: Do you think this city is sustainable?
+VI: Mình nghĩ nó khá bền vững.
+EN: I think it's quite sustainable.
+
+[Unit 2 - The generation gap]
+VI: Bố mẹ bạn có cởi mở không?
+EN: Are your parents open-minded?
+VI: Có, họ khá cởi mở.
+EN: Yes, they are quite open-minded.
+
+[Unit 9 - Social issues]
+VI: Sự nghèo đói ảnh hưởng đến nhiều người.
+EN: Poverty affects many people.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: Bạn có nhận được học bổng không?
+EN: Did you get a scholarship?
+VI: Có, mình đã nhận được.
+EN: Yes, I did.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: Chúng ta nên tăng cường sự đoàn kết.
+EN: We should strengthen solidarity.
+
+[Unit 6 - Preserving our heritage]
+VI: Chúng ta nên khôi phục các di sản văn hóa.
+EN: We should restore cultural heritage.
+
+[Unit 10 - The ecosystem]
+VI: Hệ sinh thái này rất đa dạng.
+EN: This ecosystem is very diverse.
+
+[Unit 1 - A long and healthy life]
+VI: Bệnh truyền nhiễm có thể lây lan nhanh không?
+EN: Can infection spread quickly?
+VI: Có, nó có thể.
+EN: Yes, it can.
+
+[Unit 1 - A long and healthy life]
+VI: Bạn có ăn uống điều độ mỗi ngày không?
+EN: Do you eat properly every day?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 7 - Education options for school-leavers]
+VI: Trường này có kỳ thi đầu vào không?
+EN: Does this school have an entrance exam?
+VI: Có, có.
+EN: Yes, it does.
+
+[Unit 6 - Preserving our heritage]
+VI: Bạn đã từng đến công trình kiến trúc cổ nào chưa?
+EN: Have you ever visited a monument?
+VI: Rồi, mình đã đến rồi.
+EN: Yes, I have.
+
+[Unit 10 - The ecosystem]
+VI: Nhiều loài đang có nguy cơ tuyệt chủng.
+EN: Many species are endangered.
+
+[Unit 6 - Preserving our heritage]
+VI: Bạn đã từng đến đền nào chưa?
+EN: Have you ever visited a temple?
+VI: Rồi, mình đã đến rồi.
+EN: Yes, I have.
+
+[Unit 10 - The ecosystem]
+VI: Khu vực sống rất quan trọng với tự nhiên.
+EN: Habitat is very important to nature.
+
+[Unit 9 - Social issues]
+VI: Sự bắt nạt là một vấn đề cần quan tâm.
+EN: Bullying is an issue that needs attention.
+
+[Unit 8 - Becoming independent]
+VI: Bạn xử lý vấn đề đó thế nào?
+EN: How do you deal with that problem?
+VI: Mình cố gắng tự giải quyết.
+EN: I try to deal with it myself.
+
+[Unit 8 - Becoming independent]
+VI: Bạn có độc lập không?
+EN: Are you independent?
+VI: Có, mình khá độc lập.
+EN: Yes, I'm quite independent.
+
+[Unit 5 - Global warming]
+VI: Chất gây ô nhiễm gây hại cho môi trường.
+EN: Pollutant harms the environment.
+
+[Unit 5 - Global warming]
+VI: Mực nước biển là một vấn đề nghiêm trọng.
+EN: Sea level is a serious problem.
+
+[Unit 2 - The generation gap]
+VI: Bạn dùng mạng xã hội nhiều không?
+EN: Do you use social media a lot?
+VI: Có, mình dùng khá nhiều.
+EN: Yes, I use it quite a lot.
+
+[Unit 9 - Social issues]
+VI: Nạn nhân cần được giúp đỡ.
+EN: The victim needs help.
+
+[Unit 2 - The generation gap]
+VI: Bạn dùng mạng xã hội nhiều không?
+EN: Do you use social media a lot?
+VI: Có, mình dùng khá nhiều.
+EN: Yes, I use it quite a lot.
+
+[Unit 2 - The generation gap]
+VI: Bố mẹ bạn có cởi mở không?
+EN: Are your parents open-minded?
+VI: Có, họ khá cởi mở.
+EN: Yes, they are quite open-minded.
+
+[Unit 8 - Becoming independent]
+VI: Kỹ năng quản lý thời gian rất quan trọng với học sinh.
+EN: Time management skills are very important for students.
+
+[Unit 4 - ASEAN and Viet Nam]
+VI: ASEAN coi trọng sự đoàn kết.
+EN: ASEAN values solidarity.
+
+[Unit 3 - Cities of the future]
+VI: Cảm biến giao thông giúp thành phố hoạt động hiệu quả hơn.
+EN: Traffic sensors help the city operate more efficiently.
 
 [Unit 8 - Becoming independent]
 VI: Bạn xử lý vấn đề đó thế nào?
@@ -193,10 +343,10 @@ VI: Mình cố gắng tự giải quyết.
 EN: I try to deal with it myself.
 
 [Unit 4 - ASEAN and Viet Nam]
-VI: ASEAN coi trọng cộng đồng.
-EN: ASEAN values community.
+VI: ASEAN coi trọng sự ổn định.
+EN: ASEAN values stability.
 
-[Unit 6 - Preserving our heritage]
-VI: Chúng ta nên khôi phục các di sản văn hóa.
-EN: We should restore cultural heritage.
+[Unit 5 - Global warming]
+VI: Nhiều loài động vật đang dễ bị tổn thương.
+EN: Many animals are vulnerable.
 

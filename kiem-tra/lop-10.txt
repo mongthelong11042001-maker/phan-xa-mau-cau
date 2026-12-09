@@ -2,99 +2,49 @@
 VI: Chúng ta nên giảm dấu chân cacbon của mình.
 EN: We should reduce our carbon footprint.
 
-[Unit 1 - Family life]
-VI: Ai là người nội trợ trong nhà bạn?
-EN: Who's the homemaker in your family?
-VI: Bố mình là người nội trợ.
-EN: My father is the homemaker.
-
-[Unit 6 - Gender equality]
-VI: Bạo lực gia đình gây hại cho nạn nhân.
-EN: Domestic violence harms the victim.
-
 [Unit 8 - New ways to learn]
-VI: Hãy lập một lịch trình học tập.
-EN: Make a study schedule.
+VI: Hãy tập trung và tránh những điều gây xao nhãng.
+EN: Focus and avoid distractions.
 
-[Unit 4 - For a better community]
-VI: Tình nguyện viên rất hào phóng với thời gian của họ.
-EN: Volunteers are generous with their time.
+[Unit 3 - Music]
+VI: Bạn có thích cuộc thi âm nhạc này không?
+EN: Do you like this music competition?
+VI: Có, mình thích.
+EN: Yes, I do.
 
-[Unit 5 - Inventions]
-VI: Thiết bị này cần cài đặt phần mềm mới.
-EN: This device needs to install new software.
+[Unit 1 - Family life]
+VI: Mỗi người nên có trách nhiệm với việc nhà.
+EN: Everyone should have responsibility for housework.
 
 [Unit 9 - Protecting the environment]
 VI: Nạn phá rừng gây ra nhiều hậu quả nghiêm trọng.
 EN: Deforestation causes serious consequences.
 
-[Unit 4 - For a better community]
-VI: Tình nguyện viên rất hào phóng với thời gian của họ.
-EN: Volunteers are generous with their time.
-
-[Unit 5 - Inventions]
-VI: Phát minh đó rất có giá trị.
-EN: That invention is very valuable.
-
-[Unit 3 - Music]
-VI: Giám khảo rất ấn tượng với thí sinh đó.
-EN: The judge was impressed with that participant.
-
 [Unit 2 - Humans and the environment]
-VI: Chúng ta nên giảm dấu chân cacbon của mình.
-EN: We should reduce our carbon footprint.
+VI: Sản phẩm này có bền vững không?
+EN: Is this product sustainable?
+VI: Có, nó rất bền vững.
+EN: Yes, it's very sustainable.
 
-[Unit 8 - New ways to learn]
-VI: Bạn nghĩ gì về làm việc nhóm?
-EN: What do you think of teamwork?
-VI: Mình nghĩ nó rất hiệu quả.
-EN: I think it's very effective.
-
-[Unit 7 - Vietnam and international organisations]
-VI: Các chuyên gia kỹ thuật đã đến giúp đỡ.
-EN: Technical experts came to help.
-
-[Unit 5 - Inventions]
-VI: Phát minh đó rất có giá trị.
-EN: That invention is very valuable.
-
-[Unit 6 - Gender equality]
-VI: Phụ nữ có thể làm bác sĩ phẫu thuật được không?
-EN: Can women be surgeons?
-VI: Có, họ có thể.
-EN: Yes, they can.
+[Unit 9 - Protecting the environment]
+VI: Chúng ta nên bảo vệ môi trường sống không?
+EN: Should we protect habitats?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
 
 [Unit 9 - Protecting the environment]
 VI: Biến đổi khí hậu khiến nhiều loài bị nguy cấp.
 EN: Climate change makes many species endangered.
 
-[Unit 9 - Protecting the environment]
-VI: Nạn phá rừng gây ra nhiều hậu quả nghiêm trọng.
-EN: Deforestation causes serious consequences.
-
-[Unit 5 - Inventions]
-VI: Phát minh đó rất có giá trị.
-EN: That invention is very valuable.
-
-[Unit 5 - Inventions]
-VI: Phát minh đó rất có giá trị.
-EN: That invention is very valuable.
-
-[Unit 3 - Music]
-VI: Bạn có thích nhạc cụ này không?
-EN: Do you like this musical instrument?
-VI: Có, mình thích.
-EN: Yes, I do.
-
-[Unit 3 - Music]
-VI: Giám khảo rất ấn tượng với thí sinh đó.
-EN: The judge was impressed with that participant.
-
 [Unit 6 - Gender equality]
-VI: Phụ nữ có thể làm lính cứu hỏa được không?
-EN: Can women be firefighters?
-VI: Có, họ có thể.
-EN: Yes, they can.
+VI: Nam và nữ nên được đối xử bình đẳng.
+EN: Men and women should be treated equally.
+
+[Unit 8 - New ways to learn]
+VI: Bạn nghĩ gì về học trực tuyến?
+EN: What do you think of online learning?
+VI: Mình nghĩ nó rất hiệu quả.
+EN: I think it's very effective.
 
 [Unit 7 - Vietnam and international organisations]
 VI: Tổ chức đó tham gia vào hoạt động gì?
@@ -103,46 +53,18 @@ VI: Họ tham gia vào tiêm vắc-xin cho trẻ em.
 EN: They take part in vaccinating children.
 
 [Unit 6 - Gender equality]
-VI: Nam và nữ nên được đối xử bình đẳng.
-EN: Men and women should be treated equally.
-
-[Unit 10 - Ecotourism]
-VI: Khách du lịch nên khám phá chợ nổi không?
-EN: Should tourists explore the floating market?
-VI: Có, họ nên.
-EN: Yes, they should.
-
-[Unit 6 - Gender equality]
-VI: Phụ nữ có thể làm lính cứu hỏa được không?
-EN: Can women be firefighters?
-VI: Có, họ có thể.
-EN: Yes, they can.
-
-[Unit 2 - Humans and the environment]
-VI: Hãy sử dụng phương tiện giao thông công cộng nhiều hơn.
-EN: Let's use public transport more.
-
-[Unit 6 - Gender equality]
-VI: Nam và nữ nên được đối xử bình đẳng.
-EN: Men and women should be treated equally.
-
-[Unit 7 - Vietnam and international organisations]
-VI: Các chuyên gia kỹ thuật đã đến giúp đỡ.
-EN: Technical experts came to help.
-
-[Unit 6 - Gender equality]
 VI: Bạo lực gia đình gây hại cho nạn nhân.
 EN: Domestic violence harms the victim.
 
-[Unit 7 - Vietnam and international organisations]
-VI: Các chuyên gia kỹ thuật đã đến giúp đỡ.
-EN: Technical experts came to help.
+[Unit 2 - Humans and the environment]
+VI: Chúng ta nên giảm dấu chân cacbon của mình.
+EN: We should reduce our carbon footprint.
 
-[Unit 10 - Ecotourism]
-VI: Khách du lịch nên mua quà lưu niệm không?
-EN: Should tourists buy souvenirs?
-VI: Có, họ nên.
-EN: Yes, they should.
+[Unit 2 - Humans and the environment]
+VI: Sản phẩm này có thân thiện với môi trường không?
+EN: Is this product eco-friendly?
+VI: Có, nó rất thân thiện với môi trường.
+EN: Yes, it's very eco-friendly.
 
 [Unit 9 - Protecting the environment]
 VI: Chúng ta nên bảo vệ hệ sinh thái không?
@@ -151,32 +73,164 @@ VI: Có, chúng ta nên.
 EN: Yes, we should.
 
 [Unit 3 - Music]
-VI: Giám khảo rất ấn tượng với thí sinh đó.
-EN: The judge was impressed with that participant.
-
-[Unit 7 - Vietnam and international organisations]
-VI: Các chuyên gia kỹ thuật đã đến giúp đỡ.
-EN: Technical experts came to help.
-
-[Unit 9 - Protecting the environment]
-VI: Biến đổi khí hậu khiến nhiều loài bị nguy cấp.
-EN: Climate change makes many species endangered.
-
-[Unit 8 - New ways to learn]
-VI: Hãy tập trung và tránh những điều gây xao nhãng.
-EN: Focus and avoid distractions.
+VI: Bạn có thích nhạc cụ này không?
+EN: Do you like this musical instrument?
+VI: Có, mình thích.
+EN: Yes, I do.
 
 [Unit 1 - Family life]
-VI: Ai là người nội trợ trong nhà bạn?
-EN: Who's the homemaker in your family?
-VI: Bố mình là người nội trợ.
-EN: My father is the homemaker.
+VI: Mỗi người nên có trách nhiệm với việc nhà.
+EN: Everyone should have responsibility for housework.
+
+[Unit 5 - Inventions]
+VI: Thiết bị này cần cài đặt phần mềm mới.
+EN: This device needs to install new software.
 
 [Unit 4 - For a better community]
 VI: Tình nguyện viên rất hào phóng với thời gian của họ.
 EN: Volunteers are generous with their time.
 
+[Unit 1 - Family life]
+VI: Mỗi người nên có trách nhiệm với việc nhà.
+EN: Everyone should have responsibility for housework.
+
+[Unit 1 - Family life]
+VI: Gia đình mình có sự gắn bó rất chặt chẽ.
+EN: My family has a strong bond.
+
+[Unit 5 - Inventions]
+VI: Phát minh đó rất có giá trị.
+EN: That invention is very valuable.
+
+[Unit 5 - Inventions]
+VI: Thiết bị này cần cài đặt phần mềm mới.
+EN: This device needs to install new software.
+
+[Unit 7 - Vietnam and international organisations]
+VI: Tổ chức đó tham gia vào hoạt động gì?
+EN: What activity does the organisation take part in?
+VI: Họ tham gia vào tiêm vắc-xin cho trẻ em.
+EN: They take part in vaccinating children.
+
+[Unit 8 - New ways to learn]
+VI: Hãy lập một lịch trình học tập.
+EN: Make a study schedule.
+
+[Unit 10 - Ecotourism]
+VI: Chúng ta nên là khách du lịch có trách nhiệm.
+EN: We should be responsible tourists.
+
+[Unit 10 - Ecotourism]
+VI: Khách du lịch nên mua quà lưu niệm không?
+EN: Should tourists buy souvenirs?
+VI: Có, họ nên.
+EN: Yes, they should.
+
+[Unit 1 - Family life]
+VI: Gia đình mình có sự gắn bó rất chặt chẽ.
+EN: My family has a strong bond.
+
+[Unit 2 - Humans and the environment]
+VI: Hãy sử dụng phương tiện giao thông công cộng nhiều hơn.
+EN: Let's use public transport more.
+
+[Unit 7 - Vietnam and international organisations]
+VI: Việt Nam đã cam kết đầu tư vào kinh tế khu vực.
+EN: Vietnam has committed to investing in the regional economy.
+
+[Unit 10 - Ecotourism]
+VI: Du lịch sinh thái mang lại lợi nhuận cho người dân địa phương.
+EN: Ecotourism brings profit to local people.
+
 [Unit 9 - Protecting the environment]
 VI: Biến đổi khí hậu khiến nhiều loài bị nguy cấp.
 EN: Climate change makes many species endangered.
+
+[Unit 3 - Music]
+VI: Giám khảo rất ấn tượng với thí sinh đó.
+EN: The judge was impressed with that participant.
+
+[Unit 4 - For a better community]
+VI: Trại trẻ mồ côi đó cần sự giúp đỡ.
+EN: That orphanage needs help.
+
+[Unit 10 - Ecotourism]
+VI: Chúng ta nên là khách du lịch có trách nhiệm.
+EN: We should be responsible tourists.
+
+[Unit 1 - Family life]
+VI: Mỗi người nên có trách nhiệm với việc nhà.
+EN: Everyone should have responsibility for housework.
+
+[Unit 9 - Protecting the environment]
+VI: Biến đổi khí hậu khiến nhiều loài bị nguy cấp.
+EN: Climate change makes many species endangered.
+
+[Unit 9 - Protecting the environment]
+VI: Nạn phá rừng gây ra nhiều hậu quả nghiêm trọng.
+EN: Deforestation causes serious consequences.
+
+[Unit 3 - Music]
+VI: Cô ấy đã tải video biểu diễn lên mạng xã hội.
+EN: She uploaded the performance video on social media.
+
+[Unit 3 - Music]
+VI: Bạn có thích buổi hòa nhạc này không?
+EN: Do you like this concert?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 3 - Music]
+VI: Bạn có thích buổi hòa nhạc này không?
+EN: Do you like this concert?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 2 - Humans and the environment]
+VI: Sản phẩm này có bền vững không?
+EN: Is this product sustainable?
+VI: Có, nó rất bền vững.
+EN: Yes, it's very sustainable.
+
+[Unit 9 - Protecting the environment]
+VI: Chúng ta nên bảo vệ môi trường sống không?
+EN: Should we protect habitats?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
+
+[Unit 2 - Humans and the environment]
+VI: Chúng ta nên giảm dấu chân cacbon của mình.
+EN: We should reduce our carbon footprint.
+
+[Unit 1 - Family life]
+VI: Gia đình mình có sự gắn bó rất chặt chẽ.
+EN: My family has a strong bond.
+
+[Unit 5 - Inventions]
+VI: Phát minh đó rất có giá trị.
+EN: That invention is very valuable.
+
+[Unit 6 - Gender equality]
+VI: Bạo lực gia đình gây hại cho nạn nhân.
+EN: Domestic violence harms the victim.
+
+[Unit 8 - New ways to learn]
+VI: Bạn nghĩ gì về học kết hợp?
+EN: What do you think of blended learning?
+VI: Mình nghĩ nó rất hiệu quả.
+EN: I think it's very effective.
+
+[Unit 6 - Gender equality]
+VI: Phụ nữ có thể làm người nhảy dù được không?
+EN: Can women be parachutists?
+VI: Có, họ có thể.
+EN: Yes, they can.
+
+[Unit 10 - Ecotourism]
+VI: Du lịch sinh thái mang lại lợi nhuận cho người dân địa phương.
+EN: Ecotourism brings profit to local people.
+
+[Unit 8 - New ways to learn]
+VI: Hãy lập một lịch trình học tập.
+EN: Make a study schedule.
 
