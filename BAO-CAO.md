@@ -52,6 +52,30 @@ Số câu mỗi unit: Unit1=47, Unit2=54, Unit3=46, Unit4=48, Unit5=46, Unit6=40
 - File mẫu: `kiem-tra/lop-8.txt`.
 - Commit: "Làm dày dữ liệu lớp 8".
 
+### 4. Làm dày dữ liệu — Lớp 9 — XONG ✅ (ưu tiên 3/3)
+Điểm ngữ pháp từng unit (nguồn: prepedu.com):
+- Unit 1 Local community: từ hỏi + to-V (how to.../when to...).
+- Unit 2 City life: so sánh kép (the more..., the more...).
+- Unit 3 Healthy living for teens: động từ khuyết thiếu (can/should/may) + câu điều kiện loại 1.
+- Unit 4 Remembering the past: quá khứ tiếp diễn + wish + quá khứ đơn.
+- Unit 5 Our experiences: hiện tại hoàn thành (have/has + V3/ed, kể cả dạng bất quy tắc go→been).
+- Unit 6 Vietnamese lifestyle: then and now: V + to-V (want/decide/hope) và V + V-ing (suggest/admit/avoid).
+- Unit 7 Natural wonders of the world: câu hỏi gián tiếp dạng Yes/No (asked if/whether) và Wh-.
+- Unit 8 Tourism: mệnh đề quan hệ xác định who/which/that.
+- Unit 9 World Englishes: mệnh đề quan hệ xác định (who/which/that/where).
+- Unit 10 Planet Earth: mệnh đề quan hệ không xác định (, which/, who — có dấu phẩy).
+- Unit 11 Electronic devices: suggest/advise/recommend + V-ing và + that + should + V.
+- Unit 12 Career choices: mệnh đề nhượng bộ (although) và mệnh đề lý do (because).
+
+Số câu mỗi unit: Unit1=51, Unit2=42, Unit3=50, Unit4=40, Unit5=46, Unit6=45, Unit7=41, Unit8=46, Unit9=46, Unit10=50, Unit11=55, Unit12=50.
+- **Số câu lớp 9: trước 36 câu → sau 562 câu.**
+- Lỗi phát hiện và sửa khi kiểm tra mẫu câu sinh thử: (1) "Singapore is the country where second language is widely used." thiếu mạo từ "the" trước danh từ đếm được — đã sửa thêm "the". (2) Mẫu câu unit 10 ghép "khu bảo tồn thiên nhiên" (nature reserve — mang tính bảo vệ) vào khuôn câu "..., thứ đang ảnh hưởng đến Trái Đất..." (ngụ ý gây hại) — sai logic vì khu bảo tồn không "gây hại" cho Trái Đất. Đã bỏ "nature reserve" khỏi nhóm này, thay bằng "sự phá vỡ chuỗi thức ăn" và "sự tuyệt chủng của các loài" (đều là những thứ thực sự gây hại, hợp lý với khuôn câu).
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi rò tiếng Anh vào câu Việt.
+- File mẫu: `kiem-tra/lop-9.txt`.
+- Commit: "Làm dày dữ liệu lớp 9".
+
+**Hoàn tất mục tiêu ưu tiên 7, 8, 9.** Tiếp theo sẽ làm lớp 10, 11, 12 theo cùng phương pháp nếu bạn xác nhận tiếp tục.
+
 
 Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yêu cầu: 5, 6, 7, 8, 9, 1, 2, 10, 11, 12.
 

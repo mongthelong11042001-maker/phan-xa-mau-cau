@@ -1,24 +1,6 @@
-[Unit 8 - Tourism]
-VI: Mình muốn đặt một kì nghỉ trọn gói.
-EN: I want to book a package holiday.
-
-[Unit 4 - Remembering the past]
-VI: Chúng ta nên bảo tồn những giá trị văn hóa.
-EN: We should preserve cultural values.
-
-[Unit 8 - Tourism]
-VI: Mình muốn đặt một kì nghỉ trọn gói.
-EN: I want to book a package holiday.
-
-[Unit 5 - Our experiences]
-VI: Đó là một trải nghiệm đáng nhớ.
-EN: It was a memorable experience.
-
-[Unit 7 - Natural wonders of the world]
-VI: Đỉnh núi đó thế nào?
-EN: What's that peak like?
-VI: Nó rất uy nghi tráng lệ.
-EN: It's very majestic.
+[Unit 2 - City life]
+VI: Thành phố này đắt đỏ vì mật độ dân số cao.
+EN: This city is pricey because of its population density.
 
 [Unit 2 - City life]
 VI: Mình thường đi chơi cùng bạn ở khu trung tâm.
@@ -27,122 +9,72 @@ EN: I often hang out with my friends downtown.
 [Unit 3 - Healthy living for teens]
 VI: Bạn nên làm gì để sống lành mạnh?
 EN: What should you do to live healthily?
-VI: Bạn nên tránh những điều làm sao lãng.
-EN: You should avoid distractions.
+VI: Bạn nên ngủ đủ 8 giờ.
+EN: You should sleep 8 hours.
+
+[Unit 12 - Career choices]
+VI: Công việc nhà thiết kế đồ họa có đòi hỏi kỹ năng đặc biệt không?
+EN: Does the job of a graphic designer require special skills?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 7 - Natural wonders of the world]
+VI: Nơi đó có xa xôi không?
+EN: Is that place remote?
+VI: Có, nó rất xa xôi.
+EN: Yes, it's very remote.
+
+[Unit 7 - Natural wonders of the world]
+VI: Mình hỏi liệu đỉnh núi có nguy hiểm không.
+EN: I asked if the peak was dangerous.
+
+[Unit 9 - World Englishes]
+VI: Nigeria là nước nơi mà phương ngữ được dùng rộng rãi.
+EN: Nigeria is the country where the dialect is widely used.
+
+[Unit 7 - Natural wonders of the world]
+VI: Chúng ta cần bảo vệ hệ sinh thái một cách bền vững.
+EN: We need to protect the ecosystem sustainably.
 
 [Unit 6 - Vietnamese lifestyle: then and now]
-VI: Người trẻ ngày nay coi trọng sự riêng tư hơn.
-EN: Young people today value privacy more.
-
-[Unit 3 - Healthy living for teens]
-VI: Áp lực bài tập khiến mình căng thẳng.
-EN: The pressure of assignments makes me stressed out.
+VI: Gia đình đa văn hóa đó thường giữ truyền thống gia đình không?
+EN: Does that multicultural family usually keep family traditions?
+VI: Có.
+EN: Yes, it does.
 
 [Unit 6 - Vietnamese lifestyle: then and now]
-VI: Ngày nay có một khoảng cách thế hệ giữa ông bà và cháu.
-EN: Nowadays there's a generation gap between grandparents and grandchildren.
+VI: Người trẻ quyết định dùng công nghệ nhiều hơn.
+EN: Young people decide to use more technology.
 
 [Unit 5 - Our experiences]
-VI: Kỳ nghỉ vừa rồi bạn đã làm gì?
-EN: What did you do on your last holiday?
-VI: Mình đã khám phá rặng san hô.
-EN: I explored a coral reef.
-
-[Unit 9 - World Englishes]
-VI: Học sinh trao đổi đó nói được hai ngôn ngữ.
-EN: That exchange student is bilingual.
-
-[Unit 4 - Remembering the past]
-VI: Lâu đài đó được xây dựng khi nào?
-EN: When was the castle built?
-VI: Nó được xây dựng từ rất lâu rồi.
-EN: It was built a long time ago.
-
-[Unit 1 - Local community]
-VI: Làng nghề đó nổi tiếng với đồ gốm thủ công.
-EN: That craft village is famous for handicraft pottery.
-
-[Unit 11 - Electronic devices]
-VI: Thiết bị này kết nối không dây.
-EN: This device connects wirelessly.
-
-[Unit 2 - City life]
-VI: Mình thường đi chơi cùng bạn ở khu trung tâm.
-EN: I often hang out with my friends downtown.
-
-[Unit 4 - Remembering the past]
-VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
-EN: This festival is held to commemorate that event.
+VI: Họ đã từng cưỡi lạc đà chưa?
+EN: Have they ever ridden a camel?
+VI: Rồi, có.
+EN: Yes, they have.
 
 [Unit 8 - Tourism]
-VI: Hãy lập lịch trình trước khi đi du lịch.
-EN: Work out your itinerary before you travel.
+VI: Nhà hàng mà bạn giới thiệu rất tuyệt.
+EN: The restaurant that you recommended was great.
 
-[Unit 9 - World Englishes]
-VI: Mình muốn nói tiếng Anh trôi chảy hơn.
-EN: I want to speak English more fluently.
-
-[Unit 8 - Tourism]
-VI: Hãy lập lịch trình trước khi đi du lịch.
-EN: Work out your itinerary before you travel.
-
-[Unit 4 - Remembering the past]
-VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
-EN: This festival is held to commemorate that event.
-
-[Unit 8 - Tourism]
-VI: Bạn có thích du lịch ẩm thực không?
-EN: Do you like food tourism?
-VI: Có, mình thích.
-EN: Yes, I do.
-
-[Unit 1 - Local community]
-VI: Bạn có muốn trở thành thợ điện không?
-EN: Do you want to be an electrician?
-VI: Có, mình muốn.
-EN: Yes, I do.
+[Unit 10 - Planet Earth]
+VI: Biến đổi khí hậu, thứ đang ảnh hưởng đến Trái Đất, cần được quan tâm.
+EN: Climate change, which is affecting the Earth, needs attention.
 
 [Unit 4 - Remembering the past]
 VI: Chúng ta nên bảo tồn những giá trị văn hóa.
 EN: We should preserve cultural values.
 
 [Unit 10 - Planet Earth]
-VI: Chúng ta nên bảo vệ các khu bảo tồn thiên nhiên.
-EN: We should protect nature reserves.
+VI: Sự phá vỡ chuỗi thức ăn, thứ đang ảnh hưởng đến Trái Đất, cần được quan tâm.
+EN: Food chain disruption, which is affecting the Earth, needs attention.
 
-[Unit 6 - Vietnamese lifestyle: then and now]
-VI: Gia đình bạn có phải là gia đình hai thế hệ không?
-EN: Is your family a nuclear family?
-VI: Đúng vậy.
-EN: Yes, it is.
-
-[Unit 2 - City life]
-VI: Giờ cao điểm, tàu điện ngầm rất đông.
-EN: During rush hour, the metro is very crowded.
+[Unit 7 - Natural wonders of the world]
+VI: Hướng dẫn viên hỏi liệu chúng mình có muốn thấy hang động không.
+EN: The guide asked if we wanted to see the cave.
 
 [Unit 1 - Local community]
-VI: Bạn có muốn trở thành nhân viên dọn vệ sinh không?
-EN: Do you want to be a garbage collector?
-VI: Có, mình muốn.
-EN: Yes, I do.
-
-[Unit 11 - Electronic devices]
-VI: Đồng hồ thông minh này có thể mang theo được không?
-EN: Is this smartwatch portable?
-VI: Có, nó rất nhỏ gọn.
-EN: Yes, it's very portable.
-
-[Unit 4 - Remembering the past]
-VI: Tượng đài đó được xây dựng khi nào?
-EN: When was the monument built?
-VI: Nó được xây dựng từ rất lâu rồi.
-EN: It was built a long time ago.
-
-[Unit 1 - Local community]
-VI: Thợ điện làm công việc gì cho cộng đồng?
-EN: What does the electrician do for the community?
-VI: Họ giúp giữ cộng đồng an toàn và sạch sẽ.
-EN: They help keep the community safe and clean.
+VI: Bạn có thể cho mình biết khi nào nên liên hệ nhân viên dọn vệ sinh không?
+EN: Can you tell me when to contact a garbage collector?
 
 [Unit 3 - Healthy living for teens]
 VI: Bạn nên làm gì để sống lành mạnh?
@@ -150,25 +82,191 @@ EN: What should you do to live healthily?
 VI: Bạn nên hoàn thành bài tập đúng hạn.
 EN: You should complete assignments on time.
 
-[Unit 9 - World Englishes]
-VI: Mình muốn nói tiếng Anh trôi chảy hơn.
-EN: I want to speak English more fluently.
+[Unit 5 - Our experiences]
+VI: Kỳ nghỉ vừa rồi bạn đã làm gì?
+EN: What did you do on your last holiday?
+VI: Mình đã tham gia du lịch sinh thái.
+EN: I went on an eco-tour.
 
-[Unit 4 - Remembering the past]
-VI: Lâu đài đó được xây dựng khi nào?
-EN: When was the castle built?
-VI: Nó được xây dựng từ rất lâu rồi.
-EN: It was built a long time ago.
+[Unit 8 - Tourism]
+VI: Mình muốn đặt một kì nghỉ trọn gói.
+EN: I want to book a package holiday.
+
+[Unit 8 - Tourism]
+VI: Hãy lập lịch trình trước khi đi du lịch.
+EN: Work out your itinerary before you travel.
 
 [Unit 1 - Local community]
-VI: Bạn có muốn trở thành thợ làm nghề thủ công không?
-EN: Do you want to be an artisan?
+VI: Bạn có muốn trở thành thợ điện không?
+EN: Do you want to be an electrician?
 VI: Có, mình muốn.
 EN: Yes, I do.
 
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Gia đình nhiều thế hệ đó thường sống ở thành phố không?
+EN: Does that extended family usually live in the city?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 8 - Tourism]
+VI: Nhân viên lễ tân mà mình gặp rất thân thiện.
+EN: The receptionist who I met was very friendly.
+
+[Unit 11 - Electronic devices]
+VI: Bạn mình gợi ý mua robot hút bụi này.
+EN: My friend suggested buying this robotic vacuum cleaner.
+
+[Unit 12 - Career choices]
+VI: Công việc đó đòi hỏi sự phối hợp tay mắt tốt.
+EN: That job requires good hand-eye coordination.
+
+[Unit 2 - City life]
+VI: Thành phố này đông đúc, tắc nghẽn vì giá thuê nhà cao.
+EN: This city is congested because of its rent.
+
+[Unit 7 - Natural wonders of the world]
+VI: Chúng ta cần bảo vệ hệ sinh thái một cách bền vững.
+EN: We need to protect the ecosystem sustainably.
+
+[Unit 7 - Natural wonders of the world]
+VI: Chúng ta cần bảo vệ hệ sinh thái một cách bền vững.
+EN: We need to protect the ecosystem sustainably.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Gia đình hai thế hệ đó thường sống ở thành phố không?
+EN: Does that nuclear family usually live in the city?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 11 - Electronic devices]
+VI: Nhân viên bán hàng gợi ý mua máy in 3D này.
+EN: The salesperson suggested buying this 3D printer.
+
+[Unit 5 - Our experiences]
+VI: Bạn ấy đã từng cưỡi lạc đà chưa?
+EN: Has he ever ridden a camel?
+VI: Rồi, có.
+EN: Yes, he has.
+
+[Unit 9 - World Englishes]
+VI: Tiếng Anh có phải là ngôn ngữ chính thức ở nước bạn không?
+EN: Is English the official language in your country?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Gia đình nhiều thế hệ đó thường giữ truyền thống gia đình không?
+EN: Does that extended family usually keep family traditions?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 7 - Natural wonders of the world]
+VI: Hướng dẫn viên hỏi liệu chúng mình có muốn thấy thiên đường nhiệt đới không.
+EN: The guide asked if we wanted to see the tropical paradise.
+
+[Unit 10 - Planet Earth]
+VI: Rạn san hô Great Barrier, một địa điểm nổi tiếng, đang gặp nguy hiểm.
+EN: The Great Barrier Reef, which is a famous place, is in danger.
+
+[Unit 11 - Electronic devices]
+VI: Thiết bị này kết nối không dây.
+EN: This device connects wirelessly.
+
+[Unit 10 - Planet Earth]
+VI: Băng ở Bắc Cực, một địa điểm nổi tiếng, đang gặp nguy hiểm.
+EN: The Arctic ice, which is a famous place, is in danger.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Gia đình bạn có phải là gia đình hai thế hệ không?
+EN: Is your family a nuclear family?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 12 - Career choices]
+VI: Công việc đó đòi hỏi sự phối hợp tay mắt tốt.
+EN: That job requires good hand-eye coordination.
+
+[Unit 9 - World Englishes]
+VI: Tiếng Anh có phải là phương ngữ ở nước bạn không?
+EN: Is English the dialect in your country?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 12 - Career choices]
+VI: Công việc lặp đi lặp lại không phù hợp với mình.
+EN: Repetitive work doesn't suit me.
+
+[Unit 11 - Electronic devices]
+VI: Bạn mình gợi ý mua loa thông minh này.
+EN: My friend suggested buying this smart speaker.
+
+[Unit 2 - City life]
+VI: Thành phố này đắt đỏ vì giá thuê nhà cao.
+EN: This city is pricey because of its rent.
+
+[Unit 9 - World Englishes]
+VI: Học sinh trao đổi đó nói được hai ngôn ngữ.
+EN: That exchange student is bilingual.
+
+[Unit 11 - Electronic devices]
+VI: Mình gợi ý mua kính thực tế ảo này.
+EN: I suggest buying this VR headset.
+
+[Unit 4 - Remembering the past]
+VI: Mình ước mình biết nhiều hơn về lịch sử.
+EN: I wish I knew more about history.
+
+[Unit 10 - Planet Earth]
+VI: Rạn san hô Great Barrier, nơi bị ảnh hưởng bởi sự tuyệt chủng của các loài, đang thay đổi.
+EN: The Great Barrier Reef, which is affected by species extinction, is changing.
+
+[Unit 10 - Planet Earth]
+VI: Chúng ta nên bảo vệ các khu bảo tồn thiên nhiên.
+EN: We should protect nature reserves.
+
+[Unit 11 - Electronic devices]
+VI: Giáo viên gợi ý mua máy in 3D này.
+EN: The teacher suggested buying this 3D printer.
+
 [Unit 1 - Local community]
-VI: Làng nghề đó nổi tiếng với đồ gốm thủ công.
-EN: That craft village is famous for handicraft pottery.
+VI: Bạn có thể cho mình biết khi nào nên liên hệ thợ làm nghề thủ công không?
+EN: Can you tell me when to contact an artisan?
+
+[Unit 12 - Career choices]
+VI: Mặc dù lương không cao, mình vẫn muốn làm y tá.
+EN: Although the pay isn't high, I still want to be a nurse.
+
+[Unit 7 - Natural wonders of the world]
+VI: Nơi đó có sự đa dạng sinh học phong phú.
+EN: That place has rich biodiversity.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Người trẻ muốn sống ở thành phố.
+EN: Young people want to live in the city.
+
+[Unit 9 - World Englishes]
+VI: Người sống ở Singapore nói tiếng Anh theo cách riêng.
+EN: People who live in Singapore speak English in their own way.
+
+[Unit 8 - Tourism]
+VI: Hãy lập lịch trình trước khi đi du lịch.
+EN: Work out your itinerary before you travel.
+
+[Unit 5 - Our experiences]
+VI: Kỳ nghỉ vừa rồi bạn đã làm gì?
+EN: What did you do on your last holiday?
+VI: Mình đã xem một buổi biểu diễn.
+EN: I watched a performance.
+
+[Unit 3 - Healthy living for teens]
+VI: Áp lực bài tập khiến mình căng thẳng.
+EN: The pressure of assignments makes me stressed out.
+
+[Unit 11 - Electronic devices]
+VI: Máy in 3D này có hợp thời trang không?
+EN: Is this 3D printer stylish?
+VI: Có, nó rất hợp thời trang.
+EN: Yes, it's very stylish.
 
 [Unit 1 - Local community]
 VI: Bạn có muốn trở thành công an không?
@@ -176,17 +274,45 @@ EN: Do you want to be a police officer?
 VI: Có, mình muốn.
 EN: Yes, I do.
 
-[Unit 4 - Remembering the past]
-VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
-EN: This festival is held to commemorate that event.
+[Unit 8 - Tourism]
+VI: Bãi biển mà chúng mình ở có tổ chức du lịch ẩm thực.
+EN: The beach which we stayed at organised food tourism.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Người trẻ ngày nay coi trọng sự riêng tư hơn.
+EN: Young people today value privacy more.
 
 [Unit 10 - Planet Earth]
-VI: Cân bằng sinh thái ảnh hưởng đến Trái Đất như thế nào?
-EN: How does ecological balance affect the Earth?
-VI: Nó gây ra nhiều thiệt hại.
-EN: It causes a lot of harm.
+VI: Sự tuyệt chủng của các loài, thứ đang ảnh hưởng đến Trái Đất, cần được quan tâm.
+EN: Species extinction, which is affecting the Earth, needs attention.
 
-[Unit 2 - City life]
-VI: Giờ cao điểm, tàu điện ngầm rất đông.
-EN: During rush hour, the metro is very crowded.
+[Unit 8 - Tourism]
+VI: Hãy lập lịch trình trước khi đi du lịch.
+EN: Work out your itinerary before you travel.
+
+[Unit 5 - Our experiences]
+VI: Mình chưa từng lặn với ống thở.
+EN: I have never been snorkelling.
+
+[Unit 9 - World Englishes]
+VI: Mình muốn nói tiếng Anh trôi chảy hơn.
+EN: I want to speak English more fluently.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Ông bà tránh giữ truyền thống gia đình.
+EN: Grandparents avoid keeping family traditions.
+
+[Unit 7 - Natural wonders of the world]
+VI: Nơi đó có xa xôi không?
+EN: Is that place remote?
+VI: Có, nó rất xa xôi.
+EN: Yes, it's very remote.
+
+[Unit 12 - Career choices]
+VI: Công việc lặp đi lặp lại không phù hợp với mình.
+EN: Repetitive work doesn't suit me.
+
+[Unit 11 - Electronic devices]
+VI: Mình khuyên bạn nên thử máy đọc sách điện tử này.
+EN: I recommend that you should try this e-reader.
 
