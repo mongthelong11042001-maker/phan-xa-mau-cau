@@ -1,0 +1,198 @@
+[Unit 5 - In the classroom]
+VI: Cậu ấy đang tô màu hình vuông.
+EN: He's colouring a square.
+
+[Unit 7 - In the kitchen]
+VI: Mình thích thạch.
+EN: I like jelly.
+
+[Unit 7 - In the kitchen]
+VI: Mình thích ăn mứt với bánh mì.
+EN: I like jam with bread.
+
+[Unit 13 - In the maths class]
+VI: Bạn có nhìn thấy số mười hai không?
+EN: Can you see the number twelve?
+VI: Có, mình thấy.
+EN: Yes, I can.
+
+[Unit 7 - In the kitchen]
+VI: Đưa mình mứt nhé.
+EN: Pass me the jam, please.
+VI: Đây bạn.
+EN: Here you are.
+
+[Unit 4 - In the countryside]
+VI: Bạn nhìn thấy gì?
+EN: What can you see?
+VI: Mình nhìn thấy cầu vồng.
+EN: I can see the rainbow.
+
+[Unit 7 - In the kitchen]
+VI: Đưa mình thạch nhé.
+EN: Pass me the jelly, please.
+VI: Đây bạn.
+EN: Here you are.
+
+[Unit 16 - At the campsite]
+VI: Cái chăn ở đâu?
+EN: Where's the blanket?
+VI: Nó ở trong lều.
+EN: It's in the tent.
+
+[Unit 8 - In the village]
+VI: Đây là xe tải.
+EN: This is a van.
+
+[Unit 11 - In the playground]
+VI: Họ đang trượt ở sân chơi.
+EN: They're sliding in the playground.
+
+[Unit 3 - At the seaside]
+VI: Bạn nhìn thấy gì?
+EN: What can you see?
+VI: Mình nhìn thấy biển.
+EN: I can see the sea.
+
+[Unit 7 - In the kitchen]
+VI: Đưa mình mứt nhé.
+EN: Pass me the jam, please.
+VI: Đây bạn.
+EN: Here you are.
+
+[Unit 12 - At the cafe]
+VI: Bạn ấy đang ăn nho.
+EN: She's having grapes.
+
+[Unit 1 - At my birthday party]
+VI: Bạn thích ăn gì?
+EN: What do you like?
+VI: Mình thích bỏng ngô.
+EN: I like popcorn.
+
+[Unit 2 - In the backyard]
+VI: Bạn có mèo con không?
+EN: Do you have a kitten?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 10 - At the zoo]
+VI: Đó là bò u.
+EN: That's a zebu.
+
+[Unit 1 - At my birthday party]
+VI: Bạn ấy có đang thả diều không?
+EN: Is she flying a kite?
+VI: Có, bạn ấy có.
+EN: Yes, she is.
+
+[Unit 15 - In the clothes shop]
+VI: Áo sơ mi ở đâu?
+EN: Where are the shirts?
+VI: Ở đằng kia.
+EN: Over there.
+
+[Unit 10 - At the zoo]
+VI: Đó là bò u.
+EN: That's a zebu.
+
+[Unit 11 - In the playground]
+VI: Bạn ấy đang đạp xe.
+EN: She's riding a bike.
+
+[Unit 11 - In the playground]
+VI: Họ đang trượt ở sân chơi.
+EN: They're sliding in the playground.
+
+[Unit 9 - In the grocery store]
+VI: Bạn có muốn khoai sọ không?
+EN: Do you want some yams?
+VI: Có, mình muốn.
+EN: Yes, please.
+
+[Unit 5 - In the classroom]
+VI: Mình có một câu hỏi.
+EN: I have a question.
+
+[Unit 9 - In the grocery store]
+VI: Mình nhìn thấy vài cái yo-yo.
+EN: I can see some yo-yos.
+
+[Unit 12 - At the cafe]
+VI: Bạn ấy đang ăn nho.
+EN: She's having grapes.
+
+[Unit 2 - In the backyard]
+VI: Mình có cái diều.
+EN: I have a kite.
+
+[Unit 8 - In the village]
+VI: Bạn có thể vẽ một chiếc xe tải không?
+EN: Can you draw a van?
+VI: Không, mình không thể.
+EN: No, I can't.
+
+[Unit 1 - At my birthday party]
+VI: Bạn thích ăn gì?
+EN: What do you like?
+VI: Mình thích bánh pizza.
+EN: I like pizza.
+
+[Unit 1 - At my birthday party]
+VI: Mì ống rất ngon.
+EN: The pasta is yummy.
+
+[Unit 11 - In the playground]
+VI: Họ đang trượt ở sân chơi.
+EN: They're sliding in the playground.
+
+[Unit 13 - In the maths class]
+VI: Bạn có nhìn thấy số mười hai không?
+EN: Can you see the number twelve?
+VI: Có, mình thấy.
+EN: Yes, I can.
+
+[Unit 10 - At the zoo]
+VI: Đó là bò u.
+EN: That's a zebu.
+
+[Unit 13 - In the maths class]
+VI: Số này là số mấy?
+EN: What number is it?
+VI: Đó là số mười hai.
+EN: It's twelve.
+
+[Unit 6 - On the farm]
+VI: Có con cáo ở đó không?
+EN: Is there a fox?
+VI: Không, không có.
+EN: No, there isn't.
+
+[Unit 9 - In the grocery store]
+VI: Bạn có muốn cái yo-yo không?
+EN: Do you want some yo-yos?
+VI: Có, mình muốn.
+EN: Yes, please.
+
+[Unit 10 - At the zoo]
+VI: Đó là ngựa vằn.
+EN: That's a zebra.
+
+[Unit 2 - In the backyard]
+VI: Bạn có mèo con không?
+EN: Do you have a kitten?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 3 - At the seaside]
+VI: Mình nhìn thấy biển.
+EN: I can see the sea.
+
+[Unit 11 - In the playground]
+VI: Bạn ấy đang đạp xe.
+EN: She's riding a bike.
+
+[Unit 7 - In the kitchen]
+VI: Mình thích ăn mứt với bánh mì.
+EN: I like jam with bread.
+

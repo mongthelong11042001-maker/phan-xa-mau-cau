@@ -62,6 +62,16 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 1".
 
-## Lớp 2, 10, 11, 12 — đang làm
+## Lớp 2 — XONG ✅
+
+- Nguồn: vietjack.com (trang mục lục xác nhận 16 unit; từ vựng + mẫu câu lấy từ các trang Lesson 1–3, phần lớn đọc được nguyên văn).
+- Mỗi unit SGK chỉ dạy 3 từ trọng tâm (Point and say) nên nhóm từ thay thế của một số unit chỉ có 2–3 từ — đúng với thực tế sách, không thêm từ ngoài.
+- 16 unit, 48 mẫu câu, ~112 câu khác nhau.
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi phát hiện qua mẫu câu sinh thử.
+- File mẫu: `kiem-tra/lop-2.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 2".
+
+## Lớp 10, 11, 12 — đang làm
 
 Sẽ cập nhật mục này sau khi xong mỗi lớp.
