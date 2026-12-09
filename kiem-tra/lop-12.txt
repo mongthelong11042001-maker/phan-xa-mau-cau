@@ -1,166 +1,44 @@
-[Unit 7 - The world of mass media]
-VI: Chương trình đó được phát sóng trực tiếp.
-EN: That programme was broadcast live.
-
-[Unit 10 - Lifelong learning]
-VI: Bạn có quan tâm đến học từ xa không?
-EN: Are you interested in distance learning?
-
-[Unit 1 - Life stories we admire]
-VI: Tiểu sử của người đó rất đáng ngưỡng mộ.
-EN: That person's biography is admirable.
+[Unit 5 - The world of work]
+VI: Công việc của bạn có phải là bán thời gian không?
+EN: Is your job part-time?
+VI: Đúng vậy.
+EN: Yes, it is.
 
 [Unit 7 - The world of mass media]
-VI: Mình cập nhật tin tức mỗi ngày.
-EN: I update myself on the news every day.
+VI: Tin giả ảnh hưởng đến nhiều người.
+EN: Fake news affects many people.
 
 [Unit 8 - Wildlife conservation]
-VI: Loài này đang bị đe dọa.
-EN: This species is endangered.
+VI: Chúng ta nên giải cứu động vật hoang dã.
+EN: We should rescue wild animals.
 
-[Unit 7 - The world of mass media]
-VI: Mình cập nhật tin tức mỗi ngày.
-EN: I update myself on the news every day.
-
-[Unit 5 - The world of work]
-VI: Công ty đó có tiền công tốt không?
-EN: Does that company have good wages?
-
-[Unit 9 - Career paths]
-VI: Bạn có kỹ năng mềm không?
-EN: Do you have soft skills?
-
-[Unit 7 - The world of mass media]
-VI: Chương trình đó được phát sóng trực tiếp.
-EN: That programme was broadcast live.
-
-[Unit 2 - A multicultural world]
-VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
-EN: Cultural diversity makes the world more interesting.
+[Unit 8 - Wildlife conservation]
+VI: Rùa biển là một loài động vật biển quý hiếm.
+EN: Sea turtles are a rare marine species.
 
 [Unit 1 - Life stories we admire]
 VI: Người đó đã cống hiến cả đời cho đất nước.
 EN: That person devoted their whole life to the country.
 
-[Unit 9 - Career paths]
-VI: Công việc đó bây giờ đã lỗi thời.
-EN: That job is now obsolete.
-
-[Unit 6 - Artificial intelligence]
-VI: Robot này được lập trình để làm việc nhà.
-EN: This robot is programmed to do housework.
-
-[Unit 9 - Career paths]
-VI: Bạn có niềm đam mê không?
-EN: Do you have passion?
-
-[Unit 9 - Career paths]
-VI: Công việc đó bây giờ đã lỗi thời.
-EN: That job is now obsolete.
-
-[Unit 5 - The world of work]
-VI: Công việc của bạn có linh hoạt không?
-EN: Is your job flexible?
-VI: Có, nó khá linh hoạt.
-EN: Yes, it's quite flexible.
-
-[Unit 3 - Green living]
-VI: Sản phẩm này thân thiện với môi trường.
-EN: This product is eco-friendly.
-
-[Unit 1 - Life stories we admire]
-VI: Ông ấy đã qua đời năm ngoái.
-EN: He passed away last year.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 4 - Urbanisation]
-VI: Nhiều người không thể chi trả được nhà ở ở đây.
-EN: Many people cannot afford housing here.
-
-[Unit 9 - Career paths]
-VI: Công việc đó bây giờ đã lỗi thời.
-EN: That job is now obsolete.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 3 - Green living]
-VI: Hãy dùng túi có thể tái sử dụng được.
-EN: Use a reusable bag.
-
-[Unit 8 - Wildlife conservation]
-VI: Rùa biển là một loài động vật biển quý hiếm.
-EN: Sea turtles are a rare marine species.
-
-[Unit 2 - A multicultural world]
-VI: Thành phố này rất đa văn hóa.
-EN: This city is very multicultural.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 7 - The world of mass media]
-VI: Báo chí ảnh hưởng đến nhiều người.
-EN: The press affects many people.
-
-[Unit 1 - Life stories we admire]
-VI: Thành tích của người đó rất đáng ngưỡng mộ.
-EN: That person's achievement is admirable.
-
-[Unit 1 - Life stories we admire]
-VI: Bạn có ngưỡng mộ anh hùng nào không?
-EN: Do you admire a hero?
-VI: Có, mình có.
-EN: Yes, I do.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 8 - Wildlife conservation]
-VI: Rùa biển là một loài động vật biển quý hiếm.
-EN: Sea turtles are a rare marine species.
-
-[Unit 4 - Urbanisation]
-VI: Tình trạng thất nghiệp ở đô thị đang tăng.
-EN: Urban unemployment is increasing.
-
 [Unit 7 - The world of mass media]
 VI: Chương trình đó được phát sóng trực tiếp.
 EN: That programme was broadcast live.
+
+[Unit 1 - Life stories we admire]
+VI: Người đó đã cống hiến cả đời cho đất nước.
+EN: That person devoted their whole life to the country.
+
+[Unit 10 - Lifelong learning]
+VI: Học tập giúp bạn mở rộng kiến thức.
+EN: Learning helps you broaden your knowledge.
 
 [Unit 2 - A multicultural world]
 VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
 EN: Cultural diversity makes the world more interesting.
 
-[Unit 5 - The world of work]
-VI: Công ty đó có tiền công tốt không?
-EN: Does that company have good wages?
-
-[Unit 4 - Urbanisation]
-VI: Thành phố đang mở rộng nhanh chóng.
-EN: The city is expanding rapidly.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 9 - Career paths]
-VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
-EN: I want to pursue a career in this field.
-
-[Unit 2 - A multicultural world]
-VI: Mình đã bị sốc văn hóa khi đến đó.
-EN: I had culture shock when I got there.
-
-[Unit 10 - Lifelong learning]
-VI: Bạn có quan tâm đến giáo dục cho người lớn không?
-EN: Are you interested in adult education?
+[Unit 3 - Green living]
+VI: Sản phẩm này thân thiện với môi trường.
+EN: This product is eco-friendly.
 
 [Unit 9 - Career paths]
 VI: Bạn có kỹ năng mềm không?
@@ -171,48 +49,86 @@ VI: Tuổi thơ của người đó rất đáng ngưỡng mộ.
 EN: That person's childhood is admirable.
 
 [Unit 3 - Green living]
-VI: Bạn có thường làm phân hữu cơ không?
-EN: Do you often compost?
+VI: Bạn có thường tái sử dụng không?
+EN: Do you often reuse?
 VI: Có, mình có.
 EN: Yes, I do.
-
-[Unit 8 - Wildlife conservation]
-VI: Loài này đang quý hiếm.
-EN: This species is rare.
-
-[Unit 2 - A multicultural world]
-VI: Thành phố này rất truyền thống.
-EN: This city is very traditional.
-
-[Unit 2 - A multicultural world]
-VI: Bạn thích trang phục của nước nào nhất?
-EN: Which country's costume do you like most?
 
 [Unit 1 - Life stories we admire]
-VI: Ông ấy đã qua đời năm ngoái.
-EN: He passed away last year.
+VI: Tuổi thơ của người đó rất đáng ngưỡng mộ.
+EN: That person's childhood is admirable.
+
+[Unit 4 - Urbanisation]
+VI: Tình trạng thất nghiệp ở đô thị đang tăng.
+EN: Urban unemployment is increasing.
+
+[Unit 4 - Urbanisation]
+VI: Tình trạng thất nghiệp ở đô thị đang tăng.
+EN: Urban unemployment is increasing.
+
+[Unit 9 - Career paths]
+VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
+EN: I want to pursue a career in this field.
+
+[Unit 5 - The world of work]
+VI: Công việc của bạn có phải là bán thời gian không?
+EN: Is your job part-time?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 7 - The world of mass media]
+VI: Nguồn tin này có đáng tin cậy không?
+EN: Is this source reliable?
+VI: Có, nó khá đáng tin cậy.
+EN: Yes, it's quite reliable.
+
+[Unit 7 - The world of mass media]
+VI: Mình cập nhật tin tức mỗi ngày.
+EN: I update myself on the news every day.
+
+[Unit 8 - Wildlife conservation]
+VI: Rùa biển là một loài động vật biển quý hiếm.
+EN: Sea turtles are a rare marine species.
+
+[Unit 6 - Artificial intelligence]
+VI: Chúng ta nên nâng cấp hệ thống AI.
+EN: We should upgrade the AI system.
 
 [Unit 3 - Green living]
-VI: Bạn có thường làm phân hữu cơ không?
-EN: Do you often compost?
-VI: Có, mình có.
-EN: Yes, I do.
+VI: Sản phẩm này thân thiện với môi trường.
+EN: This product is eco-friendly.
+
+[Unit 8 - Wildlife conservation]
+VI: Chúng ta nên thả động vật hoang dã.
+EN: We should release wild animals.
 
 [Unit 2 - A multicultural world]
 VI: Thành phố này rất truyền thống.
 EN: This city is very traditional.
 
-[Unit 10 - Lifelong learning]
-VI: Bạn có quan tâm đến giáo dục cho người lớn không?
-EN: Are you interested in adult education?
+[Unit 3 - Green living]
+VI: Chúng ta nên giảm dấu chân cacbon.
+EN: We should reduce carbon footprint.
 
-[Unit 10 - Lifelong learning]
-VI: Học tập suốt đời giúp bạn phát triển toàn diện.
-EN: Lifelong learning helps you become well-rounded.
+[Unit 9 - Career paths]
+VI: Bạn có niềm đam mê không?
+EN: Do you have passion?
 
-[Unit 5 - The world of work]
-VI: Mình phải làm việc ngoài giờ hôm qua.
-EN: I had to work overtime yesterday.
+[Unit 2 - A multicultural world]
+VI: Bạn thích phong tục của nước nào nhất?
+EN: Which country's custom do you like most?
+
+[Unit 4 - Urbanisation]
+VI: Thành phố đang mở rộng nhanh chóng.
+EN: The city is expanding rapidly.
+
+[Unit 2 - A multicultural world]
+VI: Thành phố này rất đa văn hóa.
+EN: This city is very multicultural.
+
+[Unit 1 - Life stories we admire]
+VI: Thành tích của người đó rất đáng ngưỡng mộ.
+EN: That person's achievement is admirable.
 
 [Unit 9 - Career paths]
 VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
@@ -222,41 +138,71 @@ EN: I want to pursue a career in this field.
 VI: Nhiều người không thể chi trả được nhà ở ở đây.
 EN: Many people cannot afford housing here.
 
-[Unit 7 - The world of mass media]
-VI: Nguồn tin này có đáng tin cậy không?
-EN: Is this source reliable?
-VI: Có, nó khá đáng tin cậy.
-EN: Yes, it's quite reliable.
-
-[Unit 5 - The world of work]
-VI: Công việc của bạn có căng thẳng không?
-EN: Is your job stressful?
-VI: Có, nó khá căng thẳng.
-EN: Yes, it's quite stressful.
-
-[Unit 3 - Green living]
-VI: Chúng ta nên giảm bãi chôn rác.
-EN: We should reduce landfill.
+[Unit 6 - Artificial intelligence]
+VI: Điện thoại này có hộp trò chuyện không?
+EN: Does this phone have a chatbot?
+VI: Có, có.
+EN: Yes, it does.
 
 [Unit 6 - Artificial intelligence]
-VI: Chúng ta nên nâng cấp hệ thống AI.
-EN: We should upgrade the AI system.
+VI: Robot này được lập trình để làm việc nhà.
+EN: This robot is programmed to do housework.
 
 [Unit 10 - Lifelong learning]
-VI: Bạn có quan tâm đến lớp học buổi tối không?
-EN: Are you interested in night school?
+VI: Học tập suốt đời giúp bạn phát triển toàn diện.
+EN: Lifelong learning helps you become well-rounded.
+
+[Unit 2 - A multicultural world]
+VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
+EN: Cultural diversity makes the world more interesting.
+
+[Unit 2 - A multicultural world]
+VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
+EN: Cultural diversity makes the world more interesting.
+
+[Unit 4 - Urbanisation]
+VI: Thành phố có vấn đề về nhà ở không?
+EN: Does the city have problems with housing?
+
+[Unit 3 - Green living]
+VI: Hãy dùng túi có thể tái sử dụng được.
+EN: Use a reusable bag.
+
+[Unit 5 - The world of work]
+VI: Công việc của bạn có phải là bán thời gian không?
+EN: Is your job part-time?
+VI: Đúng vậy.
+EN: Yes, it is.
 
 [Unit 10 - Lifelong learning]
-VI: Học tập giúp bạn mở rộng kiến thức.
-EN: Learning helps you broaden your knowledge.
+VI: Học tập suốt đời giúp bạn phát triển toàn diện.
+EN: Lifelong learning helps you become well-rounded.
 
-[Unit 7 - The world of mass media]
-VI: Tin giả ảnh hưởng đến nhiều người.
-EN: Fake news affects many people.
+[Unit 1 - Life stories we admire]
+VI: Tiểu sử của người đó rất đáng ngưỡng mộ.
+EN: That person's biography is admirable.
 
-[Unit 7 - The world of mass media]
-VI: Phương tiện truyền thông đại chúng ảnh hưởng đến nhiều người.
-EN: Mass media affects many people.
+[Unit 8 - Wildlife conservation]
+VI: Loài này đang bị đe dọa.
+EN: This species is endangered.
+
+[Unit 5 - The world of work]
+VI: Mình phải làm việc ngoài giờ hôm qua.
+EN: I had to work overtime yesterday.
+
+[Unit 5 - The world of work]
+VI: Công ty đó có tiền thưởng tốt không?
+EN: Does that company have good bonuses?
+
+[Unit 5 - The world of work]
+VI: Công việc của bạn có được trả lương cao không?
+EN: Is your job well-paid?
+VI: Có, nó khá được trả lương cao.
+EN: Yes, it's quite well-paid.
+
+[Unit 9 - Career paths]
+VI: Mình muốn theo đuổi sự nghiệp trong lĩnh vực này.
+EN: I want to pursue a career in this field.
 
 [Unit 1 - Life stories we admire]
 VI: Bạn có ngưỡng mộ anh hùng nào không?
@@ -264,19 +210,95 @@ EN: Do you admire a hero?
 VI: Có, mình có.
 EN: Yes, I do.
 
-[Unit 1 - Life stories we admire]
-VI: Ông ấy đã qua đời năm ngoái.
-EN: He passed away last year.
+[Unit 7 - The world of mass media]
+VI: Chương trình đó được phát sóng trực tiếp.
+EN: That programme was broadcast live.
 
-[Unit 10 - Lifelong learning]
-VI: Bạn có quan tâm đến học từ xa không?
-EN: Are you interested in distance learning?
+[Unit 8 - Wildlife conservation]
+VI: Loài này đang quý hiếm.
+EN: This species is rare.
+
+[Unit 4 - Urbanisation]
+VI: Nhiều người không thể chi trả được nhà ở ở đây.
+EN: Many people cannot afford housing here.
 
 [Unit 5 - The world of work]
 VI: Mình phải làm việc ngoài giờ hôm qua.
 EN: I had to work overtime yesterday.
 
+[Unit 1 - Life stories we admire]
+VI: Ông ấy đã qua đời năm ngoái.
+EN: He passed away last year.
+
+[Unit 2 - A multicultural world]
+VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
+EN: Cultural diversity makes the world more interesting.
+
+[Unit 9 - Career paths]
+VI: Bạn nên viết CV thật ấn tượng.
+EN: You should write an impressive CV.
+
+[Unit 2 - A multicultural world]
+VI: Sự đa dạng văn hóa làm cho thế giới thú vị hơn.
+EN: Cultural diversity makes the world more interesting.
+
 [Unit 3 - Green living]
-VI: Sản phẩm này thân thiện với môi trường.
-EN: This product is eco-friendly.
+VI: Hãy dùng túi có thể tái sử dụng được.
+EN: Use a reusable bag.
+
+[Unit 8 - Wildlife conservation]
+VI: Rùa biển là một loài động vật biển quý hiếm.
+EN: Sea turtles are a rare marine species.
+
+[Unit 5 - The world of work]
+VI: Công việc của bạn có phải là bán thời gian không?
+EN: Is your job part-time?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 3 - Green living]
+VI: Hãy dùng túi có thể tái sử dụng được.
+EN: Use a reusable bag.
+
+[Unit 8 - Wildlife conservation]
+VI: Loài này đang bị đe dọa.
+EN: This species is endangered.
+
+[Unit 2 - A multicultural world]
+VI: Mình đã bị sốc văn hóa khi đến đó.
+EN: I had culture shock when I got there.
+
+[Unit 6 - Artificial intelligence]
+VI: Bạn nghĩ gì về nhận diện khuôn mặt?
+EN: What do you think of facial recognition?
+VI: Mình nghĩ nó rất thú vị.
+EN: I think it's very interesting.
+
+[Unit 5 - The world of work]
+VI: Công việc của bạn có phải là bán thời gian không?
+EN: Is your job part-time?
+VI: Không, đó là công việc toàn thời gian.
+EN: No, it's full-time.
+
+[Unit 8 - Wildlife conservation]
+VI: Săn bắt trái phép đang đe dọa động vật hoang dã.
+EN: Poaching is threatening wildlife.
+
+[Unit 1 - Life stories we admire]
+VI: Ông ấy đã qua đời năm ngoái.
+EN: He passed away last year.
+
+[Unit 10 - Lifelong learning]
+VI: Học tập suốt đời giúp bạn phát triển toàn diện.
+EN: Lifelong learning helps you become well-rounded.
+
+[Unit 4 - Urbanisation]
+VI: Thành phố có vấn đề về cư dân không?
+EN: Does the city have problems with resident?
+
+[Unit 6 - Artificial intelligence]
+VI: Điện thoại này có chức năng ra lệnh bằng giọng nói không?
+EN: Does this phone have a voice command?
+VI: Có, có.
+EN: Yes, it does.
 

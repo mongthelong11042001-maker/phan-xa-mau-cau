@@ -1,186 +1,102 @@
-[Unit 5 - My future job]
-VI: Bạn muốn trở thành gì trong tương lai?
-EN: What would you like to be in the future?
-VI: Mình muốn trở thành lính cứu hỏa.
-EN: I'd like to be a firefighter.
-
-[Unit 2 - Our homes]
-VI: Bạn sống ở đâu?
-EN: Where do you live?
-VI: Mình sống trong một ngôi nhà gần đây.
-EN: I live in a house near here.
-
-[Unit 12 - Our Tet holiday]
-VI: Bạn có làm bánh chưng không?
-EN: Do you make banh chung?
-VI: Có, mình có.
-EN: Yes, I do.
-
-[Unit 10 - Our school trip]
-VI: Bạn muốn trồng cây không?
-EN: Do you want to plant trees?
-VI: Có, mình muốn.
-EN: Yes, I do.
-
-[Unit 1 - All about me]
-VI: Môn thể thao yêu thích của bạn là gì?
-EN: What's your favourite sport?
-VI: Đó là bóng rổ.
-EN: It's basketball.
-
-[Unit 3 - My foreign friends]
-VI: Cô ấy quốc tịch gì?
-EN: What nationality is she?
-VI: Cô ấy là người Ma-lai-xi-a.
-EN: She's Malaysian.
-
-[Unit 16 - Seasons and the weather]
-VI: Thời tiết lạnh thì bạn nên mặc gì?
-EN: What should you wear when it's cold?
-VI: Bạn nên mặc quần dài.
-EN: You should wear trousers.
-
-[Unit 9 - Our outdoor activities]
-VI: Hôm qua các bạn có ở địa điểm cắm trại không?
-EN: Were you at the campsite yesterday?
-VI: Không. Chúng mình đã ở hội chợ giải trí.
-EN: No, we weren't. We were at the funfair.
-
-[Unit 4 - Our free-time activities]
-VI: Bạn thích làm gì vào thời gian rảnh?
-EN: What do you like doing in your free time?
-VI: Mình thích đọc truyện.
-EN: I like reading stories.
-
-[Unit 3 - My foreign friends]
-VI: Cô ấy thế nào?
-EN: What's she like?
-VI: Cô ấy thân thiện.
-EN: She's friendly.
-
 [Unit 11 - Family time]
 VI: Gia đình bạn làm gì vào cuối tuần?
 EN: What does your family do at the weekend?
-VI: Chúng mình đi tàu thủy vòng quanh vịnh.
-EN: We take a boat trip around the bay.
-
-[Unit 16 - Seasons and the weather]
-VI: Thời tiết nóng thì bạn nên mặc gì?
-EN: What should you wear when it's hot?
-VI: Bạn nên mặc áo cánh ấm.
-EN: You should wear warm blouse.
-
-[Unit 4 - Our free-time activities]
-VI: Bạn làm gì vào cuối tuần?
-EN: What do you do at the weekend?
-VI: Mình thường đọc truyện.
-EN: I often read stories.
-
-[Unit 9 - Our outdoor activities]
-VI: Hôm qua các bạn đã làm gì?
-EN: What did you do yesterday?
-VI: Chúng mình đã chơi cờ.
-EN: We played chess.
-
-[Unit 1 - All about me]
-VI: Bạn học lớp nào?
-EN: What class are you in?
-VI: Mình học lớp 5A.
-EN: I'm in Class 5A.
+VI: Chúng mình thu lượm vỏ sò.
+EN: We collect seashells.
 
 [Unit 2 - Our homes]
 VI: Bạn có sống ở nhà này không?
 EN: Do you live in this house?
-VI: Có, mình có.
-EN: Yes, I do.
+VI: Không, mình không.
+EN: No, I don't.
 
-[Unit 17 - Stories for children]
-VI: Con thỏ trong câu chuyện có thể làm gì?
-EN: What can the hare do in the story?
-VI: Nó có thể chạy nhanh.
-EN: It can run fast.
+[Unit 8 - In our classroom]
+VI: Những cái cục tẩy ở đâu?
+EN: Where are the erasers?
+VI: Chúng ở ở phía dưới cái thước kẻ.
+EN: They're under the rulers.
 
-[Unit 4 - Our free-time activities]
-VI: Bạn làm gì vào cuối tuần?
-EN: What do you do at the weekend?
-VI: Mình luôn luôn đi xe đạp.
-EN: I always ride a bike.
-
-[Unit 18 - Means of transport]
-VI: Quảng trường Ngọ Môn ở đâu?
-EN: Where's Ngo Mon Square?
-VI: Nó ở gần đây.
-EN: It's near here.
-
-[Unit 20 - Our summer holiday]
-VI: Bạn sẽ làm gì ở Sông Hương?
-EN: What are you going to do at Huong River?
-VI: Mình sẽ luyện tập bơi.
-EN: I'm going to practise swimming.
+[Unit 8 - In our classroom]
+VI: Thước ê-ke này là của ai?
+EN: Whose set square is this?
+VI: Là của Hoa.
+EN: It's Hoa's.
 
 [Unit 11 - Family time]
-VI: Bạn có muốn thăm những nơi thú vị không?
-EN: Do you want to see some interesting places?
-VI: Có, mình muốn.
-EN: Yes, I'd love to.
+VI: Gia đình bạn làm gì vào cuối tuần?
+EN: What does your family do at the weekend?
+VI: Chúng mình thăm những nơi thú vị.
+EN: We see some interesting places.
 
-[Unit 20 - Our summer holiday]
-VI: Bạn sẽ làm gì ở Động Phong Nha?
-EN: What are you going to do at Phong Nha Cave?
-VI: Mình sẽ tham gia câu lạc bộ âm nhạc.
-EN: I'm going to join a music club.
+[Unit 17 - Stories for children]
+VI: Nhân vật yêu thích của bạn là ai?
+EN: Who's your favourite character?
+VI: Đó là con thỏ.
+EN: It's the hare.
+
+[Unit 2 - Our homes]
+VI: Địa chỉ của bạn là gì?
+EN: What's your address?
+VI: Đó là số 38 đường Trần Phú.
+EN: It's 38 Tran Phu Street.
+
+[Unit 1 - All about me]
+VI: Bạn sống ở đâu?
+EN: Where do you live?
+VI: Mình sống ở nông thôn.
+EN: I live in the countryside.
+
+[Unit 6 - Our school rooms]
+VI: Bạn có thể chỉ cho mình đường đến phòng âm nhạc không?
+EN: Could you tell me the way to the music room, please?
+VI: Hãy rẽ phải.
+EN: Turn right.
 
 [Unit 6 - Our school rooms]
 VI: Bạn làm gì vào giờ giải lao?
 EN: What do you do at break time?
-VI: Mình chơi trò chơi ở phòng máy tính.
-EN: I play games at the computer room.
+VI: Mình chơi trò chơi ở phòng âm nhạc.
+EN: I play games at the music room.
 
-[Unit 9 - Our outdoor activities]
-VI: Hôm qua các bạn có ở nhà hát không?
-EN: Were you at the theatre yesterday?
-VI: Có, chúng mình có.
-EN: Yes, we were.
-
-[Unit 19 - Places of interest]
-VI: Bạn đã từng đến Cầu Rồng chưa?
-EN: Have you ever been to Dragon Bridge?
-VI: Chưa, mình chưa đến đó.
-EN: No, I haven't.
-
-[Unit 12 - Our Tet holiday]
-VI: Trước Tết, chúng mình đi mua sắm và làm bánh chưng.
-EN: Before Tet, we do the shopping and make banh chung.
-
-[Unit 3 - My foreign friends]
-VI: Linh thế nào?
-EN: What's Linh like?
-VI: Cô ấy năng động.
-EN: She's active.
-
-[Unit 4 - Our free-time activities]
-VI: Bạn làm gì vào thời gian rảnh?
-EN: What do you do in your free time?
-VI: Mình lướt mạng.
-EN: I surf the Internet.
-
-[Unit 1 - All about me]
-VI: Hôm qua bạn đã ở đâu?
-EN: Where were you yesterday?
-VI: Mình đã ở nhà hát.
-EN: I was at the theatre.
-
-[Unit 1 - All about me]
-VI: Bạn học lớp nào?
-EN: What class are you in?
-VI: Mình học lớp 5B.
-EN: I'm in Class 5B.
+[Unit 5 - My future job]
+VI: Mình muốn trở thành người làm vườn vì mình muốn trồng hoa.
+EN: I'd like to be a gardener because I'd like to grow flowers.
 
 [Unit 6 - Our school rooms]
-VI: Phòng mĩ thuật ở đâu?
-EN: Where's the art room?
+VI: Lớp 5D ở đâu?
+EN: Where's Class 5D?
 VI: Nó ở tầng hai.
 EN: It's on the second floor.
+
+[Unit 13 - Our special days]
+VI: Bạn có muốn nước ép táo vào ngày Quốc tế Thiếu nhi không?
+EN: Would you like some apple juice on Children's Day?
+VI: Có, mình muốn.
+EN: Yes, please.
+
+[Unit 13 - Our special days]
+VI: Bạn có muốn nước ép táo vào ngày Quốc tế Thiếu nhi không?
+EN: Would you like some apple juice on Children's Day?
+VI: Có, mình muốn.
+EN: Yes, please.
+
+[Unit 8 - In our classroom]
+VI: Những cái cục tẩy ở đâu?
+EN: Where are the erasers?
+VI: Chúng ở bên cạnh cái cặp sách.
+EN: They're beside the school bags.
+
+[Unit 18 - Means of transport]
+VI: Làm thế nào để đến Cầu Rồng?
+EN: How can I get to Dragon Bridge?
+VI: Bạn có thể đi bằng xe đạp.
+EN: You can go by bicycle.
+
+[Unit 3 - My foreign friends]
+VI: Cô ấy thế nào?
+EN: What's she like?
+VI: Cô ấy năng động.
+EN: She's active.
 
 [Unit 5 - My future job]
 VI: Bạn có muốn trở thành nhà văn không?
@@ -188,11 +104,67 @@ EN: Would you like to be a writer?
 VI: Không, mình không muốn.
 EN: No, I wouldn't.
 
+[Unit 19 - Places of interest]
+VI: Bạn đã từng đến Quảng trường Ngọ Môn chưa?
+EN: Have you ever been to Ngo Mon Square?
+VI: Chưa, mình chưa đến đó.
+EN: No, I haven't.
+
+[Unit 4 - Our free-time activities]
+VI: Bạn làm gì vào thời gian rảnh?
+EN: What do you do in your free time?
+VI: Mình chơi đàn vi-ô-lông.
+EN: I play the violin.
+
+[Unit 10 - Our school trip]
+VI: Bạn muốn chơi trò chơi không?
+EN: Do you want to play games?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 5 - My future job]
+VI: Mình muốn trở thành người làm vườn vì mình muốn trồng hoa.
+EN: I'd like to be a gardener because I'd like to grow flowers.
+
+[Unit 13 - Our special days]
+VI: Bạn có muốn bánh pít-za vào ngày Quốc tế Thiếu nhi không?
+EN: Would you like some pizza on Children's Day?
+VI: Có, mình muốn.
+EN: Yes, please.
+
+[Unit 13 - Our special days]
+VI: Bạn muốn ăn gì?
+EN: What would you like to eat?
+VI: Mình muốn một ít bánh pít-za.
+EN: I'd like some pizza.
+
 [Unit 8 - In our classroom]
-VI: Bút sáp màu này là của ai?
-EN: Whose crayon is this?
-VI: Là của Hoa.
-EN: It's Hoa's.
+VI: Đây có phải là thước ê-ke của bạn không?
+EN: Is this your set square?
+VI: Không phải.
+EN: No, it isn't.
+
+[Unit 17 - Stories for children]
+VI: Nhân vật yêu thích của bạn là ai?
+EN: Who's your favourite character?
+VI: Đó là Nàng Bạch Tuyết.
+EN: It's Snow White.
+
+[Unit 13 - Our special days]
+VI: Bạn muốn uống gì?
+EN: What would you like to drink?
+VI: Mình muốn một ít trà sữa.
+EN: I'd like some milk tea.
+
+[Unit 12 - Our Tet holiday]
+VI: Gia đình bạn làm gì vào ngày Tết?
+EN: What does your family do at Tet?
+VI: Chúng mình trang trí nhà.
+EN: We decorate the house.
+
+[Unit 5 - My future job]
+VI: Mình muốn trở thành lính cứu hỏa vì mình muốn chữa cháy.
+EN: I'd like to be a firefighter because I'd like to put out fires.
 
 [Unit 3 - My foreign friends]
 VI: Cậu ấy thế nào?
@@ -200,39 +172,63 @@ EN: What's he like?
 VI: Cậu ấy thông minh.
 EN: He's clever.
 
+[Unit 8 - In our classroom]
+VI: Đây có phải là bút sáp màu của bạn không?
+EN: Is this your crayon?
+VI: Không phải.
+EN: No, it isn't.
+
 [Unit 19 - Places of interest]
-VI: Có bao nhiêu bức tượng ở đó?
-EN: How many statues are there?
-VI: Có một trăm bức tượng.
-EN: There are one hundred statues.
+VI: Bạn đã từng đến Quảng trường Ngọ Môn chưa?
+EN: Have you ever been to Ngo Mon Square?
+VI: Chưa, mình chưa đến đó.
+EN: No, I haven't.
+
+[Unit 9 - Our outdoor activities]
+VI: Hôm qua các bạn có ở hội chợ giải trí không?
+EN: Were you at the funfair yesterday?
+VI: Không. Chúng mình đã ở nhà hát.
+EN: No, we weren't. We were at the theatre.
+
+[Unit 9 - Our outdoor activities]
+VI: Hôm qua các bạn có ở nhà hát không?
+EN: Were you at the theatre yesterday?
+VI: Không. Chúng mình đã ở địa điểm cắm trại.
+EN: No, we weren't. We were at the campsite.
 
 [Unit 16 - Seasons and the weather]
-VI: Bạn thích mùa nào nhất?
-EN: Which season do you like best?
-VI: Mình thích mùa hè nhất.
-EN: I like summer best.
+VI: Mùa hè thế nào?
+EN: What's summer like?
+VI: Nó nóng.
+EN: It's hot.
 
-[Unit 15 - Our health]
-VI: Mình bị đau họng.
-EN: I have a sore throat.
-VI: Bạn nên uống nước ấm.
-EN: You should drink warm water.
+[Unit 11 - Family time]
+VI: Bạn có muốn mua quà lưu niệm không?
+EN: Do you want to buy souvenirs?
+VI: Có, mình muốn.
+EN: Yes, I'd love to.
 
-[Unit 7 - Our favourite school activities]
-VI: Cậu ấy thích hoạt động gì ở trường?
-EN: What school activity does he like?
-VI: Cậu ấy thích chơi trò chơi.
-EN: He likes playing games.
+[Unit 6 - Our school rooms]
+VI: Bạn làm gì vào giờ giải lao?
+EN: What do you do at break time?
+VI: Mình đọc sách ở thư viện.
+EN: I read books at the library.
 
-[Unit 18 - Means of transport]
-VI: Bạn đến trường bằng gì?
-EN: How do you go to school?
-VI: Mình đến trường đi bộ.
-EN: I go to school on foot.
+[Unit 10 - Our school trip]
+VI: Bạn muốn trồng cây không?
+EN: Do you want to plant trees?
+VI: Có, mình muốn.
+EN: Yes, I do.
 
-[Unit 19 - Places of interest]
-VI: Bạn đã từng đến Nhà hát lớn Hà Nội chưa?
-EN: Have you ever been to Ha Noi Opera House?
-VI: Rồi, mình đã đến đó rồi.
-EN: Yes, I have.
+[Unit 16 - Seasons and the weather]
+VI: Mùa thu thế nào?
+EN: What's autumn like?
+VI: Nó mát.
+EN: It's cool.
+
+[Unit 1 - All about me]
+VI: Môn thể thao yêu thích của bạn là gì?
+EN: What's your favourite sport?
+VI: Đó là bóng bàn.
+EN: It's table tennis.
 

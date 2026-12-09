@@ -1,5 +1,36 @@
 # Báo cáo nạp dữ liệu các lớp
 
+## Đợt 2: Sửa lỗi câu sai + làm dày dữ liệu lớp 7–12 (theo yêu cầu mới)
+
+### 1. Sửa lỗi câu sai đã chỉ ra
+- **Lớp 5 Unit 20**: mẫu câu ghép `summerPlace`×`summerAct` (ví dụ "đi cắm trại ở Thủy cung Đầm Sen" — vô lý) đã thêm hàm lọc, chỉ cho phép: cắm trại ở Sông Hương/Đảo Phú Quốc, luyện tập bơi ở Thủy cung Đầm Sen/Đảo Phú Quốc. Rà toàn bộ lớp 5: phát hiện thêm 1 cặp ghép lỏng ở Unit 6 (`schoolAct`×`roomName`, ví dụ "giải toán ở phòng mĩ thuật") — đã thêm hàm lọc giới hạn hoạt động phù hợp với từng phòng.
+- **Lớp 12 Unit 5**: bỏ câu "Yes, it's quite part-time." — tách "part-time" ra khỏi nhóm tính từ so sánh được, thêm 2 câu cố định "Is your job part-time?" / "Yes, it is." và "No, it's full-time."
+- **Lớp 10 Unit 5**: sửa "This device needs to install new software." → "This device needs new software installed." (khớp nghĩa với câu tiếng Việt "cần cài đặt").
+- **Rà lớp 6–12**: không phát hiện thêm lỗi collocation/dịch không tự nhiên nào khác ngoài các lỗi đã sửa ở đợt 1 (lớp 11, 12) và các lỗi mới phát hiện khi làm dày dữ liệu lớp 7 (xem bên dưới).
+
+### 2. Làm dày dữ liệu — Lớp 7 — XONG ✅ (ưu tiên 1/3)
+Điểm ngữ pháp từng unit (nguồn: prepedu.com, đối chiếu khớp với thứ tự Global Success 7):
+- Unit 1 Hobbies: hiện tại đơn (present simple) — chia động từ theo chủ ngữ (I/they vs he/she).
+- Unit 2 Healthy living: câu đơn S+V(+O); luyện thêm với "should".
+- Unit 3 Community service: quá khứ đơn (past simple) + "have never + V3/ed" (hiện tại hoàn thành phủ định).
+- Unit 4 Music and arts: so sánh hơn (comparative adjectives, dạng ngắn -er và dài more...).
+- Unit 5 Vietnamese food and drink: lượng từ "some" / "a lot of" với danh từ đếm được/không đếm được.
+- Unit 6 A visit to a school: giới từ chỉ thời gian at/on/in.
+- Unit 7 Traffic: cấu trúc khoảng cách "It's ... from ... to ..." + should/shouldn't.
+- Unit 8 Films: liên từ/trạng từ nối ý tương phản although/however.
+- Unit 9 Festivals around the world: câu hỏi Yes/No.
+- Unit 10 Energy sources: hiện tại tiếp diễn (present continuous).
+- Unit 11 Travelling in the future: "will" cho quyết định tức thời + đại từ sở hữu (mine/his/hers/theirs).
+- Unit 12 English-speaking countries: mạo từ a/an/the.
+
+Mỗi unit đã thêm 2–4 mẫu câu mới (2+ ô thay thế, có hàm lọc khi cần) tập trung vào điểm ngữ pháp trên, cộng với các mẫu từ vựng cũ giữ lại. Số câu mỗi unit: Unit1=55, Unit2=51, Unit3=41, Unit4=65, Unit5=60, Unit6=47, Unit7=70, Unit8=98, Unit9=55, Unit10=47, Unit11=46, Unit12=59.
+- **Số câu lớp 7: trước 122 câu → sau 694 câu.**
+- Lỗi phát hiện và sửa khi kiểm tra mẫu câu sinh thử: câu "Is a laboratory open on Monday?" dùng sai mạo từ a/an cho một cơ sở vật chất cụ thể của trường — đã sửa thành "the laboratory".
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi rò tiếng Anh vào câu Việt.
+- File mẫu: `kiem-tra/lop-7.txt`.
+- Commit: "Làm dày dữ liệu lớp 7 + sửa lỗi câu sai".
+
+
 Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yêu cầu: 5, 6, 7, 8, 9, 1, 2, 10, 11, 12.
 
 ## Lớp 5 — XONG ✅
