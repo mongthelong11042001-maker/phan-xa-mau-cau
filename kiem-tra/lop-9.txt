@@ -1,0 +1,192 @@
+[Unit 8 - Tourism]
+VI: Mình muốn đặt một kì nghỉ trọn gói.
+EN: I want to book a package holiday.
+
+[Unit 4 - Remembering the past]
+VI: Chúng ta nên bảo tồn những giá trị văn hóa.
+EN: We should preserve cultural values.
+
+[Unit 8 - Tourism]
+VI: Mình muốn đặt một kì nghỉ trọn gói.
+EN: I want to book a package holiday.
+
+[Unit 5 - Our experiences]
+VI: Đó là một trải nghiệm đáng nhớ.
+EN: It was a memorable experience.
+
+[Unit 7 - Natural wonders of the world]
+VI: Đỉnh núi đó thế nào?
+EN: What's that peak like?
+VI: Nó rất uy nghi tráng lệ.
+EN: It's very majestic.
+
+[Unit 2 - City life]
+VI: Mình thường đi chơi cùng bạn ở khu trung tâm.
+EN: I often hang out with my friends downtown.
+
+[Unit 3 - Healthy living for teens]
+VI: Bạn nên làm gì để sống lành mạnh?
+EN: What should you do to live healthily?
+VI: Bạn nên tránh những điều làm sao lãng.
+EN: You should avoid distractions.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Người trẻ ngày nay coi trọng sự riêng tư hơn.
+EN: Young people today value privacy more.
+
+[Unit 3 - Healthy living for teens]
+VI: Áp lực bài tập khiến mình căng thẳng.
+EN: The pressure of assignments makes me stressed out.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Ngày nay có một khoảng cách thế hệ giữa ông bà và cháu.
+EN: Nowadays there's a generation gap between grandparents and grandchildren.
+
+[Unit 5 - Our experiences]
+VI: Kỳ nghỉ vừa rồi bạn đã làm gì?
+EN: What did you do on your last holiday?
+VI: Mình đã khám phá rặng san hô.
+EN: I explored a coral reef.
+
+[Unit 9 - World Englishes]
+VI: Học sinh trao đổi đó nói được hai ngôn ngữ.
+EN: That exchange student is bilingual.
+
+[Unit 4 - Remembering the past]
+VI: Lâu đài đó được xây dựng khi nào?
+EN: When was the castle built?
+VI: Nó được xây dựng từ rất lâu rồi.
+EN: It was built a long time ago.
+
+[Unit 1 - Local community]
+VI: Làng nghề đó nổi tiếng với đồ gốm thủ công.
+EN: That craft village is famous for handicraft pottery.
+
+[Unit 11 - Electronic devices]
+VI: Thiết bị này kết nối không dây.
+EN: This device connects wirelessly.
+
+[Unit 2 - City life]
+VI: Mình thường đi chơi cùng bạn ở khu trung tâm.
+EN: I often hang out with my friends downtown.
+
+[Unit 4 - Remembering the past]
+VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
+EN: This festival is held to commemorate that event.
+
+[Unit 8 - Tourism]
+VI: Hãy lập lịch trình trước khi đi du lịch.
+EN: Work out your itinerary before you travel.
+
+[Unit 9 - World Englishes]
+VI: Mình muốn nói tiếng Anh trôi chảy hơn.
+EN: I want to speak English more fluently.
+
+[Unit 8 - Tourism]
+VI: Hãy lập lịch trình trước khi đi du lịch.
+EN: Work out your itinerary before you travel.
+
+[Unit 4 - Remembering the past]
+VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
+EN: This festival is held to commemorate that event.
+
+[Unit 8 - Tourism]
+VI: Bạn có thích du lịch ẩm thực không?
+EN: Do you like food tourism?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 1 - Local community]
+VI: Bạn có muốn trở thành thợ điện không?
+EN: Do you want to be an electrician?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 4 - Remembering the past]
+VI: Chúng ta nên bảo tồn những giá trị văn hóa.
+EN: We should preserve cultural values.
+
+[Unit 10 - Planet Earth]
+VI: Chúng ta nên bảo vệ các khu bảo tồn thiên nhiên.
+EN: We should protect nature reserves.
+
+[Unit 6 - Vietnamese lifestyle: then and now]
+VI: Gia đình bạn có phải là gia đình hai thế hệ không?
+EN: Is your family a nuclear family?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 2 - City life]
+VI: Giờ cao điểm, tàu điện ngầm rất đông.
+EN: During rush hour, the metro is very crowded.
+
+[Unit 1 - Local community]
+VI: Bạn có muốn trở thành nhân viên dọn vệ sinh không?
+EN: Do you want to be a garbage collector?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 11 - Electronic devices]
+VI: Đồng hồ thông minh này có thể mang theo được không?
+EN: Is this smartwatch portable?
+VI: Có, nó rất nhỏ gọn.
+EN: Yes, it's very portable.
+
+[Unit 4 - Remembering the past]
+VI: Tượng đài đó được xây dựng khi nào?
+EN: When was the monument built?
+VI: Nó được xây dựng từ rất lâu rồi.
+EN: It was built a long time ago.
+
+[Unit 1 - Local community]
+VI: Thợ điện làm công việc gì cho cộng đồng?
+EN: What does the electrician do for the community?
+VI: Họ giúp giữ cộng đồng an toàn và sạch sẽ.
+EN: They help keep the community safe and clean.
+
+[Unit 3 - Healthy living for teens]
+VI: Bạn nên làm gì để sống lành mạnh?
+EN: What should you do to live healthily?
+VI: Bạn nên hoàn thành bài tập đúng hạn.
+EN: You should complete assignments on time.
+
+[Unit 9 - World Englishes]
+VI: Mình muốn nói tiếng Anh trôi chảy hơn.
+EN: I want to speak English more fluently.
+
+[Unit 4 - Remembering the past]
+VI: Lâu đài đó được xây dựng khi nào?
+EN: When was the castle built?
+VI: Nó được xây dựng từ rất lâu rồi.
+EN: It was built a long time ago.
+
+[Unit 1 - Local community]
+VI: Bạn có muốn trở thành thợ làm nghề thủ công không?
+EN: Do you want to be an artisan?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 1 - Local community]
+VI: Làng nghề đó nổi tiếng với đồ gốm thủ công.
+EN: That craft village is famous for handicraft pottery.
+
+[Unit 1 - Local community]
+VI: Bạn có muốn trở thành công an không?
+EN: Do you want to be a police officer?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 4 - Remembering the past]
+VI: Lễ hội này được tổ chức để tưởng niệm sự kiện đó.
+EN: This festival is held to commemorate that event.
+
+[Unit 10 - Planet Earth]
+VI: Cân bằng sinh thái ảnh hưởng đến Trái Đất như thế nào?
+EN: How does ecological balance affect the Earth?
+VI: Nó gây ra nhiều thiệt hại.
+EN: It causes a lot of harm.
+
+[Unit 2 - City life]
+VI: Giờ cao điểm, tàu điện ngầm rất đông.
+EN: During rush hour, the metro is very crowded.
+
