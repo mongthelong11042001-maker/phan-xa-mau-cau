@@ -95,6 +95,17 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 11".
 
-## Lớp 12 — đang làm
+## Lớp 12 — XONG ✅
 
-Sẽ cập nhật mục này sau khi xong.
+- Nguồn: vietjack.com (xác nhận tên 10 unit qua trang mục lục; từ vựng xác minh cả 10 unit qua trang `tu-vung-lop-12-moi`, danh sách "hiện hành" — không dùng danh sách "lưu trữ sách cũ" vì nhiều unit có danh sách lưu trữ bị lệch chủ đề so với tên unit hiện tại).
+- Không tìm được nguồn chia Tập 1/Tập 2 chính thức; tôi tạm chia unit 1–5 là Tập 1, 6–10 là Tập 2 (chia đều theo vị trí giữa sách, giống lớp 10 và 11) — bạn nên đối chiếu lại với sách giấy.
+- Mẫu câu dựa trên câu hỏi–đáp và câu mô tả đơn giản bám từ vựng từng unit (cùng lưu ý về ngữ pháp như các lớp 7–11), dùng "mình–bạn".
+- 10 unit, 38 mẫu câu, ~67 câu khác nhau có thể sinh ra.
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi ngữ pháp phát hiện qua mẫu câu sinh thử (40 câu) — đã tránh lại lỗi mạo từ a/an lẫn vào câu tiếng Việt gặp ở lớp 11 bằng cách không dùng trường `{x.a}` trong câu tiếng Việt khi thiết kế mẫu câu lớp này.
+- File mẫu: `kiem-tra/lop-12.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 12".
+
+## Hoàn tất tất cả các lớp
+
+Đã thêm đầy đủ dữ liệu cho lớp 1, 2, 5, 6, 7, 8, 9, 10, 11, 12 theo đúng thứ tự yêu cầu. Không có unit nào ở bất kỳ lớp nào thiếu nguồn từ vựng (tất cả đều tra được qua vietjack.com hoặc loigiaihay.com). Các điểm cần đối chiếu lại với sách giấy (do nguồn online không ghi rõ): phần chia Tập 1/Tập 2 của lớp 1, 10, 11, 12 (đã tạm chia đều theo vị trí giữa sách), và phần ngữ pháp chi tiết (A closer look/Grammar) của lớp 6–12 (mẫu câu dùng câu hỏi–đáp mô tả đơn giản bám từ vựng, không gắn với một điểm ngữ pháp riêng chưa xác minh đầy đủ qua trang nguồn).
