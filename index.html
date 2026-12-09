@@ -642,6 +642,64 @@ PAT:[
 [12,{},[["Robot đó đến từ trạm vũ trụ.","That robot is from a space station."]]]
 ]};
 }
+/* ================= TIẾNG ANH 7 GLOBAL SUCCESS ================= */
+{
+BOOKS[7]={name:"Tiếng Anh 7 Global Success",vols:[[1,6],[7,12]],
+units:["Hobbies","Healthy living","Community service","Music and arts","Vietnamese food and drink","A visit to a school","Traffic","Films","Festivals around the world","Energy sources","Travelling in the future","English-speaking countries"],
+P:{
+hobby7:[["làm vườn","gardening"],["cưỡi ngựa","horse riding"],["đi bộ thư giãn","jogging"]],
+healthAct7:[["ăn nhiều chất đạm","eat protein"],["tránh đồ ăn nhiều mỡ","avoid fatty food"],["giữ sức khỏe tốt","stay healthy"]],
+csAct:[["thu thập quần áo cũ","collect old clothes",{past:"collected old clothes"}],["tặng sách cho trẻ mồ côi","donate books to orphans",{past:"donated books to orphans"}],["giúp đỡ người lớn tuổi","help elderly people",{past:"helped elderly people"}],["đến thăm viện dưỡng lão","visit a nursing home",{past:"visited a nursing home"}]],
+artNoun:[["buổi hòa nhạc","concert"],["cuộc triển lãm","exhibition"],["bức chân dung","portrait"],["buổi biểu diễn","performance"]],
+dish5:[["trứng tráng","omelette"],["bánh kếp","pancake"],["thịt bò","beef"],["bột","flour"]],
+facility6:[["phòng thí nghiệm","laboratory",{a:"a"}],["máy chiếu","projector",{a:"a"}],["khu vực ngoài trời","outdoor area",{a:"an"}]],
+safetyAct:[["đội mũ bảo hiểm","wear a helmet"],["thắt dây an toàn","wear a seat belt"],["đi đúng làn đường","stay in your lane"],["đi qua vạch kẻ cho người đi bộ","use the zebra crossing"]],
+filmAdj:[["hấp dẫn","gripping"],["cảm động","moving"],["buồn tẻ","dull"],["rùng rợn","frightening"],["thú vị","enjoyable"]],
+filmType:[["phim hài","comedy",{a:"a"}],["phim tài liệu","documentary",{a:"a"}],["phim giả tưởng","fantasy film",{a:"a"}]],
+festAct:[["trang trí nhà cửa","decorate the house"],["tham gia cuộc diễu hành","take part in the parade"],["chạm khắc đồ vật","carve things"],["xem múa dân gian","watch folk dances"]],
+energy10:[["năng lượng mặt trời","solar energy"],["năng lượng hạt nhân","nuclear energy"],["năng lượng có thể tái tạo","renewable energy"]],
+futureTransport:[["xe không người lái","driverless car"],["máy bay tự động lái","autopilot plane"],["phương tiện di chuyển tức thời","teleporter"]],
+countryFeature:[["những pháo đài cổ","ancient castles"],["đường bờ biển đẹp","a beautiful coastline"],["nền văn hóa phong phú","a rich culture"],["những con chim cánh cụt","penguins"]]
+},
+PAT:[
+[1,{h:"hobby7"},[["Sở thích của bạn là gì?","What's your hobby?"],["Đó là {h}.","It's {h}."]]],
+[1,{h:"hobby7"},[["Bạn có thích {h} không?","Do you like {h}?"],["Có, mình thích.","Yes, I do."]]],
+[1,{h:"hobby7"},[["Bạn thường làm gì vào cuối tuần?","What do you usually do at the weekend?"],["Mình thường {h}.","I usually do {h}."]]],
+[2,{a:"healthAct7"},[["Bạn nên làm gì để khỏe mạnh?","What should you do to stay healthy?"],["Bạn nên {a}.","You should {a}."]]],
+[2,{a:"healthAct7"},[["Bạn có {a} không?","Do you {a}?"],["Có, mình có.","Yes, I do."]]],
+[2,{},[["Ăn quá nhiều mỡ không tốt cho sức khỏe.","Eating too much fat isn't good for your health."]]],
+[3,{a:"csAct"},[["Tuần trước bạn đã làm gì để giúp cộng đồng?","What did you do to help the community last week?"],["Mình đã {a}.","I {a.past}."]]],
+[3,{a:"csAct"},[["Bạn có muốn {a} không?","Do you want to {a}?"],["Có, mình muốn.","Yes, I do."]]],
+[3,{},[["Mình rất tự hào về công việc thiện nguyện của mình.","I'm very proud of my volunteer work."]]],
+[4,{a:"artNoun",b:"artNoun"},[["{a} này thú vị như {b} không?","Is this {a} as interesting as the {b}?"],["Có, nó thú vị như vậy.","Yes, it is."]],v=>v.a.i!==v.b.i],
+[4,{a:"artNoun"},[["Bạn có thích {a} này không?","Do you like this {a}?"],["Có, mình thích.","Yes, I do."]]],
+[4,{},[["Buổi hòa nhạc đó thật tuyệt vời.","That concert was amazing."]]],
+[5,{d:"dish5"},[["Trong món này có gì?","What's in this dish?"],["Có một ít {d}.","There's some {d}."]]],
+[5,{d:"dish5"},[["Bạn cần bao nhiêu {d}?","How much {d} do you need?"],["Bạn cần rất nhiều {d}.","You need a lot of {d}."]]],
+[5,{d:"dish5"},[["Công thức này có {d} không?","Does this recipe have {d}?"],["Có.","Yes, it does."]]],
+[6,{f:"facility6"},[["Trường đó có {f} không?","Does that school have {f.a} {f}?"],["Có, trường đó có.","Yes, it does."]]],
+[6,{f:"facility6"},[["Trường bạn có {f} không?","Does your school have {f.a} {f}?"],["Không, trường mình không có.","No, it doesn't."]]],
+[6,{},[["Các học sinh ở đó rất tài năng.","The students there are very talented."]]],
+[7,{a:"safetyAct"},[["Khi đi xe, bạn nên làm gì?","What should you do when travelling?"],["Bạn nên {a}.","You should {a}."]]],
+[7,{},[["Đường này có tắc không?","Is there a traffic jam on this road?"],["Có, đường rất đông.","Yes, there is."]]],
+[7,{},[["Người đi bộ nên đi trên vỉa hè.","Pedestrians should walk on the pavement."]]],
+[8,{t:"filmType",a:"filmAdj"},[["Bạn nghĩ gì về {t} đó?","What do you think of that {t}?"],["Mình nghĩ nó {a}.","I think it's {a}."]]],
+[8,{t:"filmType"},[["Bạn có thích xem {t} không?","Do you like watching {t.a} {t}?"],["Có, mình thích.","Yes, I do."]]],
+[8,{a:"filmAdj"},[["Bộ phim đó thế nào?","What was the film like?"],["Nó rất {a}.","It was very {a}."]]],
+[9,{a:"festAct"},[["Vào lễ hội, mọi người thường làm gì?","What do people usually do at the festival?"],["Họ thường {a}.","They usually {a}."]]],
+[9,{},[["Lễ hội đó là biểu tượng của sự thịnh vượng.","That festival is a symbol of prosperity."]]],
+[9,{a:"festAct"},[["Bạn có muốn {a} không?","Do you want to {a}?"],["Có, mình muốn.","Yes, I'd love to."]]],
+[10,{e:"energy10"},[["{e} có sẵn có không?","Is {e} available?"],["Có, nó rất sẵn có.","Yes, it is."]]],
+[10,{e:"energy10"},[["Chúng ta nên sử dụng {e} không?","Should we use {e}?"],["Có, chúng ta nên.","Yes, we should."]]],
+[10,{},[["Chúng ta nên giảm sử dụng năng lượng không thể tái tạo.","We should reduce the use of non-renewable energy."]]],
+[11,{t:"futureTransport"},[["Trong tương lai, bạn sẽ đi bằng {t} không?","Will you travel by {t} in the future?"],["Có, mình sẽ.","Yes, I will."]]],
+[11,{t:"futureTransport"},[["{t} đó có thân thiện với môi trường không?","Is that {t} eco-friendly?"],["Có, nó rất thân thiện với môi trường.","Yes, it's very eco-friendly."]]],
+[11,{},[["Trong tương lai, xe hơi sẽ không cần người lái.","In the future, cars won't need a driver."]]],
+[12,{f:"countryFeature"},[["Đất nước đó có gì nổi tiếng?","What's that country famous for?"],["Nó có {f}.","It has {f}."]]],
+[12,{},[["Thủ đô của nước đó rất cổ.","The capital of that country is very ancient."]]],
+[12,{f:"countryFeature"},[["Bạn có muốn thấy {f} không?","Do you want to see {f}?"],["Có, mình muốn.","Yes, I do."]]]
+]};
+}
 for(const g in BOOKS){const P=BOOKS[g].P;for(const k in P)P[k].forEach((it,i)=>{it.i=i;it[2]=it[2]||{}})}
 
 {

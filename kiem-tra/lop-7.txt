@@ -1,0 +1,226 @@
+[Unit 6 - A visit to a school]
+VI: Trường đó có phòng thí nghiệm không?
+EN: Does that school have a laboratory?
+VI: Có, trường đó có.
+EN: Yes, it does.
+
+[Unit 1 - Hobbies]
+VI: Sở thích của bạn là gì?
+EN: What's your hobby?
+VI: Đó là đi bộ thư giãn.
+EN: It's jogging.
+
+[Unit 9 - Festivals around the world]
+VI: Vào lễ hội, mọi người thường làm gì?
+EN: What do people usually do at the festival?
+VI: Họ thường trang trí nhà cửa.
+EN: They usually decorate the house.
+
+[Unit 5 - Vietnamese food and drink]
+VI: Công thức này có thịt bò không?
+EN: Does this recipe have beef?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 10 - Energy sources]
+VI: Chúng ta nên sử dụng năng lượng có thể tái tạo không?
+EN: Should we use renewable energy?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
+
+[Unit 12 - English-speaking countries]
+VI: Bạn có muốn thấy nền văn hóa phong phú không?
+EN: Do you want to see a rich culture?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 7 - Traffic]
+VI: Đường này có tắc không?
+EN: Is there a traffic jam on this road?
+VI: Có, đường rất đông.
+EN: Yes, there is.
+
+[Unit 4 - Music and arts]
+VI: Buổi hòa nhạc đó thật tuyệt vời.
+EN: That concert was amazing.
+
+[Unit 10 - Energy sources]
+VI: Năng lượng mặt trời có sẵn có không?
+EN: Is solar energy available?
+VI: Có, nó rất sẵn có.
+EN: Yes, it is.
+
+[Unit 8 - Films]
+VI: Bạn nghĩ gì về phim hài đó?
+EN: What do you think of that comedy?
+VI: Mình nghĩ nó cảm động.
+EN: I think it's moving.
+
+[Unit 6 - A visit to a school]
+VI: Các học sinh ở đó rất tài năng.
+EN: The students there are very talented.
+
+[Unit 5 - Vietnamese food and drink]
+VI: Trong món này có gì?
+EN: What's in this dish?
+VI: Có một ít bột.
+EN: There's some flour.
+
+[Unit 6 - A visit to a school]
+VI: Trường bạn có khu vực ngoài trời không?
+EN: Does your school have an outdoor area?
+VI: Không, trường mình không có.
+EN: No, it doesn't.
+
+[Unit 8 - Films]
+VI: Bạn nghĩ gì về phim tài liệu đó?
+EN: What do you think of that documentary?
+VI: Mình nghĩ nó cảm động.
+EN: I think it's moving.
+
+[Unit 9 - Festivals around the world]
+VI: Vào lễ hội, mọi người thường làm gì?
+EN: What do people usually do at the festival?
+VI: Họ thường tham gia cuộc diễu hành.
+EN: They usually take part in the parade.
+
+[Unit 9 - Festivals around the world]
+VI: Vào lễ hội, mọi người thường làm gì?
+EN: What do people usually do at the festival?
+VI: Họ thường xem múa dân gian.
+EN: They usually watch folk dances.
+
+[Unit 10 - Energy sources]
+VI: Chúng ta nên giảm sử dụng năng lượng không thể tái tạo.
+EN: We should reduce the use of non-renewable energy.
+
+[Unit 6 - A visit to a school]
+VI: Trường đó có máy chiếu không?
+EN: Does that school have a projector?
+VI: Có, trường đó có.
+EN: Yes, it does.
+
+[Unit 4 - Music and arts]
+VI: Bạn có thích bức chân dung này không?
+EN: Do you like this portrait?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 11 - Travelling in the future]
+VI: Trong tương lai, xe hơi sẽ không cần người lái.
+EN: In the future, cars won't need a driver.
+
+[Unit 5 - Vietnamese food and drink]
+VI: Bạn cần bao nhiêu bánh kếp?
+EN: How much pancake do you need?
+VI: Bạn cần rất nhiều bánh kếp.
+EN: You need a lot of pancake.
+
+[Unit 10 - Energy sources]
+VI: Năng lượng có thể tái tạo có sẵn có không?
+EN: Is renewable energy available?
+VI: Có, nó rất sẵn có.
+EN: Yes, it is.
+
+[Unit 10 - Energy sources]
+VI: Năng lượng hạt nhân có sẵn có không?
+EN: Is nuclear energy available?
+VI: Có, nó rất sẵn có.
+EN: Yes, it is.
+
+[Unit 12 - English-speaking countries]
+VI: Bạn có muốn thấy đường bờ biển đẹp không?
+EN: Do you want to see a beautiful coastline?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 10 - Energy sources]
+VI: Chúng ta nên sử dụng năng lượng mặt trời không?
+EN: Should we use solar energy?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
+
+[Unit 6 - A visit to a school]
+VI: Trường đó có khu vực ngoài trời không?
+EN: Does that school have an outdoor area?
+VI: Có, trường đó có.
+EN: Yes, it does.
+
+[Unit 8 - Films]
+VI: Bạn nghĩ gì về phim tài liệu đó?
+EN: What do you think of that documentary?
+VI: Mình nghĩ nó rùng rợn.
+EN: I think it's frightening.
+
+[Unit 11 - Travelling in the future]
+VI: Trong tương lai, bạn sẽ đi bằng xe không người lái không?
+EN: Will you travel by driverless car in the future?
+VI: Có, mình sẽ.
+EN: Yes, I will.
+
+[Unit 1 - Hobbies]
+VI: Sở thích của bạn là gì?
+EN: What's your hobby?
+VI: Đó là cưỡi ngựa.
+EN: It's horse riding.
+
+[Unit 7 - Traffic]
+VI: Khi đi xe, bạn nên làm gì?
+EN: What should you do when travelling?
+VI: Bạn nên thắt dây an toàn.
+EN: You should wear a seat belt.
+
+[Unit 9 - Festivals around the world]
+VI: Vào lễ hội, mọi người thường làm gì?
+EN: What do people usually do at the festival?
+VI: Họ thường chạm khắc đồ vật.
+EN: They usually carve things.
+
+[Unit 6 - A visit to a school]
+VI: Trường bạn có phòng thí nghiệm không?
+EN: Does your school have a laboratory?
+VI: Không, trường mình không có.
+EN: No, it doesn't.
+
+[Unit 4 - Music and arts]
+VI: Bạn có thích cuộc triển lãm này không?
+EN: Do you like this exhibition?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 10 - Energy sources]
+VI: Chúng ta nên giảm sử dụng năng lượng không thể tái tạo.
+EN: We should reduce the use of non-renewable energy.
+
+[Unit 2 - Healthy living]
+VI: Bạn có giữ sức khỏe tốt không?
+EN: Do you stay healthy?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 3 - Community service]
+VI: Mình rất tự hào về công việc thiện nguyện của mình.
+EN: I'm very proud of my volunteer work.
+
+[Unit 5 - Vietnamese food and drink]
+VI: Bạn cần bao nhiêu bánh kếp?
+EN: How much pancake do you need?
+VI: Bạn cần rất nhiều bánh kếp.
+EN: You need a lot of pancake.
+
+[Unit 4 - Music and arts]
+VI: Bạn có thích cuộc triển lãm này không?
+EN: Do you like this exhibition?
+VI: Có, mình thích.
+EN: Yes, I do.
+
+[Unit 4 - Music and arts]
+VI: Buổi hòa nhạc đó thật tuyệt vời.
+EN: That concert was amazing.
+
+[Unit 5 - Vietnamese food and drink]
+VI: Bạn cần bao nhiêu thịt bò?
+EN: How much beef do you need?
+VI: Bạn cần rất nhiều thịt bò.
+EN: You need a lot of beef.
+

@@ -22,6 +22,15 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 6".
 
-## Lớp 7, 8, 9, 1, 2, 10, 11, 12 — đang làm
+## Lớp 7 — XONG ✅
+
+- Nguồn: vietjack.com (từ vựng xác minh cả 12 unit; ngữ pháp xác minh cho unit 1 hiện tại đơn, unit 3 quá khứ đơn, unit 4 so sánh as...as, unit 5 some/a lot of — các unit còn lại dùng câu hỏi-đáp mô tả đơn giản dựa trên từ vựng, không gắn với một điểm ngữ pháp cụ thể nào chưa xác minh).
+- 12 unit, 36 mẫu câu, ~122 câu khác nhau có thể sinh ra (thấp hơn các lớp khác vì ít unit dùng 2 ô biến thế).
+- Đã sửa 2 lỗi phát hiện qua mẫu câu sinh thử: câu tiếng Việt bị lẫn tiếng Anh (unit 3), thiếu "an" trước "outdoor area" (unit 6).
+- File mẫu 40 câu: `kiem-tra/lop-7.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 7".
+
+## Lớp 8, 9, 1, 2, 10, 11, 12 — đang làm
 
 Sẽ cập nhật mục này sau khi xong mỗi lớp.
