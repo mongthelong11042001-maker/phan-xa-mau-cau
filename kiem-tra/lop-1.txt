@@ -1,0 +1,176 @@
+[Unit 15 - At the football match]
+VI: Đó là một trận bóng đá.
+EN: It's a football match.
+
+[Unit 2 - In the dining room]
+VI: Mình có cái cốc.
+EN: I have a cup.
+
+[Unit 11 - At the bus stop]
+VI: Cô ấy đang chạy.
+EN: She's running.
+
+[Unit 10 - At the zoo]
+VI: Đó là con khỉ.
+EN: That's a monkey.
+
+[Unit 7 - In the garden]
+VI: Có một cái cổng trong vườn.
+EN: There's a gate in the garden.
+
+[Unit 11 - At the bus stop]
+VI: Cậu ấy đang chờ xe buýt.
+EN: He's waiting for the bus.
+
+[Unit 7 - In the garden]
+VI: Có một cái cổng trong vườn.
+EN: There's a gate in the garden.
+
+[Unit 16 - At home]
+VI: Bạn có thấy quyển sách nào không?
+EN: Can you see any books?
+VI: Có, mình thấy.
+EN: Yes, I can.
+
+[Unit 6 - In the classroom]
+VI: Đó là gì?
+EN: What's it?
+VI: Đó là chuông màu đỏ.
+EN: It's a red bell.
+
+[Unit 11 - At the bus stop]
+VI: Cô ấy đang chạy.
+EN: She's running.
+
+[Unit 9 - In the shop]
+VI: Đây là cái khóa gì?
+EN: What's this lock?
+VI: Nó là cái khóa của mình.
+EN: It's my lock.
+
+[Unit 11 - At the bus stop]
+VI: Cô ấy đang chờ xe buýt.
+EN: She's waiting for the bus.
+
+[Unit 7 - In the garden]
+VI: Có một cái cổng trong vườn.
+EN: There's a gate in the garden.
+
+[Unit 15 - At the football match]
+VI: Hãy chỉ vào bàn tay của bạn.
+EN: Point to your hand.
+
+[Unit 2 - In the dining room]
+VI: Đây là bánh ngọt của mình.
+EN: This is my cake.
+
+[Unit 7 - In the garden]
+VI: Có cái cổng ở đó.
+EN: There's a gate.
+
+[Unit 2 - In the dining room]
+VI: Mình có cái cốc.
+EN: I have a cup.
+
+[Unit 5 - At the fish and chip shop]
+VI: Đây là cá.
+EN: This is fish.
+
+[Unit 4 - In the bedroom]
+VI: Đây là con vịt.
+EN: This is a duck.
+
+[Unit 8 - In the park]
+VI: Có một con ngựa ở công viên.
+EN: There's a horse in the park.
+
+[Unit 4 - In the bedroom]
+VI: Con chó ở trên giường.
+EN: The dog is on the bed.
+
+[Unit 13 - In the school canteen]
+VI: Mình thích các loại hạt.
+EN: I like nuts.
+
+[Unit 3 - At the street market]
+VI: Đây là quả táo của mình.
+EN: This is my apple.
+
+[Unit 3 - At the street market]
+VI: Đó có phải cái túi của bạn không?
+EN: Is this your bag?
+VI: Đúng vậy.
+EN: Yes, it is.
+
+[Unit 10 - At the zoo]
+VI: Có một con khỉ ở sở thú.
+EN: There's a monkey at the zoo.
+
+[Unit 4 - In the bedroom]
+VI: Đó là gì?
+EN: What's that?
+VI: Đó là cái cửa.
+EN: It's a door.
+
+[Unit 6 - In the classroom]
+VI: Mình có chuông màu đỏ.
+EN: I have a red bell.
+
+[Unit 8 - In the park]
+VI: Có một con ngựa ở công viên.
+EN: There's a horse in the park.
+
+[Unit 1 - In the school playground]
+VI: Tạm biệt, Linh.
+EN: Bye, Linh.
+
+[Unit 13 - In the school canteen]
+VI: Mình thích chuối.
+EN: I like bananas.
+
+[Unit 13 - In the school canteen]
+VI: Mình thích khoai tây chiên.
+EN: I like chips.
+
+[Unit 12 - At the lake]
+VI: Nhìn Lucy kia.
+EN: Look at Lucy.
+
+[Unit 4 - In the bedroom]
+VI: Con chó ở trên giường.
+EN: The dog is on the bed.
+
+[Unit 3 - At the street market]
+VI: Đây là quả táo của mình.
+EN: This is my apple.
+
+[Unit 10 - At the zoo]
+VI: Có một con khỉ ở sở thú.
+EN: There's a monkey at the zoo.
+
+[Unit 8 - In the park]
+VI: Tóc của bạn ở đâu?
+EN: Where's your hair?
+VI: Nó ở đây.
+EN: It's here.
+
+[Unit 6 - In the classroom]
+VI: Mình có bút mực màu đỏ.
+EN: I have a red pen.
+
+[Unit 9 - In the shop]
+VI: Có ba cái nồi trong cửa hàng.
+EN: There are three pots in the shop.
+
+[Unit 1 - In the school playground]
+VI: Đây là gì?
+EN: What's this?
+VI: Đó là quả bóng.
+EN: It's a ball.
+
+[Unit 5 - At the fish and chip shop]
+VI: Bạn thích ăn gì?
+EN: What do you like?
+VI: Mình thích sữa.
+EN: I like milk.
+

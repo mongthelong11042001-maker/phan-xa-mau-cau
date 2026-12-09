@@ -51,6 +51,17 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 9".
 
-## Lớp 1, 2, 10, 11, 12 — đang làm
+## Lớp 1 — XONG ✅
+
+- Nguồn: vietjack.com (trang mục lục xác nhận 16 unit; từ vựng + mẫu câu lấy từ các trang Lesson 1–3 từng unit).
+- Lớp 1 học qua chủ đề + âm chữ cái (phonics), câu rất đơn giản (4–6 từ), phù hợp học sinh 6 tuổi — không có ngữ pháp phức tạp.
+- Không chia Tập 1/Tập 2 rõ trên nguồn tra được; tôi tạm chia unit 1–8 là Tập 1, 9–16 là Tập 2 theo vị trí 4 lần Review trong sách (bạn nên đối chiếu lại với sách giấy).
+- 16 unit, 48 mẫu câu, ~152 câu khác nhau.
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi phát hiện qua mẫu câu sinh thử.
+- File mẫu: `kiem-tra/lop-1.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 1".
+
+## Lớp 2, 10, 11, 12 — đang làm
 
 Sẽ cập nhật mục này sau khi xong mỗi lớp.
