@@ -83,6 +83,18 @@ Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yê
 - Không có unit nào thiếu nguồn từ vựng.
 - Commit: "Thêm lớp 10".
 
-## Lớp 11, 12 — đang làm
+## Lớp 11 — XONG ✅
 
-Sẽ cập nhật mục này sau khi xong mỗi lớp.
+- Nguồn: vietjack.com (xác nhận tên 10 unit qua trang mục lục; từ vựng xác minh cả 10 unit qua trang `tu-vung-lop-11-moi`).
+- **Lưu ý về độ tin cậy nguồn:** trang mục lục của vietjack có một số liên kết unit bị lệch tên (ví dụ slug URL của Unit 5/6 bị đổi chỗ so với tiêu đề hiển thị) nhưng tiêu đề 10 unit lấy từ phần hiển thị chính của trang là chính xác theo chương trình Global Success 11 hiện hành (Kết nối tri thức). Từ vựng từng unit được lấy nguyên văn từ trang riêng của từng unit, không bị ảnh hưởng bởi lỗi liên kết trên.
+- Không tìm được nguồn chia Tập 1/Tập 2 chính thức; tôi tạm chia unit 1–5 là Tập 1, 6–10 là Tập 2 (chia đều theo vị trí giữa sách) — bạn nên đối chiếu lại với sách giấy.
+- Mẫu câu dựa trên câu hỏi–đáp mô tả đơn giản bám từ vựng từng unit (cùng lưu ý về ngữ pháp như lớp 7–10 — không gắn với điểm ngữ pháp A closer look/Grammar chưa xác minh đầy đủ), dùng "mình–bạn".
+- 10 unit, 31 mẫu câu, ~70 câu khác nhau có thể sinh ra.
+- Kiểm tra bằng Node: không lỗi cấu trúc. Đã sửa 1 lỗi phát hiện qua mẫu câu sinh thử: mạo từ tiếng Anh "a/an" bị lẫn vào câu tiếng Việt ở 6 mẫu câu dùng trường `{x.a}` (unit 2, 3, 6, 7, 10) — sửa lại câu tiếng Việt dùng `{x}` thường, chỉ giữ `{x.a}` ở câu tiếng Anh.
+- File mẫu: `kiem-tra/lop-11.txt`.
+- Không có unit nào thiếu nguồn từ vựng.
+- Commit: "Thêm lớp 11".
+
+## Lớp 12 — đang làm
+
+Sẽ cập nhật mục này sau khi xong.
