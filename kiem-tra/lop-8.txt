@@ -1,6 +1,82 @@
+[Unit 10 - Communication in the future]
+VI: Mọi người sẽ dùng mạng xã hội nhiều hơn trong tương lai gần không?
+EN: Will people use social networks more in the near future?
+VI: Có.
+EN: Yes, they will.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ rạn san hô không?
+EN: Should we protect the coral reef?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
+
+[Unit 5 - Our customs and traditions]
+VI: Cây nêu đó có ý nghĩa gì?
+EN: What does that bamboo pole mean?
+VI: Nó mang lại may mắn.
+EN: It brings good luck.
+
 [Unit 2 - Life in the countryside]
-VI: Phong cảnh ở đó rất đẹp.
-EN: The scenery there is very picturesque.
+VI: Lan làm việc cẩn thận hơn Hùng.
+EN: Lan works more carefully than Hùng.
+
+[Unit 6 - Lifestyles]
+VI: Bạn có muốn thử cuộc sống du mục không?
+EN: Do you want to try a nomadic life?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Dân tộc đó có nhà sàn và một đĩa xôi không?
+EN: Does that ethnic group have a stilt house and a plate of sticky rice?
+VI: Có.
+EN: Yes, it does.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Người dân tộc thiểu số thường chăn nuôi gia súc.
+EN: Ethnic minority people often raise livestock.
+
+[Unit 3 - Teenagers]
+VI: Bạn có thường đăng nhập vào diễn đàn không?
+EN: Do you often log on to a forum?
+VI: Có, mình thường đăng nhập vào diễn đàn.
+EN: Yes, I often log on to a forum.
+
+[Unit 1 - Leisure time]
+VI: Cô ấy thích làm origami.
+EN: She likes doing origami.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở chợ nông sản?
+EN: What can you buy at the farmers' market?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
+
+[Unit 11 - Science and technology]
+VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
+EN: Digital technology makes life more convenient.
+
+[Unit 8 - Shopping]
+VI: Mình muốn khiếu nại về món hàng này.
+EN: I want to make a complaint about this item.
+
+[Unit 12 - Life on other planets]
+VI: Có thể có người ngoài hành tinh sống trong thiên hà khác.
+EN: There might be aliens living in another galaxy.
+
+[Unit 3 - Teenagers]
+VI: Mình tải ảnh lên vì vậy kết nối với bạn bè.
+EN: I upload photos so connect with friends.
+
+[Unit 2 - Life in the countryside]
+VI: Bạn có thấy vườn cây ăn quả ở đó không?
+EN: Did you see an orchard there?
+VI: Có, mình có thấy.
+EN: Yes, I did.
+
+[Unit 12 - Life on other planets]
+VI: Bạn ấy hỏi sao Hải Vương ở đâu.
+EN: He asked where Neptune was.
 
 [Unit 8 - Shopping]
 VI: Bạn có thể mặc cả ở chợ không?
@@ -8,131 +84,59 @@ EN: Can you bargain at the market?
 VI: Có, bạn có thể.
 EN: Yes, you can.
 
-[Unit 1 - Leisure time]
-VI: Mình rất say mê môn origami.
-EN: I'm keen on origami.
-
-[Unit 1 - Leisure time]
-VI: Bạn có thường đeo vòng tay tự làm không?
-EN: Do you often wear a handmade bracelet?
-VI: Có, mình thường đeo vòng tay tự làm.
-EN: Yes, I often wear a handmade bracelet.
-
-[Unit 11 - Science and technology]
-VI: Kính áp tròng này có tiện lợi không?
-EN: Is this contact lens convenient?
-VI: Có, nó rất tiện lợi.
-EN: Yes, it's very convenient.
-
-[Unit 12 - Life on other planets]
-VI: Sao Hải Vương có thể ở được không?
-EN: Is Neptune habitable?
-VI: Có thể không, vì lực hút ở đó khác Trái Đất.
-EN: Maybe not, because the gravity there is different from Earth's.
-
 [Unit 8 - Shopping]
-VI: Mình muốn khiếu nại về món hàng này.
-EN: I want to make a complaint about this item.
-
-[Unit 8 - Shopping]
-VI: Bạn có thể mua gì ở hội chợ?
-EN: What can you buy at the fair?
-VI: Bạn có thể mua rau quả tự trồng.
-EN: You can buy home-grown vegetables.
-
-[Unit 4 - Ethnic groups of Viet Nam]
-VI: Họ sống ở vùng cao nguyên.
-EN: They live in the highlands.
-
-[Unit 12 - Life on other planets]
-VI: Bạn có muốn du hành đến sao Hỏa không?
-EN: Do you want to travel to Mars?
-VI: Có, mình muốn.
-EN: Yes, I do.
-
-[Unit 7 - Environmental protection]
-VI: Chúng ta nên giảm dấu chân cacbon của mình.
-EN: We should reduce our carbon footprint.
-
-[Unit 3 - Teenagers]
-VI: Áp lực học tập khiến mình căng thẳng.
-EN: Pressure from school makes me stressed.
-
-[Unit 11 - Science and technology]
-VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
-EN: Digital technology makes life more convenient.
-
-[Unit 6 - Lifestyles]
-VI: Mình thích duy trì thói quen tốt mỗi ngày.
-EN: I like maintaining good habits every day.
-
-[Unit 7 - Environmental protection]
-VI: Nhiều loài động vật đang đứng trước nguy cơ tuyệt chủng.
-EN: Many animals are facing extinction.
-
-[Unit 7 - Environmental protection]
-VI: Chúng ta nên giảm dấu chân cacbon của mình.
-EN: We should reduce our carbon footprint.
-
-[Unit 6 - Lifestyles]
-VI: Mình thích duy trì thói quen tốt mỗi ngày.
-EN: I like maintaining good habits every day.
-
-[Unit 12 - Life on other planets]
-VI: Sao Hỏa có thể ở được không?
-EN: Is Mars habitable?
-VI: Có thể không, vì lực hút ở đó khác Trái Đất.
-EN: Maybe not, because the gravity there is different from Earth's.
-
-[Unit 11 - Science and technology]
-VI: Các nhà khoa học đang phát triển công nghệ mới.
-EN: Scientists are developing new technology.
-
-[Unit 12 - Life on other planets]
-VI: Có thể có người ngoài hành tinh sống trong thiên hà khác.
-EN: There might be aliens living in another galaxy.
-
-[Unit 8 - Shopping]
-VI: Bạn có thể mua gì ở chợ nông sản?
-EN: What can you buy at the farmers' market?
-VI: Bạn có thể mua rau quả tự trồng.
-EN: You can buy home-grown vegetables.
-
-[Unit 4 - Ethnic groups of Viet Nam]
-VI: Họ sống ở vùng cao nguyên.
-EN: They live in the highlands.
-
-[Unit 8 - Shopping]
-VI: Bạn có thể mua gì ở chợ nông sản?
-EN: What can you buy at the farmers' market?
-VI: Bạn có thể mua rau quả tự trồng.
-EN: You can buy home-grown vegetables.
-
-[Unit 11 - Science and technology]
-VI: Các nhà khoa học đang phát triển công nghệ mới.
-EN: Scientists are developing new technology.
-
-[Unit 8 - Shopping]
-VI: Bạn có thể mua gì ở chợ nông sản?
-EN: What can you buy at the farmers' market?
-VI: Bạn có thể mua rau quả tự trồng.
-EN: You can buy home-grown vegetables.
-
-[Unit 11 - Science and technology]
-VI: Ứng dụng này có tiện lợi không?
-EN: Is this application convenient?
-VI: Có, nó rất tiện lợi.
-EN: Yes, it's very convenient.
+VI: Chợ nông sản đó mở cửa vào 9 giờ tối nay à?
+EN: Does that farmers' market open at 9 p.m. Tonight?
+VI: Đúng vậy.
+EN: Yes, it does.
 
 [Unit 5 - Our customs and traditions]
-VI: Con cá chép được dùng trong lễ cúng.
-EN: The carp is used in the ceremony.
+VI: Vào ngày lễ, mọi người thường làm gì?
+EN: What do people usually do on the festival day?
+VI: Họ thường xem múa lân.
+EN: They usually watch the lion dance.
+
+[Unit 3 - Teenagers]
+VI: Bạn có thường kết nối với bạn bè không?
+EN: Do you often connect with friends?
+VI: Có, mình thường kết nối với bạn bè.
+EN: Yes, I often connect with friends.
+
+[Unit 6 - Lifestyles]
+VI: Lều tuyết đó thế nào?
+EN: What's that igloo like?
+VI: Nó khá đặc biệt.
+EN: It's quite special.
+
+[Unit 7 - Environmental protection]
+VI: Bạn sẽ làm gì khi bạn thấy rác?
+EN: What will you do when you see rubbish?
+VI: Mình sẽ nhặt nó lên.
+EN: I'll pick it up.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ hệ sinh thái ngay bây giờ.
+EN: We should protect the ecosystem right now.
+
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở trung tâm mua sắm?
+EN: What can you buy at the shopping mall?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
 
 [Unit 1 - Leisure time]
-VI: Bạn có thường đến khu nghỉ dưỡng không?
-EN: Do you often go to a resort?
-VI: Có, mình thường đến khu nghỉ dưỡng.
-EN: Yes, I often go to a resort.
+VI: Mình thích đến khu nghỉ dưỡng.
+EN: I like going to a resort.
+
+[Unit 12 - Life on other planets]
+VI: Cô giáo hỏi ai muốn du hành đến sao Thủy.
+EN: The teacher asked who wanted to travel to Mercury.
+
+[Unit 11 - Science and technology]
+VI: Máy quét này có tiện lợi không?
+EN: Is this scanner convenient?
+VI: Có, nó rất tiện lợi.
+EN: Yes, it's very convenient.
 
 [Unit 10 - Communication in the future]
 VI: Trong tương lai, chúng ta sẽ dùng máy tính bảng nhiều hơn không?
@@ -140,51 +144,153 @@ EN: Will we use tablets more in the future?
 VI: Có, chúng ta sẽ.
 EN: Yes, we will.
 
+[Unit 5 - Our customs and traditions]
+VI: Mọi người rất khâm phục các võ sư.
+EN: Everyone admires the martial arts masters.
+
+[Unit 12 - Life on other planets]
+VI: Cô giáo hỏi ai muốn du hành đến sao Thủy.
+EN: The teacher asked who wanted to travel to Mercury.
+
+[Unit 10 - Communication in the future]
+VI: Điện thoại thông minh này là của mình à?
+EN: Are these smartphones mine?
+VI: Đúng vậy.
+EN: Yes, they are.
+
 [Unit 11 - Science and technology]
 VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
 EN: Digital technology makes life more convenient.
 
-[Unit 7 - Environmental protection]
-VI: Chúng ta nên bảo vệ dấu chân cacbon không?
-EN: Should we protect the carbon footprint?
-VI: Có, chúng ta nên.
-EN: Yes, we should.
+[Unit 10 - Communication in the future]
+VI: Trong thế kỷ tới, công nghệ sẽ phát triển rất nhanh.
+EN: In the next century, technology will develop very fast.
 
 [Unit 9 - Natural disasters]
-VI: Vụ sạt lở đã gây ra thiệt hại gì?
-EN: What damage did the landslide cause?
+VI: Trận động đất đã gây ra thiệt hại gì?
+EN: What damage did the earthquake cause?
 VI: Nó đã phá hủy nhiều ngôi nhà.
 EN: It destroyed many houses.
 
-[Unit 4 - Ethnic groups of Viet Nam]
-VI: Người dân tộc thiểu số thường chăn nuôi gia súc.
-EN: Ethnic minority people often raise livestock.
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ môi trường sống không?
+EN: Should we protect the habitat?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
 
-[Unit 9 - Natural disasters]
-VI: Nhiều nạn nhân cần được giúp đỡ.
-EN: Many victims need help.
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Bộ trang sức bạc đó ở đâu?
+EN: Where is that silver jewellery set?
+VI: Nó ở trong làng.
+EN: It's in the village.
+
+[Unit 6 - Lifestyles]
+VI: Nếu trời có bão, mình sẽ mang theo áo mưa.
+EN: If there's a storm, I will bring a raincoat.
+
+[Unit 5 - Our customs and traditions]
+VI: Vào ngày lễ, người ta thường thả đèn lồng và chuẩn bị cây nêu.
+EN: On the festival day, people usually release lanterns and prepare a bamboo pole.
 
 [Unit 8 - Shopping]
-VI: Mình muốn khiếu nại về món hàng này.
-EN: I want to make a complaint about this item.
+VI: Mình hiếm khi mua sắm ở siêu thị.
+EN: I rarely shop at the supermarket.
 
-[Unit 1 - Leisure time]
-VI: Mình rất say mê môn origami.
-EN: I'm keen on origami.
+[Unit 3 - Teenagers]
+VI: Bạn có thường đăng nhập vào diễn đàn không?
+EN: Do you often log on to a forum?
+VI: Có, mình thường đăng nhập vào diễn đàn.
+EN: Yes, I often log on to a forum.
+
+[Unit 6 - Lifestyles]
+VI: Xe trượt tuyết chó kéo đó thế nào?
+EN: What's that dogsled like?
+VI: Nó khá đặc biệt.
+EN: It's quite special.
+
+[Unit 12 - Life on other planets]
+VI: Mình hỏi liệu có người sống trên sao Hải Vương không.
+EN: I asked if anyone lived on Neptune.
+
+[Unit 4 - Ethnic groups of Viet Nam]
+VI: Ai làm ra nhà rông này?
+EN: Who made this communal house?
+VI: Người dân tộc làm ra nó.
+EN: Ethnic people made it.
+
+[Unit 11 - Science and technology]
+VI: Công nghệ số giúp cuộc sống thuận tiện hơn.
+EN: Digital technology makes life more convenient.
+
+[Unit 3 - Teenagers]
+VI: Mình kết nối với bạn bè mỗi ngày.
+EN: I connect with friends every day.
+
+[Unit 5 - Our customs and traditions]
+VI: Mọi người rất khâm phục các võ sư.
+EN: Everyone admires the martial arts masters.
+
+[Unit 5 - Our customs and traditions]
+VI: Mọi người rất khâm phục các võ sư.
+EN: Everyone admires the martial arts masters.
+
+[Unit 5 - Our customs and traditions]
+VI: Con cá chép được dùng trong lễ cúng.
+EN: The carp is used in the ceremony.
+
+[Unit 9 - Natural disasters]
+VI: Cô ấy đang đang lái xe khi cơn bão xảy ra.
+EN: She was driving when the storm happened.
+
+[Unit 7 - Environmental protection]
+VI: Bạn sẽ làm gì khi bạn thấy rác?
+EN: What will you do when you see rubbish?
+VI: Mình sẽ nhặt nó lên.
+EN: I'll pick it up.
+
+[Unit 5 - Our customs and traditions]
+VI: Vào ngày lễ, người ta thường cầu nguyện ở chùa và chuẩn bị mâm cỗ.
+EN: On the festival day, people usually pray at the temple and prepare a food tray.
+
+[Unit 12 - Life on other planets]
+VI: Có thể có người ngoài hành tinh sống trong thiên hà khác.
+EN: There might be aliens living in another galaxy.
+
+[Unit 9 - Natural disasters]
+VI: Bạn ấy đang đang nấu ăn khi trận động đất xảy ra.
+EN: He was cooking when the earthquake happened.
+
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ hệ sinh thái ngay bây giờ.
+EN: We should protect the ecosystem right now.
+
+[Unit 12 - Life on other planets]
+VI: Sao Hỏa có thể ở được không?
+EN: Is Mars habitable?
+VI: Có thể không, vì lực hút ở đó khác Trái Đất.
+EN: Maybe not, because the gravity there is different from Earth's.
 
 [Unit 7 - Environmental protection]
 VI: Nhiều loài động vật đang đứng trước nguy cơ tuyệt chủng.
 EN: Many animals are facing extinction.
 
+[Unit 9 - Natural disasters]
+VI: Họ đang đang lái xe khi trận lốc xoáy xảy ra.
+EN: They were driving when the tornado happened.
+
 [Unit 10 - Communication in the future]
 VI: Kết nối mạng giúp chúng ta nhắn tin ngay lập tức.
 EN: Internet connection helps us text instantly.
 
-[Unit 9 - Natural disasters]
-VI: Nhiều nạn nhân cần được giúp đỡ.
-EN: Many victims need help.
+[Unit 7 - Environmental protection]
+VI: Chúng ta nên bảo vệ hệ sinh thái không?
+EN: Should we protect the ecosystem?
+VI: Có, chúng ta nên.
+EN: Yes, we should.
 
-[Unit 5 - Our customs and traditions]
-VI: Mọi người rất khâm phục các võ sư.
-EN: Everyone admires the martial arts masters.
+[Unit 8 - Shopping]
+VI: Bạn có thể mua gì ở trung tâm mua sắm?
+EN: What can you buy at the shopping mall?
+VI: Bạn có thể mua rau quả tự trồng.
+EN: You can buy home-grown vegetables.
 

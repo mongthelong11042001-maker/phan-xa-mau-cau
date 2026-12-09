@@ -30,6 +30,28 @@ Mỗi unit đã thêm 2–4 mẫu câu mới (2+ ô thay thế, có hàm lọc k
 - File mẫu: `kiem-tra/lop-7.txt`.
 - Commit: "Làm dày dữ liệu lớp 7 + sửa lỗi câu sai".
 
+### 3. Làm dày dữ liệu — Lớp 8 — XONG ✅ (ưu tiên 2/3)
+Điểm ngữ pháp từng unit (nguồn: prepedu.com):
+- Unit 1 Leisure time: like/dislike + V-ing.
+- Unit 2 Life in the countryside: so sánh hơn của trạng từ (-er / more + trạng từ).
+- Unit 3 Teenagers: câu đơn vs câu ghép (and/but/so).
+- Unit 4 Ethnic groups of Viet Nam: câu hỏi Yes/No, Wh-; danh từ đếm được/không đếm được (a piece of, a bottle of...).
+- Unit 5 Our customs and traditions: mạo từ a/an/the.
+- Unit 6 Lifestyles: thì tương lai "will" + câu điều kiện loại 1 (if + hiện tại đơn, will).
+- Unit 7 Environmental protection: mệnh đề chỉ thời gian (when/before/after/once).
+- Unit 8 Shopping: trạng từ chỉ tần suất + hiện tại đơn diễn tả lịch trình tương lai.
+- Unit 9 Natural disasters: quá khứ tiếp diễn (was/were + V-ing) + quá khứ đơn.
+- Unit 10 Communication in the future: giới từ chỉ thời gian/nơi chốn + đại từ sở hữu (mine/his/hers/theirs).
+- Unit 11 Science and technology: câu gián tiếp (reported speech) dạng câu kể.
+- Unit 12 Life on other planets: câu gián tiếp dạng câu hỏi (reported questions, if/whether, Wh-).
+
+Số câu mỗi unit: Unit1=47, Unit2=54, Unit3=46, Unit4=48, Unit5=46, Unit6=40, Unit7=46, Unit8=52, Unit9=77, Unit10=46, Unit11=53, Unit12=49.
+- **Số câu lớp 8: trước 72 câu → sau 604 câu.**
+- Lỗi phát hiện và sửa khi kiểm tra mẫu câu sinh thử: "Have you ever seen a minimalist lifestyle?" — collocation sai (lifestyle không phải thứ "nhìn thấy" được) — đã tách thành nhóm riêng dùng "Do you want to try..."; "What's a dogsled like?" dùng mạo từ "a" sai khi câu tiếng Việt dùng "đó" (that) — đã sửa thành "What's that dogsled like?".
+- Kiểm tra bằng Node: không lỗi cấu trúc, không lỗi rò tiếng Anh vào câu Việt.
+- File mẫu: `kiem-tra/lop-8.txt`.
+- Commit: "Làm dày dữ liệu lớp 8".
+
 
 Cập nhật liên tục khi hoàn thành từng lớp. Thứ tự làm theo yêu cầu: 5, 6, 7, 8, 9, 1, 2, 10, 11, 12.
 
