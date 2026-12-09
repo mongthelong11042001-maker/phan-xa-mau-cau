@@ -6,9 +6,7 @@ Toàn bộ game và dữ liệu nằm trong một file `index.html` (không cầ
 
 ## Link app
 
-👉 https://<tên-tài-khoản>.github.io/phan-xa-mau-cau/
-
-(Link sẽ được cập nhật chính xác sau khi bật GitHub Pages.)
+👉 https://mongthelong11042001-maker.github.io/phan-xa-mau-cau/
 
 ## Cách cài app lên máy
 
