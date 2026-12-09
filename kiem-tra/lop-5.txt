@@ -1,0 +1,238 @@
+[Unit 5 - My future job]
+VI: Bạn muốn trở thành gì trong tương lai?
+EN: What would you like to be in the future?
+VI: Mình muốn trở thành lính cứu hỏa.
+EN: I'd like to be a firefighter.
+
+[Unit 2 - Our homes]
+VI: Bạn sống ở đâu?
+EN: Where do you live?
+VI: Mình sống trong một ngôi nhà gần đây.
+EN: I live in a house near here.
+
+[Unit 12 - Our Tet holiday]
+VI: Bạn có làm bánh chưng không?
+EN: Do you make banh chung?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 10 - Our school trip]
+VI: Bạn muốn trồng cây không?
+EN: Do you want to plant trees?
+VI: Có, mình muốn.
+EN: Yes, I do.
+
+[Unit 1 - All about me]
+VI: Môn thể thao yêu thích của bạn là gì?
+EN: What's your favourite sport?
+VI: Đó là bóng rổ.
+EN: It's basketball.
+
+[Unit 3 - My foreign friends]
+VI: Cô ấy quốc tịch gì?
+EN: What nationality is she?
+VI: Cô ấy là người Ma-lai-xi-a.
+EN: She's Malaysian.
+
+[Unit 16 - Seasons and the weather]
+VI: Thời tiết lạnh thì bạn nên mặc gì?
+EN: What should you wear when it's cold?
+VI: Bạn nên mặc quần dài.
+EN: You should wear trousers.
+
+[Unit 9 - Our outdoor activities]
+VI: Hôm qua các bạn có ở địa điểm cắm trại không?
+EN: Were you at the campsite yesterday?
+VI: Không. Chúng mình đã ở hội chợ giải trí.
+EN: No, we weren't. We were at the funfair.
+
+[Unit 4 - Our free-time activities]
+VI: Bạn thích làm gì vào thời gian rảnh?
+EN: What do you like doing in your free time?
+VI: Mình thích đọc truyện.
+EN: I like reading stories.
+
+[Unit 3 - My foreign friends]
+VI: Cô ấy thế nào?
+EN: What's she like?
+VI: Cô ấy thân thiện.
+EN: She's friendly.
+
+[Unit 11 - Family time]
+VI: Gia đình bạn làm gì vào cuối tuần?
+EN: What does your family do at the weekend?
+VI: Chúng mình đi tàu thủy vòng quanh vịnh.
+EN: We take a boat trip around the bay.
+
+[Unit 16 - Seasons and the weather]
+VI: Thời tiết nóng thì bạn nên mặc gì?
+EN: What should you wear when it's hot?
+VI: Bạn nên mặc áo cánh ấm.
+EN: You should wear warm blouse.
+
+[Unit 4 - Our free-time activities]
+VI: Bạn làm gì vào cuối tuần?
+EN: What do you do at the weekend?
+VI: Mình thường đọc truyện.
+EN: I often read stories.
+
+[Unit 9 - Our outdoor activities]
+VI: Hôm qua các bạn đã làm gì?
+EN: What did you do yesterday?
+VI: Chúng mình đã chơi cờ.
+EN: We played chess.
+
+[Unit 1 - All about me]
+VI: Bạn học lớp nào?
+EN: What class are you in?
+VI: Mình học lớp 5A.
+EN: I'm in Class 5A.
+
+[Unit 2 - Our homes]
+VI: Bạn có sống ở nhà này không?
+EN: Do you live in this house?
+VI: Có, mình có.
+EN: Yes, I do.
+
+[Unit 17 - Stories for children]
+VI: Con thỏ trong câu chuyện có thể làm gì?
+EN: What can the hare do in the story?
+VI: Nó có thể chạy nhanh.
+EN: It can run fast.
+
+[Unit 4 - Our free-time activities]
+VI: Bạn làm gì vào cuối tuần?
+EN: What do you do at the weekend?
+VI: Mình luôn luôn đi xe đạp.
+EN: I always ride a bike.
+
+[Unit 18 - Means of transport]
+VI: Quảng trường Ngọ Môn ở đâu?
+EN: Where's Ngo Mon Square?
+VI: Nó ở gần đây.
+EN: It's near here.
+
+[Unit 20 - Our summer holiday]
+VI: Bạn sẽ làm gì ở Sông Hương?
+EN: What are you going to do at Huong River?
+VI: Mình sẽ luyện tập bơi.
+EN: I'm going to practise swimming.
+
+[Unit 11 - Family time]
+VI: Bạn có muốn thăm những nơi thú vị không?
+EN: Do you want to see some interesting places?
+VI: Có, mình muốn.
+EN: Yes, I'd love to.
+
+[Unit 20 - Our summer holiday]
+VI: Bạn sẽ làm gì ở Động Phong Nha?
+EN: What are you going to do at Phong Nha Cave?
+VI: Mình sẽ tham gia câu lạc bộ âm nhạc.
+EN: I'm going to join a music club.
+
+[Unit 6 - Our school rooms]
+VI: Bạn làm gì vào giờ giải lao?
+EN: What do you do at break time?
+VI: Mình chơi trò chơi ở phòng máy tính.
+EN: I play games at the computer room.
+
+[Unit 9 - Our outdoor activities]
+VI: Hôm qua các bạn có ở nhà hát không?
+EN: Were you at the theatre yesterday?
+VI: Có, chúng mình có.
+EN: Yes, we were.
+
+[Unit 19 - Places of interest]
+VI: Bạn đã từng đến Cầu Rồng chưa?
+EN: Have you ever been to Dragon Bridge?
+VI: Chưa, mình chưa đến đó.
+EN: No, I haven't.
+
+[Unit 12 - Our Tet holiday]
+VI: Trước Tết, chúng mình đi mua sắm và làm bánh chưng.
+EN: Before Tet, we do the shopping and make banh chung.
+
+[Unit 3 - My foreign friends]
+VI: Linh thế nào?
+EN: What's Linh like?
+VI: Cô ấy năng động.
+EN: She's active.
+
+[Unit 4 - Our free-time activities]
+VI: Bạn làm gì vào thời gian rảnh?
+EN: What do you do in your free time?
+VI: Mình lướt mạng.
+EN: I surf the Internet.
+
+[Unit 1 - All about me]
+VI: Hôm qua bạn đã ở đâu?
+EN: Where were you yesterday?
+VI: Mình đã ở nhà hát.
+EN: I was at the theatre.
+
+[Unit 1 - All about me]
+VI: Bạn học lớp nào?
+EN: What class are you in?
+VI: Mình học lớp 5B.
+EN: I'm in Class 5B.
+
+[Unit 6 - Our school rooms]
+VI: Phòng mĩ thuật ở đâu?
+EN: Where's the art room?
+VI: Nó ở tầng hai.
+EN: It's on the second floor.
+
+[Unit 5 - My future job]
+VI: Bạn có muốn trở thành nhà văn không?
+EN: Would you like to be a writer?
+VI: Không, mình không muốn.
+EN: No, I wouldn't.
+
+[Unit 8 - In our classroom]
+VI: Bút sáp màu này là của ai?
+EN: Whose crayon is this?
+VI: Là của Hoa.
+EN: It's Hoa's.
+
+[Unit 3 - My foreign friends]
+VI: Cậu ấy thế nào?
+EN: What's he like?
+VI: Cậu ấy thông minh.
+EN: He's clever.
+
+[Unit 19 - Places of interest]
+VI: Có bao nhiêu bức tượng ở đó?
+EN: How many statues are there?
+VI: Có một trăm bức tượng.
+EN: There are one hundred statues.
+
+[Unit 16 - Seasons and the weather]
+VI: Bạn thích mùa nào nhất?
+EN: Which season do you like best?
+VI: Mình thích mùa hè nhất.
+EN: I like summer best.
+
+[Unit 15 - Our health]
+VI: Mình bị đau họng.
+EN: I have a sore throat.
+VI: Bạn nên uống nước ấm.
+EN: You should drink warm water.
+
+[Unit 7 - Our favourite school activities]
+VI: Cậu ấy thích hoạt động gì ở trường?
+EN: What school activity does he like?
+VI: Cậu ấy thích chơi trò chơi.
+EN: He likes playing games.
+
+[Unit 18 - Means of transport]
+VI: Bạn đến trường bằng gì?
+EN: How do you go to school?
+VI: Mình đến trường đi bộ.
+EN: I go to school on foot.
+
+[Unit 19 - Places of interest]
+VI: Bạn đã từng đến Nhà hát lớn Hà Nội chưa?
+EN: Have you ever been to Ha Noi Opera House?
+VI: Rồi, mình đã đến đó rồi.
+EN: Yes, I have.
+
