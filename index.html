@@ -575,6 +575,73 @@ PAT:[
 [20,{p:"summerPlace",a:"summerAct"},[["Bạn sẽ làm gì ở {p}?","What are you going to do at {p}?"],["Mình sẽ {a}.","I'm going to {a}."]]]
 ]};
 }
+/* ================= TIẾNG ANH 6 GLOBAL SUCCESS ================= */
+{
+const he=["cậu ấy","he"],she=["cô ấy","she"];
+BOOKS[6]={name:"Tiếng Anh 6 Global Success",vols:[[1,6],[7,12]],
+units:["My new school","My house","My friends","My neighbourhood","Natural wonders of the world","Our Tet holiday","Television","Sports and games","Cities of the world","Our houses in the future","Our greener world","Robots"],
+P:{
+name:[["Mai","Mai",{p:she,g:"f"}],["Nam","Nam",{p:he,g:"m"}],["Linh","Linh",{p:she,g:"f"}],["Phong","Phong",{p:he,g:"m"}],["Hoa","Hoa",{p:she,g:"f"}],["An","An",{p:he,g:"m"}]],
+pr:[["cậu ấy","he",{g:"m"}],["cô ấy","she",{g:"f"}]],
+subj6:[["tiếng Anh","English"],["Nghệ thuật","Art"],["Toán","Maths"],["Khoa học","Science"]],
+schoolObj6:[["com-pa","compass"],["máy tính","calculator"],["bể bơi","swimming pool"]],
+furniture6:[["bếp","cooker"],["tủ đựng bát đĩa","cupboard"],["máy rửa bát","dishwasher"],["bồn rửa bát","sink"]],
+prep6:[["giữa","between"],["phía trước","in front of"],["bên cạnh","next to"]],
+adj3:[["năng động","active"],["cẩn thận","careful"],["chu đáo","caring"],["thông minh","clever"],["tự tin","confident"],["sáng tạo","creative"],["thân thiện","friendly"],["chăm chỉ","hard-working"],["tốt bụng","kind"]],
+adj4:[["nhộn nhịp","busy"],["nổi tiếng","famous"],["hẹp","narrow"],["có cát","sandy"]],
+place4:[["nhà thờ lớn","cathedral"],["ga tàu hỏa","railway station"],["quảng trường","square"],["ngoại ô","suburb"],["phân xưởng","workshop"]],
+nature5:[["sa mạc","desert"],["hòn đảo","island"],["dãy núi","mountain range"],["thác nước","waterfall"]],
+tetAct6:[["trang hoàng nhà cửa","decorate the house"],["đốt pháo hoa","set off fireworks"],["đón họ hàng","welcome relatives"],["đi đến đền","go to the temple"]],
+tetNoun6:[["tiền lì xì","lucky money"],["pháo hoa","fireworks"],["bánh gạo mochi","mochi rice cake"]],
+prog7:[["phim hoạt hình","animated film",{a:"an"}],["phim hài","comedy",{a:"a"}],["chương trình giáo dục","educational programme",{a:"an"}]],
+equip8:[["kính bơi","goggles"],["vợt","racket"]],
+actv8:[["tập thể dục nhịp điệu","do aerobics"],["tập karate","do karate"],["chơi cầu lông","play badminton"]],
+landmark9:[["cung điện","palace"],["tháp","tower"],["chợ nổi","floating market"],["gian hàng","stall"]],
+feature10:[["máy giặt không dây","wireless washing machine"],["năng lượng mặt trời","solar energy"],["ngôi nhà công nghệ cao","a hi-tech cottage"]],
+houseAct10:[["làm việc nhà","do the housework"],["trông nom nhà cửa","look after the house"],["làm khô quần áo","dry the clothes"]],
+envAct11:[["giảm rác thải","reduce rubbish"],["tái sử dụng túi nhựa","reuse plastic bags"],["tái chế chai nhựa","recycle plastic bottles"],["bỏ rác vào thùng tái chế","put rubbish in the recycling bin"]],
+robotAct12:[["làm việc nhà","do the housework"],["rửa bát","do the dishes"],["là quần áo","iron clothes"],["cất đồ đạc","put things away"],["sửa chữa đồ vật","repair things"]]
+},
+PAT:[
+[1,{s:"subj6"},[["Môn học yêu thích của bạn là gì?","What's your favourite subject?"],["Đó là môn {s}.","It's {s}."]]],
+[1,{s:"subj6"},[["Bạn có môn {s} vào thứ Hai không?","Do you have {s} on Monday?"],["Có, mình có.","Yes, I do."]]],
+[1,{o:"schoolObj6"},[["Trường bạn có {o} không?","Does your school have a {o}?"],["Có, trường mình có.","Yes, it does."]]],
+[2,{f:"furniture6",p:"prep6",b:"furniture6"},[["{f} ở đâu?","Where's the {f}?"],["Nó ở {p} {b}.","It's {p} the {b}."]],v=>v.f.i!==v.b.i],
+[2,{f:"furniture6"},[["Nhà bạn có {f} không?","Does your home have a {f}?"],["Có, nhà mình có.","Yes, it does."]]],
+[2,{},[["Bạn sống ở căn hộ hay ở nhà?","Do you live in a flat or a house?"],["Mình sống ở căn hộ.","I live in a flat."]]],
+[3,{p:"pr",a:"adj3"},[["{p} thế nào?","What's {p} like?"],["{p} rất {a}.","{p}'s very {a}."]]],
+[3,{n:"name",a:"adj3",b:"adj3"},[["{n} thế nào?","What's {n} like?"],["{n.p} {a} và {b}.","{n.p}'s {a} and {b}."]],v=>v.a.i!==v.b.i],
+[3,{a:"adj3"},[["Bạn của bạn có {a} không?","Is your friend {a}?"],["Có, bạn ấy có.","Yes, she is."]]],
+[4,{p:"place4",a:"adj4"},[["{p} ở khu phố của bạn thế nào?","What's the {p} in your neighbourhood like?"],["Nó rất {a}.","It's very {a}."]]],
+[4,{p:"place4"},[["Có {p} nào gần đây không?","Is there a {p} near here?"],["Có, có một {p}.","Yes, there is."]]],
+[4,{p:"place4"},[["Có {p} nào gần đây không?","Is there a {p} near here?"],["Không, không có.","No, there isn't."]]],
+[5,{n:"nature5"},[["{n} này thế nào?","What's this {n} like?"],["Nó thật tuyệt vời.","It's amazing."]]],
+[5,{a:"nature5",b:"nature5"},[["{a} đẹp hơn {b}.","The {a} is more beautiful than the {b}."]],v=>v.a.i!==v.b.i],
+[5,{},[["Bạn không nên vứt rác ở đây.","You shouldn't litter here."]]],
+[6,{a:"tetAct6"},[["Vào ngày Tết, gia đình bạn thường làm gì?","What does your family usually do at Tet?"],["Chúng mình thường {a}.","We usually {a}."]]],
+[6,{n:"tetNoun6"},[["Trẻ em nhận được gì vào ngày Tết?","What do children get at Tet?"],["Chúng nhận được {n}.","They get {n}."]]],
+[6,{},[["Bạn nên cư xử lễ phép với họ hàng.","You should behave well with your relatives."]]],
+[7,{p:"prog7"},[["Bạn thích xem {p} không?","Do you like watching {p.a} {p}?"],["Có, mình thích.","Yes, I do."]]],
+[7,{p:"prog7"},[["Chương trình yêu thích của bạn là gì?","What's your favourite programme?"],["Đó là {p}.","It's {p.a} {p}."]]],
+[7,{},[["Chương trình đó có trực tiếp không?","Is the programme live?"],["Có, nó trực tiếp.","Yes, it is."]]],
+[8,{a:"actv8"},[["Bạn có thể {a} không?","Can you {a}?"],["Có, mình có thể.","Yes, I can."]]],
+[8,{a:"actv8"},[["Bạn có thể {a} không?","Can you {a}?"],["Không, mình không thể.","No, I can't."]]],
+[8,{e:"equip8"},[["Bạn cần gì để chơi môn này?","What do you need to play this sport?"],["Mình cần {e}.","I need {e}."]]],
+[9,{l:"landmark9"},[["{l} ở đâu?","Where's the {l}?"],["Nó ở trung tâm thành phố.","It's in the city centre."]]],
+[9,{},[["Thành phố này có đông đúc không?","Is this city crowded?"],["Có, nó rất đông đúc.","Yes, it's very crowded."]]],
+[9,{},[["Bạn có thể thuê xe đạp ở đây không?","Can you rent a bike here?"],["Có, bạn có thể.","Yes, you can."]]],
+[9,{},[["Đừng quên mua một tấm bưu thiếp.","Don't forget to buy a postcard."]]],
+[10,{f:"feature10"},[["Trong tương lai, nhà của bạn sẽ có gì?","What will your house have in the future?"],["Nó sẽ có {f}.","It'll have {f}."]]],
+[10,{a:"houseAct10"},[["Ai sẽ {a} trong tương lai?","Who will {a} in the future?"],["Robot sẽ {a}.","A robot will."]]],
+[10,{},[["Nhà trong tương lai sẽ dùng năng lượng mặt trời.","Future houses will use solar energy."]]],
+[11,{a:"envAct11"},[["Chúng ta nên làm gì để bảo vệ môi trường?","What should we do to protect the environment?"],["Chúng ta nên {a}.","We should {a}."]]],
+[11,{},[["Chúng ta không nên xả rác ra môi trường.","We shouldn't litter the environment."]]],
+[11,{a:"envAct11"},[["Bạn có {a} không?","Do you {a}?"],["Có, mình có.","Yes, I do."]]],
+[12,{a:"robotAct12"},[["Robot có thể {a} không?","Can robots {a}?"],["Có, chúng có thể.","Yes, they can."]]],
+[12,{a:"robotAct12"},[["Trong tương lai, robot sẽ làm gì?","What will robots do in the future?"],["Chúng sẽ {a}.","They'll {a}."]]],
+[12,{},[["Robot đó đến từ trạm vũ trụ.","That robot is from a space station."]]]
+]};
+}
 for(const g in BOOKS){const P=BOOKS[g].P;for(const k in P)P[k].forEach((it,i)=>{it.i=i;it[2]=it[2]||{}})}
 
 {
